@@ -1,126 +1,6 @@
 {
  "items": [
   {
-   "addedAt": "2026-10-11-initial",
-   "cat": "collab",
-   "chars": [
-    "ミッキー＆フレンズ"
-   ],
-   "desc": "ミニーマウスのブラック基調のバッグ、ポーチ、ファッションアイテム。",
-   "grp": "アパレル",
-   "id": "c-maryquant",
-   "price": "—",
-   "release": "2026-10-01",
-   "releaseLabel": "2026年10月予定",
-   "src": "ディズニーストア公式",
-   "title": "MARY QUANT（マリークヮント）共同企画",
-   "url": "https://www.disney.co.jp/store/news/new/202610_comingsoon",
-   "where": "ディズニーストア"
-  },
-  {
-   "addedAt": "2026-10-11-initial",
-   "cat": "park",
-   "chars": [
-    "ミッキー＆フレンズ"
-   ],
-   "desc": "防寒素材のカチューシャ・ファンキャップ・手袋・マフラーなど身につけグッズ。ランドでは販売なし。",
-   "grp": "東京ディズニーシー25周年",
-   "id": "p-tds25-autumn",
-   "price": "カチューシャ2,600円／マフラー3,200円／ジャケット9,500円",
-   "release": "2026-10-01",
-   "src": "キャステル",
-   "title": "25周年 秋冬グッズ（ジュビリーブルー）",
-   "url": "https://castel.jp/p/10309",
-   "where": "シー：エンポーリオ、公式アプリ"
-  },
-  {
-   "addedAt": "2026-10-11-initial",
-   "cat": "store",
-   "chars": [
-    "くまのプーさん"
-   ],
-   "desc": "クラシカルな色合いのぬいぐるみ・ポーチ・トート。オンライン限定で100体限定シリアル入りぬいぐるみも。",
-   "grp": "くまのプーさん100周年",
-   "id": "s-book-of-pooh",
-   "price": "—",
-   "release": "2026-10-01",
-   "releaseLabel": "2026年10月予定",
-   "src": "ディズニーストア公式",
-   "title": "BOOK OF POOH 100TH ANNIVERSARY",
-   "url": "https://www.disney.co.jp/store/news/new/202610_comingsoon",
-   "where": "ディズニーストア（オンライン限定品あり）"
-  },
-  {
-   "addedAt": "2026-10-11-initial",
-   "cat": "store",
-   "chars": [
-    "ふしぎの国のアリス"
-   ],
-   "desc": "紫のしま模様のカーディガンとスカート、尻尾が消えていくデザインのショルダーバッグなど。",
-   "grp": "10月の新作",
-   "id": "s-cheshire",
-   "price": "—",
-   "release": "2026-10-01",
-   "releaseLabel": "2026年10月予定",
-   "src": "ディズニーストア公式",
-   "title": "チェシャ猫 ファッションアイテム",
-   "url": "https://www.disney.co.jp/store/news/new/202610_comingsoon",
-   "where": "ディズニーストア"
-  },
-  {
-   "addedAt": "2026-10-21",
-   "cat": "collab",
-   "chars": [
-    "ミッキー＆フレンズ"
-   ],
-   "desc": "キャンプファイヤーを囲む家族時間をテーマにした、コロンビアのミッキーデザイン新作コレクション。",
-   "grp": "アパレル",
-   "id": "c-columbia-mickeys-outdoor-club",
-   "img": "https://prcdn.freetls.fastly.net/release_image/75300/210/75300-210-43bbdbb76354c27e1d7a894263f02d5d-3900x2224.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-   "price": "—",
-   "release": "2026-10-01",
-   "src": "PR TIMES",
-   "title": "コロンビア『MICKEY'S OUTDOOR CLUB』コレクション",
-   "url": "https://prtimes.jp/main/html/rd/p/000000210.000075300.html",
-   "where": "コロンビア（店舗・公式オンライン）"
-  },
-  {
-   "addedAt": "2026-10-23",
-   "cat": "collab",
-   "chars": [
-    "ミッキー＆フレンズ"
-   ],
-   "desc": "ミッキーとミニーを平成ギャル風カップルに描いたフリュー限定アートのプライズ。大きな毛布、クッション、ミニミラーなど5種類を展開。",
-   "grp": "プライズ（ゲームセンター景品）",
-   "id": "c-furyu-gal-leopard",
-   "img": "https://animeanime.jp/imgs/ogp_f/945208.jpg",
-   "price": "—",
-   "release": "2026-10-01",
-   "releaseLabel": "2026年10月より順次",
-   "src": "アニメ！アニメ！",
-   "title": "フリュー ミッキーマウス＆ミニーマウス「ギャルっぽレオパード」",
-   "url": "https://animeanime.jp/article/2026/10/19/103988.html",
-   "where": "全国のアミューズメント施設（フリューのプライズ）"
-  },
-  {
-   "addedAt": "2026-10-12",
-   "cat": "collab",
-   "chars": [
-    "ミッキー＆フレンズ",
-    "スティッチ"
-   ],
-   "desc": "お菓子パーティーがテーマで、ハロウィン衣装のキャラクターが並ぶくじ。A賞はスティッチ、Last賞はパンプキンのミッキーの大きなぬいぐるみ。",
-   "grp": "コンビニ・くじ",
-   "id": "c-happykuji-halloween",
-   "img": "https://www.pashplus.jp/wp-content/uploads/8d39f3a0b07511262f03bfb5a876f653.jpg",
-   "price": "1回850円",
-   "release": "2026-10-02",
-   "src": "PASH! PLUS",
-   "title": "Happyくじ『Disney ハロウィン 2026』",
-   "url": "https://www.pashplus.jp/goods/495047/",
-   "where": "ローソン、書店、ホビーショップなど"
-  },
-  {
    "addedAt": "2026-10-25",
    "cat": "collab",
    "chars": [
@@ -1793,6 +1673,22 @@
    "where": "ディズニーフラッグシップ東京、東京ディズニーリゾート店、公式オンライン（11/17先行販売）"
   },
   {
+   "id": "c-xgirlstages-frozen-1121",
+   "cat": "collab",
+   "grp": "アパレル",
+   "title": "X-girl Stages『アナと雪の女王』コラボ（子ども服3型）",
+   "release": "2026-11-21",
+   "price": "スカート9,240円／トレーナー9,900円／パーカー10,890円",
+   "where": "全国のX-girl Stages店舗、NARUMIYA ONLINE",
+   "desc": "映画の名シーンをコラージュしたデザインの子ども服。トレーナーとパーカーはオーバーサイズ仕立て。",
+   "chars": [
+    "アナと雪の女王"
+   ],
+   "url": "https://bestcalendar.jp/press/166090",
+   "src": "ベストカレンダー",
+   "addedAt": "2026-12-02"
+  },
+  {
    "addedAt": "2026-11-02",
    "cat": "collab",
    "chars": [
@@ -1963,6 +1859,24 @@
    "where": "東京ディズニーリゾート（両パーク）"
   },
   {
+   "id": "s-newyear-eto-2027",
+   "cat": "store",
+   "grp": "お正月2027",
+   "title": "ディズニーストア お正月2027（ETO COLLECTION・チップ＆デール・だるま）",
+   "release": "2026-12-01",
+   "price": "ぬいぐるみM5,200円／S3,000円／チップ＆デールしめ飾り4,600円／だるまぬいぐるみセット3,300円",
+   "where": "ディズニーストア公式オンライン・一部店舗（12/1先行）、店舗は12/4から順次",
+   "desc": "2027年の干支ひつじにちなみ、ひつじ姿のプーさんやスティッチのぬいぐるみ、チップ＆デールのしめ飾り・鏡餅、ミッキーたちのだるま雑貨が登場。発売日当日の店舗購入は来店予約が必要な場合あり。",
+   "chars": [
+    "くまのプーさん",
+    "スティッチ",
+    "ミッキー＆フレンズ"
+   ],
+   "url": "https://dpost.jp/2026/11/27/wp-143892/",
+   "src": "Dpost／GAME Watch",
+   "addedAt": "2026-11-30"
+  },
+  {
    "addedAt": "2026-11-13",
    "cat": "park",
    "chars": [
@@ -2067,6 +1981,22 @@
    "where": "一番くじ取扱店"
   },
   {
+   "id": "p-newyear-souvenircup-2027",
+   "cat": "park",
+   "grp": "お正月2027",
+   "title": "湯呑み型スーベニアカップ（ミッキー・ミニー・こひつじのダニー）",
+   "release": "2026-12-26",
+   "price": "—",
+   "where": "東京ディズニーリゾート内の一部レストラン",
+   "desc": "お正月イベントにあわせ、湯呑みの形をしたスーベニアカップが一部レストランで登場する。価格は記事では未確認。",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ],
+   "url": "https://animeanime.jp/article/2026/11/01/104389.html",
+   "src": "アニメ！アニメ！",
+   "addedAt": "2026-11-26"
+  },
+  {
    "addedAt": "2026-11-14",
    "cat": "store",
    "chars": [
@@ -2152,54 +2082,20 @@
    "title": "プーさん ぬいぐるみバッグチャーム",
    "url": "https://travel.watch.impress.co.jp/docs/news/2144427.html",
    "where": "ディズニーストア"
-  },
-  {
-   "id": "p-newyear-souvenircup-2027",
-   "cat": "park",
-   "grp": "お正月2027",
-   "title": "湯呑み型スーベニアカップ（ミッキー・ミニー・こひつじのダニー）",
-   "release": "2026-12-26",
-   "price": "—",
-   "where": "東京ディズニーリゾート内の一部レストラン",
-   "desc": "お正月イベントにあわせ、湯呑みの形をしたスーベニアカップが一部レストランで登場する。価格は記事では未確認。",
-   "chars": [
-    "ミッキー＆フレンズ"
-   ],
-   "url": "https://animeanime.jp/article/2026/11/01/104389.html",
-   "src": "アニメ！アニメ！",
-   "addedAt": "2026-11-26"
-  },
-  {
-   "id": "s-newyear-eto-2027",
-   "cat": "store",
-   "grp": "お正月2027",
-   "title": "ディズニーストア お正月2027（ETO COLLECTION・チップ＆デール・だるま）",
-   "release": "2026-12-01",
-   "price": "ぬいぐるみM5,200円／S3,000円／チップ＆デールしめ飾り4,600円／だるまぬいぐるみセット3,300円",
-   "where": "ディズニーストア公式オンライン・一部店舗（12/1先行）、店舗は12/4から順次",
-   "desc": "2027年の干支ひつじにちなみ、ひつじ姿のプーさんやスティッチのぬいぐるみ、チップ＆デールのしめ飾り・鏡餅、ミッキーたちのだるま雑貨が登場。発売日当日の店舗購入は来店予約が必要な場合あり。",
-   "chars": [
-    "くまのプーさん",
-    "スティッチ",
-    "ミッキー＆フレンズ"
-   ],
-   "url": "https://dpost.jp/2026/11/27/wp-143892/",
-   "src": "Dpost／GAME Watch",
-   "addedAt": "2026-11-30"
   }
  ],
  "lastRun": {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "added": [
-   "s-newyear-eto-2027"
+   "c-xgirlstages-frozen-1121"
   ],
   "changed": [],
-  "summary": "ディズニーストア お正月2027（干支ひつじ・チップ＆デール・だるま）を追加。パーク公式comingsoon等は取得できず、その他の新規情報は確認できず"
+  "summary": "コラボにX-girl Stages×アナと雪の女王を追加。古い項目7件を削除。パーク・ストアの新規情報は確認できず"
  },
  "notes": {
   "collab": "他ブランド・企業とのコラボやライセンス商品。販売場所は各ブランドの店舗やサイトです。",
   "park": "東京ディズニーランド・シーのパーク内で売られるグッズ。多くは公式アプリのオンライン販売にも対応（入園日当日のみなど条件あり）。",
   "store": "ディズニーストア（店舗・公式オンライン）とディズニーフラッグシップ東京のグッズ。発売日当日の来店は予約制になることがあります。"
  },
- "updatedAt": "2026-11-30T19:50:00+09:00"
+ "updatedAt": "2026-12-02T04:55:00+09:00"
 }
