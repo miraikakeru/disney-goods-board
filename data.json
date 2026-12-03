@@ -2099,20 +2099,173 @@
    "img": "https://travel.watch.impress.co.jp/img/trw/list/2158/266/001.jpg",
    "src": "トラベル Watch",
    "addedAt": "2026-12-03"
+  },
+  {
+   "id": "p-tds25-finale-0112",
+   "cat": "park",
+   "grp": "東京ディズニーシー25周年",
+   "title": "25周年グランドフィナーレ グッズ（ジュビリーブルー）",
+   "release": "2027-01-12",
+   "price": "つり革風キーチェーン1,900円／Tシャツ4,500円／トートバッグ5,800円／ブランケット6,500円",
+   "where": "東京ディズニーシー",
+   "desc": "25周年のテーマカラー、ジュビリーブルーを使った締めくくりのシリーズ。モノレールのつり革風キーチェーンや手持ちバルーン、オルゴールなど30点以上が登場する。",
+   "url": "https://travel.watch.impress.co.jp/docs/news/2161789.html",
+   "src": "トラベル Watch",
+   "addedAt": "2026-12-04",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ],
+   "img": "https://travel.watch.impress.co.jp/img/trw/list/2161/789/001.jpg"
+  },
+  {
+   "id": "p-tds25-loungefly-0112",
+   "cat": "park",
+   "grp": "東京ディズニーシー25周年",
+   "title": "ラウンジフライ初コラボ（25周年フィナーレ）",
+   "release": "2027-01-12",
+   "price": "リュックサック18,000円／カチューシャ7,000円／バッグチャームケース4,500円",
+   "where": "シー：ファンタジースプリングス・ギフト",
+   "desc": "ファッションブランドのラウンジフライと東京ディズニーシーの初コラボ。ジュビリーブルーのスパンコールを使った3アイテム。",
+   "url": "https://travel.watch.impress.co.jp/docs/news/2161732.html",
+   "src": "トラベル Watch",
+   "addedAt": "2026-12-04",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ],
+   "img": "https://travel.watch.impress.co.jp/img/trw/list/2161/732/001.jpg"
+  },
+  {
+   "id": "c-urbanresearch-holiday-1204",
+   "cat": "collab",
+   "grp": "アパレル",
+   "title": "アーバンリサーチ ディズニー ホリデーコレクション「STAR OF THE SHOW」",
+   "release": "2026-12-04",
+   "price": "—",
+   "where": "URBAN RESEARCHグループ各店、公式オンラインストア",
+   "desc": "アーバンリサーチの複数レーベルが、ディズニー作品を題材にしたホリデー向けのウェアや雑貨を展開する。",
+   "url": "https://www.cinemacafe.net/article/2026/11/29/114504.html",
+   "src": "シネマカフェ",
+   "addedAt": "2026-12-04",
+   "chars": [
+    "ミッキー＆フレンズ",
+    "プリンセス",
+    "101匹わんちゃん",
+    "ピノキオ",
+    "オズワルド"
+   ],
+   "img": "https://www.cinemacafe.net/imgs/ogp_f/850090.jpg"
+  },
+  {
+   "id": "c-plaza-pixar-1204",
+   "cat": "collab",
+   "grp": "雑貨",
+   "title": "PLAZA ピクサーのホリデー新アイテム",
+   "release": "2026-12-04",
+   "price": "ぬいぐるみクッション3,300円／チャームポーチ1,980円／星形プレート1,540円／ニット7,150円",
+   "where": "全国のPLAZA",
+   "desc": "PLAZAのクリスマス企画にピクサーデザインの新商品が加わる。ピクサー・ボールのモチーフや作品ごとの雑貨がそろい、企画は12/25まで。",
+   "url": "https://www.cinemacafe.net/article/2026/11/28/114494.html",
+   "src": "シネマカフェ",
+   "addedAt": "2026-12-04",
+   "chars": [
+    "トイ・ストーリー",
+    "モンスターズ・インク",
+    "カーズ",
+    "カールじいさんの空飛ぶ家",
+    "レミーのおいしいレストラン"
+   ],
+   "img": "https://www.cinemacafe.net/imgs/ogp_f/849947.jpg"
+  },
+  {
+   "id": "c-cando-classic-1203",
+   "cat": "collab",
+   "grp": "雑貨",
+   "title": "キャンドゥ ディズニー映画クラシックデザインシリーズ",
+   "release": "2026-12-03",
+   "price": "めじるしチャーム110円／ミニバッグ220円／ミニトート550円",
+   "where": "全国のキャンドゥ（一部除く）、公式ネットショップ",
+   "desc": "『バンビ』『101匹わんちゃん』『ライオン・キング』『わんわん物語』を落ち着いた色合いでデザインした全44品番。店舗ごとに順次並ぶ。",
+   "url": "https://www.cinemacafe.net/article/2026/12/02/114617.html",
+   "src": "シネマカフェ",
+   "addedAt": "2026-12-04",
+   "chars": [
+    "バンビ",
+    "101匹わんちゃん",
+    "ライオン・キング",
+    "わんわん物語"
+   ],
+   "img": "https://www.cinemacafe.net/imgs/ogp_f/851313.jpg"
+  },
+  {
+   "id": "c-bape-mickey-1205",
+   "cat": "collab",
+   "grp": "アパレル",
+   "title": "BAPE × ディズニー「MICKEY & FRIENDS」2026秋冬",
+   "release": "2026-12-05",
+   "price": "メンズフルジップパーカー55,000円／キッズ27,500円〜",
+   "where": "A BATHING APE正規取扱店、BAPE.COM",
+   "desc": "迷彩柄やBABY MILOのグラフィックを使ったコラボで、シャークフーディーなどを大人用・子ども用で展開する。",
+   "url": "https://uptodate.tokyo/bape-x-disney-26fw-mickey-friends-collection/",
+   "src": "UP TO DATE",
+   "addedAt": "2026-12-04",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ],
+   "img": "https://uptodate.tokyo/wp-content/uploads/2026/11/IMG_7455_4CC95645-768x1024.jpeg"
+  },
+  {
+   "id": "c-fluffybrothers-toystory",
+   "cat": "collab",
+   "grp": "アパレル",
+   "title": "Fluffy BROTHERS『トイ・ストーリー』コレクション",
+   "release": "2026-12-02",
+   "price": "ロングTシャツ2,700円／トレーナー3,500円／サコッシュ2,900円",
+   "where": "Fluffy BROTHERS公式オンラインストア、楽天公式ショップ",
+   "desc": "子ども向けのラグランTシャツとトレーナー、エイリアン柄のサコッシュの限定3型。楽天では12/3から販売。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000008.000174521.html",
+   "src": "PR TIMES",
+   "addedAt": "2026-12-04",
+   "chars": [
+    "トイ・ストーリー"
+   ],
+   "img": "https://prcdn.freetls.fastly.net/release_image/174521/8/174521-8-bcaa0cea6219f95991b9ee7a226feac3-1100x600.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+  },
+  {
+   "id": "c-yunth-frozen-1201",
+   "cat": "collab",
+   "grp": "コスメ・美容",
+   "title": "Yunth『アナと雪の女王』限定パッケージ美容液",
+   "release": "2026-12-01",
+   "price": "—",
+   "where": "—",
+   "desc": "美容液2種（生VC美白美容液・生PDRN美容液）が、冬季・数量限定の『アナと雪の女王』パッケージで登場。",
+   "url": "https://mainichikirei.jp/article/20261128dog00m100000000a.html",
+   "src": "毎日キレイ",
+   "addedAt": "2026-12-04",
+   "chars": [
+    "アナと雪の女王"
+   ]
   }
  ],
  "lastRun": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "added": [
-   "s-ladytramp-maryquant"
+   "p-tds25-finale-0112",
+   "p-tds25-loungefly-0112",
+   "c-urbanresearch-holiday-1204",
+   "c-plaza-pixar-1204",
+   "c-cando-classic-1203",
+   "c-bape-mickey-1205",
+   "c-fluffybrothers-toystory",
+   "c-yunth-frozen-1201"
   ],
   "changed": [],
-  "summary": "ストアに『わんわん物語』×マリークワントを追加。公式サイトの取得が制限され、パーク公式の照合は実施できず"
+  "summary": "シー25周年フィナーレ（ラウンジフライ含む）とコラボ6件を追加"
  },
  "notes": {
   "collab": "他ブランド・企業とのコラボやライセンス商品。販売場所は各ブランドの店舗やサイトです。",
   "park": "東京ディズニーランド・シーのパーク内で売られるグッズ。多くは公式アプリのオンライン販売にも対応（入園日当日のみなど条件あり）。",
   "store": "ディズニーストア（店舗・公式オンライン）とディズニーフラッグシップ東京のグッズ。発売日当日の来店は予約制になることがあります。"
  },
- "updatedAt": "2026-12-03T04:55:00+09:00"
+ "updatedAt": "2026-12-04T04:54:52+09:00"
 }
