@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "addedAt": "2026-10-25",
-   "cat": "collab",
-   "chars": [
-    "アナと雪の女王"
-   ],
-   "desc": "炭酸ガスパックを『アナと雪の女王』デザインの限定パッケージで。ランダムでオリジナルステッカー付き。",
-   "grp": "コスメ・美容",
-   "id": "c-enisie-frozen-glowpack",
-   "img": "https://prcdn.freetls.fastly.net/release_image/101256/10/101256-10-39d79c86ed7a6dd59d4cc3e39e029272-2315x2322.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-   "price": "12,100円（5回分）",
-   "release": "2026-10-05",
-   "src": "PR TIMES（リズム）",
-   "title": "エニシー グローパック Queen『アナと雪の女王』限定パッケージ",
-   "url": "https://prtimes.jp/main/html/rd/p/000000010.000101256.html",
-   "where": "美容サロン、リズム公式EC"
-  },
-  {
    "addedAt": "2026-10-11-initial",
    "cat": "store",
    "chars": [
@@ -1986,14 +1969,14 @@
    "grp": "お正月2027",
    "title": "湯呑み型スーベニアカップ（ミッキー・ミニー・こひつじのダニー）",
    "release": "2026-12-26",
-   "price": "—",
+   "price": "対象デザート550円＋カップ付き900円",
    "where": "東京ディズニーリゾート内の一部レストラン",
-   "desc": "お正月イベントにあわせ、湯呑みの形をしたスーベニアカップが一部レストランで登場する。価格は記事では未確認。",
+   "desc": "お正月イベントにあわせ、こひつじのダニーなどを描いた湯呑み形のスーベニアカップが一部店舗で登場。対象デザートに追加料金を払って付ける。",
    "chars": [
     "ミッキー＆フレンズ"
    ],
-   "url": "https://animeanime.jp/article/2026/11/01/104389.html",
-   "src": "アニメ！アニメ！",
+   "url": "https://travel.watch.impress.co.jp/docs/news/2151250.html",
+   "src": "トラベル Watch",
    "addedAt": "2026-11-26"
   },
   {
@@ -2011,7 +1994,9 @@
    "src": "ディズニーストア公式",
    "title": "ディズニーストア 2027年 ラッキーバッグ／ラッキーボックス",
    "url": "https://www.disney.co.jp/store/news/new/if202611_04",
-   "where": "ディズニーストア.jp（予約）、ディズニーストア店舗（ラッキーバッグを1月1日から順次）"
+   "where": "ディズニーストア.jp（予約）、ディズニーストア店舗（ラッキーバッグを1月1日から順次）",
+   "deadline": "2026-12-18",
+   "deadlineNote": "オンライン予約締切（ラッキーバッグ・9:59まで予定）"
   },
   {
    "addedAt": "2026-11-04",
@@ -2022,13 +2007,14 @@
    "desc": "スマホゲーム『ディズニー スパークリンク・スターズ』をテーマにした一番くじ。詳細は今後公開予定。",
    "grp": "くじ・コンビニ",
    "id": "c-ichibankuji-sparklink",
-   "price": "—",
+   "price": "1回790円",
    "release": "2027-02-01",
    "releaseLabel": "2027年2月予定",
    "src": "一番くじ倶楽部",
    "title": "一番くじ『ディズニー スパークリンク・スターズ』",
    "url": "https://1kuji.com/products/disney_sparklink-stars",
-   "where": "一番くじ取扱店"
+   "where": "一番くじ取扱店",
+   "img": "https://assets.1kuji.com/uploads/product/top_banner/10807/dde8d6c8-4f0c-498b-9812-5cd11716e3be.webp"
   },
   {
    "addedAt": "2026-11-04",
@@ -2039,13 +2025,13 @@
    "desc": "アニメ版『ツイステッドワンダーランド』の一番くじ。賞品や価格の詳細は今後公開予定。",
    "grp": "くじ・コンビニ",
    "id": "c-ichibankuji-twst-anime",
-   "price": "—",
-   "release": "2027-03-01",
-   "releaseLabel": "2027年3月予定",
+   "price": "1回781円",
+   "release": "2027-03-20",
    "src": "一番くじ倶楽部",
    "title": "一番くじ『ディズニー ツイステッドワンダーランド ザ アニメーション』",
    "url": "https://1kuji.com/products/disney_tw9",
-   "where": "一番くじ取扱店"
+   "where": "セブン‐イレブン、イトーヨーカドー、ゆめタウンなど",
+   "img": "https://assets.1kuji.com/uploads/product/top_banner/10861/a54d57d4-4de4-42a1-91d4-b04e23bcebb7.webp"
   },
   {
    "addedAt": "2026-10-14",
@@ -2236,36 +2222,279 @@
    "grp": "コスメ・美容",
    "title": "Yunth『アナと雪の女王』限定パッケージ美容液",
    "release": "2026-12-01",
-   "price": "—",
-   "where": "—",
+   "price": "各3,960円",
+   "where": "ロフト、ハンズ、PLAZA、ドラッグストア、通販サイトなど",
    "desc": "美容液2種（生VC美白美容液・生PDRN美容液）が、冬季・数量限定の『アナと雪の女王』パッケージで登場。",
-   "url": "https://mainichikirei.jp/article/20261128dog00m100000000a.html",
-   "src": "毎日キレイ",
+   "url": "https://bestcalendar.jp/press/166013",
+   "src": "ベストカレンダー",
    "addedAt": "2026-12-04",
    "chars": [
     "アナと雪の女王"
+   ],
+   "img": "https://cdn.bestcalendar.jp/press-release-images/166013/1-large.webp"
+  },
+  {
+   "id": "s-winter-tabletop-1208",
+   "cat": "store",
+   "grp": "テーブルウェア",
+   "title": "WINTER TABLETOP（ベイマックス・スティッチの冬の食器）",
+   "release": "2026-12-08",
+   "price": "土鍋5,500円／どんぶり2,700円／湯のみ2,200円／とんすい1,600円",
+   "where": "ディズニーストア",
+   "desc": "ベイマックスとスティッチ柄の土鍋やとんすい、茶碗、箸など、冬の食卓向けの食器シリーズ。",
+   "url": "https://travel.watch.impress.co.jp/docs/news/2161933.html",
+   "src": "トラベル Watch",
+   "addedAt": "2026-12-05",
+   "chars": [
+    "ベイマックス",
+    "スティッチ"
+   ],
+   "img": "https://travel.watch.impress.co.jp/img/trw/list/2161/933/001.jpg"
+  },
+  {
+   "id": "s-pooh100-exclusive-1218",
+   "cat": "store",
+   "grp": "くまのプーさん100周年",
+   "title": "プーさん100周年 Noritake・モロゾフ・ミヨシラグ コラボ",
+   "release": "2026-12-18",
+   "price": "マグカップ2,200円／トート2,900円／クッキー缶1,500円／ラグ10,000円〜",
+   "where": "ディズニーストア店舗・公式オンライン",
+   "desc": "Noritakeさん描き下ろしの雑貨、モロゾフのクッキー缶、手作りラグが登場。ラグは12/18からオンラインで先行予約し、2027年4月ごろ販売予定。",
+   "url": "https://travel.watch.impress.co.jp/docs/news/2160895.html",
+   "src": "トラベル Watch",
+   "addedAt": "2026-12-05",
+   "chars": [
+    "くまのプーさん"
+   ],
+   "img": "https://travel.watch.impress.co.jp/img/trw/list/2160/895/001.jpg"
+  },
+  {
+   "id": "s-idolstyle-0105",
+   "cat": "store",
+   "grp": "ディズニーストア",
+   "title": "IDOL STYLE シリーズ",
+   "release": "2027-01-05",
+   "price": "—",
+   "where": "ディズニーストア店舗",
+   "desc": "1月5日発売の新シリーズ。一部店舗は発売日の購入に来店予約が必要で、受付は1月4日16時から。",
+   "url": "https://store.disney.co.jp/news-detail/?id=if20261204_102&isRSSFeed=true",
+   "src": "ディズニーストア公式",
+   "addedAt": "2026-12-05"
+  },
+  {
+   "id": "s-frozen-childhood-2612",
+   "cat": "store",
+   "grp": "アナと雪の女王",
+   "title": "DISNEY FROZEN CHILDHOOD MEMORIES",
+   "release": "2026-12-01",
+   "price": "—",
+   "where": "ディズニーストア",
+   "desc": "幼いころのアナとエルサなどを描いた、トートバッグやぬいぐるみキーホルダー、文具のシリーズ。",
+   "url": "https://dpost.jp/2026/11/24/wp-143770/",
+   "src": "Dpost",
+   "addedAt": "2026-12-05",
+   "releaseLabel": "2026年12月予定",
+   "chars": [
+    "アナと雪の女王"
    ]
+  },
+  {
+   "id": "s-estherkim-2612",
+   "cat": "store",
+   "grp": "ディズニーストア",
+   "title": "Illustrated by Esther Kim（ミニー＆デイジー）",
+   "release": "2026-12-01",
+   "price": "—",
+   "where": "ディズニーストア",
+   "desc": "エスター・キムさんがミニーとデイジーを描いたコレクション。ぬいぐるみキーホルダーなどが登場する。",
+   "url": "https://dpost.jp/2026/11/24/wp-143770/",
+   "src": "Dpost",
+   "addedAt": "2026-12-05",
+   "releaseLabel": "2026年12月予定",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ]
+  },
+  {
+   "id": "c-threeppy-cinderella-1207",
+   "cat": "collab",
+   "grp": "雑貨チェーン",
+   "title": "THREEPPY『シンデレラ』デザインシリーズ（全64種）",
+   "release": "2026-12-07",
+   "price": "220〜1,100円（エコバッグ550円／ステンレスボトル1,100円）",
+   "where": "THREEPPY店舗、ダイソーネットストア",
+   "desc": "ブルーとネイビーを基調にしたシンデレラの日用品シリーズ。12月7日から順次発売。",
+   "url": "https://nijimen.kusuguru.co.jp/topics/674727",
+   "src": "にじめん",
+   "addedAt": "2026-12-05",
+   "chars": [
+    "プリンセス"
+   ],
+   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/3e45a6e1b80440a7820527ad8daf8f7c.png"
+  },
+  {
+   "id": "c-tenma-fitschest-1201",
+   "cat": "collab",
+   "grp": "インテリア・収納",
+   "title": "天馬「フィッツチェスト」ディズニーデザイン（全4種）",
+   "release": "2026-12-01",
+   "price": "—",
+   "where": "天馬公式通販サイト",
+   "desc": "ミッキー＆フレンズとくまのプーさんのデザインを施した収納チェスト。",
+   "url": "https://prtimes.jp/main/html/rd/p/000000044.000072178.html",
+   "src": "PR TIMES（天馬）",
+   "addedAt": "2026-12-05",
+   "chars": [
+    "ミッキー＆フレンズ",
+    "くまのプーさん"
+   ],
+   "img": "https://prcdn.freetls.fastly.net/release_image/72178/44/72178-44-53e5f84e8ba5494df4e0906eae22f893-3900x3201.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+  },
+  {
+   "id": "c-avail-aristocats-1205",
+   "cat": "collab",
+   "grp": "雑貨チェーン",
+   "title": "アベイル『おしゃれキャット』グッズ（全10品種）",
+   "release": "2026-12-05",
+   "price": "550〜2,310円（メラミンプレート770円／収納ボックス2,310円）",
+   "where": "アベイル（一部店舗除く）、公式オンラインストア",
+   "desc": "マリーと子猫たちを描いた食器や収納雑貨。オンラインは当日12時から。",
+   "url": "https://nijimen.kusuguru.co.jp/topics/672276",
+   "src": "にじめん",
+   "addedAt": "2026-12-05",
+   "chars": [
+    "ディズニーの猫たち"
+   ],
+   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/1ee38d1304504fddbe2001c67e808958.png"
+  },
+  {
+   "id": "c-avail-stitch-men-1205",
+   "cat": "collab",
+   "grp": "アパレル",
+   "title": "アベイル「スティッチ」メンズプルオーバー",
+   "release": "2026-12-05",
+   "price": "2,750円／3,300円",
+   "where": "アベイル（一部店舗除く）、公式オンラインストア",
+   "desc": "ギターを弾くスティッチなどの刺しゅうを施したプルオーバー。",
+   "url": "https://nijimen.kusuguru.co.jp/topics/673578",
+   "src": "にじめん",
+   "addedAt": "2026-12-05",
+   "chars": [
+    "スティッチ"
+   ],
+   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/ab94b4412b0e4890b2cec639d8a87dc1.png"
+  },
+  {
+   "id": "c-avail-stitch-1212",
+   "cat": "collab",
+   "grp": "雑貨チェーン",
+   "title": "アベイル「スティッチ」グッズ（全11商品）",
+   "release": "2026-12-12",
+   "price": "770〜3,850円（トート3,850円／カードホルダー1,980円）",
+   "where": "アベイル、公式オンラインストア",
+   "desc": "スティッチ、エンジェル、スクランプのバッグやチャーム、カードホルダーなど。",
+   "url": "https://nijimen.kusuguru.co.jp/topics/676651",
+   "src": "にじめん",
+   "addedAt": "2026-12-05",
+   "chars": [
+    "スティッチ"
+   ],
+   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/c0bdbe764d4b4e5badabbe27606ef828.png"
+  },
+  {
+   "id": "c-avail-fukubukuro-2027",
+   "cat": "collab",
+   "grp": "福袋",
+   "title": "アベイル ディズニーキャラクターデザイン福袋",
+   "release": "2026-12-19",
+   "price": "レディース5点セット5,500円／ルームウェア3,300円／ソックス等1,100円",
+   "where": "アベイル店舗（オンラインは12/1から先行販売）",
+   "desc": "バズとジェシーのレディース5点セットなどの福袋。レディース福袋のオンライン予約は12/5の23時まで。",
+   "url": "https://nijimen.kusuguru.co.jp/topics/671013",
+   "src": "にじめん",
+   "addedAt": "2026-12-05",
+   "deadline": "2026-12-05",
+   "deadlineNote": "オンライン予約締切（レディース福袋）",
+   "chars": [
+    "トイ・ストーリー",
+    "スティッチ",
+    "ズートピア",
+    "スター・ウォーズ"
+   ],
+   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/ed1f18c8c3374be9a56319cf991313b8.webp"
+  },
+  {
+   "id": "c-gashapon-bonbondrop-mini",
+   "cat": "collab",
+   "grp": "カプセルトイ",
+   "title": "ガシャポン「ディズニーキャラクター」ボンボンドロップミニチュアチャーム",
+   "release": "2026-12-21",
+   "price": "1回400円（全5種）",
+   "where": "ガシャポン設置店",
+   "desc": "ボンボンドロップシールを再現したミニチュアチャーム。",
+   "url": "https://www.inside-games.jp/article/2026/12/01/191897.html",
+   "src": "インサイド",
+   "addedAt": "2026-12-05",
+   "releaseLabel": "12月第4週",
+   "chars": [
+    "ズートピア",
+    "ベイマックス",
+    "モンスターズ・インク",
+    "スティッチ",
+    "くまのプーさん"
+   ],
+   "img": "https://www.inside-games.jp/imgs/ogp_f/1814604.jpg"
+  },
+  {
+   "id": "c-shimamura-socks-happybag-1121",
+   "cat": "collab",
+   "grp": "雑貨チェーン",
+   "title": "しまむら ディズニー巾着付きソックスハッピーバッグ（6足入り）",
+   "release": "2026-11-21",
+   "price": "1,100円",
+   "where": "しまむら、しまむらパーク",
+   "desc": "レディースとキッズ向けの、巾着が付いた靴下6足のセット。",
+   "url": "https://www.inside-games.jp/article/2026/11/20/191326.html",
+   "src": "インサイド",
+   "addedAt": "2026-12-05",
+   "chars": [
+    "ナイトメアー・ビフォア・クリスマス",
+    "モンスターズ・インク",
+    "レミーのおいしいレストラン"
+   ],
+   "img": "https://www.inside-games.jp/imgs/ogp_f/1808942.jpg"
   }
  ],
  "lastRun": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "added": [
-   "p-tds25-finale-0112",
-   "p-tds25-loungefly-0112",
-   "c-urbanresearch-holiday-1204",
-   "c-plaza-pixar-1204",
-   "c-cando-classic-1203",
-   "c-bape-mickey-1205",
-   "c-fluffybrothers-toystory",
-   "c-yunth-frozen-1201"
+   "s-winter-tabletop-1208",
+   "s-pooh100-exclusive-1218",
+   "s-idolstyle-0105",
+   "s-frozen-childhood-2612",
+   "s-estherkim-2612",
+   "c-threeppy-cinderella-1207",
+   "c-tenma-fitschest-1201",
+   "c-avail-aristocats-1205",
+   "c-avail-stitch-men-1205",
+   "c-avail-stitch-1212",
+   "c-avail-fukubukuro-2027",
+   "c-gashapon-bonbondrop-mini",
+   "c-shimamura-socks-happybag-1121"
   ],
-  "changed": [],
-  "summary": "シー25周年フィナーレ（ラウンジフライ含む）とコラボ6件を追加"
+  "changed": [
+   "c-yunth-frozen-1201",
+   "c-ichibankuji-sparklink",
+   "c-ichibankuji-twst-anime",
+   "s-lucky-2027",
+   "p-newyear-souvenircup-2027"
+  ],
+  "summary": "公式ストア5件とコラボ8件を追加、価格・発売日・予約締切など5件を更新"
  },
  "notes": {
   "collab": "他ブランド・企業とのコラボやライセンス商品。販売場所は各ブランドの店舗やサイトです。",
   "park": "東京ディズニーランド・シーのパーク内で売られるグッズ。多くは公式アプリのオンライン販売にも対応（入園日当日のみなど条件あり）。",
   "store": "ディズニーストア（店舗・公式オンライン）とディズニーフラッグシップ東京のグッズ。発売日当日の来店は予約制になることがあります。"
  },
- "updatedAt": "2026-12-04T04:54:52+09:00"
+ "updatedAt": "2026-12-05T04:57:23+09:00"
 }
