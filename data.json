@@ -2433,7 +2433,7 @@
    "grp": "コンビニ",
    "title": "ローソン×ディズニー「Disney shopping collection」第6弾『ベイマックス』",
    "release": "2026-12-08",
-   "price": "—",
+   "price": "コレクションバッジ1,320円／刺繍ミニトート1,430円",
    "where": "ローソン（店頭）",
    "desc": "ローソン限定グッズシリーズ第6弾。『ベイマックス』のコレクションバッジ（全5種）や刺繡ミニトートなどが登場する。",
    "chars": [
@@ -2441,7 +2441,8 @@
    ],
    "url": "https://www.lawson.co.jp/lab/entertainment/art/1532516_5839.html",
    "src": "ローソン公式",
-   "addedAt": "2026-12-08"
+   "addedAt": "2026-12-08",
+   "img": "https://www.lawson.co.jp/lab/entertainment/art/__icsFiles/afieldfile/2026/11/25/baymax_kv_b.jpg"
   },
   {
    "id": "p-tdl-tissue-1210",
@@ -2455,21 +2456,200 @@
    "url": "https://www.tokyodisneyresort.jp/tdl/goods/comingsoon/",
    "src": "東京ディズニーリゾート公式",
    "addedAt": "2026-12-08"
+  },
+  {
+   "id": "p-tds25-capsule2-resale",
+   "cat": "park",
+   "grp": "東京ディズニーシー25周年",
+   "title": "25周年カプセルトイ第2弾（ミッキーのキーチェーン）再販売",
+   "release": "2026-12-21",
+   "price": "1回500円",
+   "where": "シー：マーメイドトレジャーなど",
+   "desc": "周年アートの衣装を着たミッキーのキーチェーンが再び登場予定。2027年1月中下旬ごろまでの見込みで、開始時期は変わる可能性があります。",
+   "url": "https://mediadogs.jp/2026/12/01/tds-capsule-toy-shop/",
+   "src": "mediadogs",
+   "addedAt": "2026-12-09",
+   "releaseLabel": "12月下旬予定",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ]
+  },
+  {
+   "id": "c-avail-twst-chef-1212",
+   "cat": "collab",
+   "grp": "アパレル",
+   "title": "アベイル『ツイステッドワンダーランド』シェフ姿の寮長グッズ",
+   "release": "2026-12-12",
+   "price": "—",
+   "where": "全国のアベイル",
+   "desc": "色とりどりのコックコートを着た7人の寮長をデザインしたグッズ。商品内容と価格はこの時点で未発表です。",
+   "url": "https://collabo-cafe.com/events/collabo/twisted-wonderland-fashion-avail-chef-2026",
+   "src": "コラボカフェ",
+   "addedAt": "2026-12-09",
+   "chars": [
+    "ツイステッドワンダーランド"
+   ],
+   "img": "https://collabo-cafe.com/wp-content/uploads/twisted-wonderland-fashion-avail-chef-2026-featured.jpg"
+  },
+  {
+   "id": "c-gashapon-princess-mirror",
+   "cat": "collab",
+   "grp": "カプセルトイ",
+   "title": "ガシャポン『ディズニープリンセス コンパクトミラー』",
+   "release": "2026-12-21",
+   "price": "1回500円",
+   "where": "全国のカプセル自販機",
+   "desc": "ラプンツェルやアリエルなど5人のプリンセスをモチーフにした、小物入れ付きのミラー。全5種です。",
+   "url": "https://collabo-cafe.com/events/collabo/disney-princess-compact-mirror-gashapon-2026",
+   "src": "コラボカフェ",
+   "addedAt": "2026-12-09",
+   "releaseLabel": "12月下旬",
+   "chars": [
+    "プリンセス",
+    "美女と野獣"
+   ],
+   "img": "https://collabo-cafe.com/wp-content/uploads/c913328dfb2adea67c346820e2b94dc9.jpg"
+  },
+  {
+   "id": "c-shimamura-fukubukuro-2027",
+   "cat": "collab",
+   "grp": "福袋",
+   "title": "しまむら ディズニー2027年福袋・ハッピーバッグ",
+   "release": "2026-12-19",
+   "price": "バッグ5点セット3,300円／収納ボックス3点1,100円ほか",
+   "where": "しまむら",
+   "desc": "バッグ、タオル、寝具などのセットが12月19日から店頭に並び、一部は2027年1月1日発売。商品ごとに発売日や取り扱いが異なります。",
+   "url": "https://puchipurabu.com/shimamura-disney-261201/",
+   "src": "ぷちぷらぶ",
+   "addedAt": "2026-12-09",
+   "chars": [
+    "ミッキー＆フレンズ",
+    "トイ・ストーリー",
+    "スティッチ",
+    "ズートピア",
+    "アナと雪の女王"
+   ],
+   "img": "https://puchipurabu.com/wp-content/uploads/2026/11/shima-fuku-27-28.jpg"
+  },
+  {
+   "id": "c-birthday-fukubukuro-2027",
+   "cat": "collab",
+   "grp": "福袋",
+   "title": "バースデイ ディズニー2027年福袋・ハッピーバッグ",
+   "release": "2026-12-16",
+   "price": "タオル10点1,100円／お出かけグッズ5点3,300円ほか",
+   "where": "バースデイ",
+   "desc": "子ども向けの衣料や入園グッズなどのセット。12月16日と2027年1月1日など、商品により店頭発売日が分かれます。",
+   "url": "https://puchipurabu.com/fukubukuro-birthday-disney/",
+   "src": "ぷちぷらぶ",
+   "addedAt": "2026-12-09",
+   "chars": [
+    "プリンセス",
+    "アナと雪の女王",
+    "トイ・ストーリー",
+    "ズートピア",
+    "くまのプーさん"
+   ],
+   "img": "https://puchipurabu.com/wp-content/uploads/2026/11/birth-fuku-27-56.jpg"
+  },
+  {
+   "id": "c-maisondefleur-mm-1205",
+   "cat": "collab",
+   "grp": "バッグ・雑貨",
+   "title": "Maison de FLEUR ミッキー＆ミニー 顔モチーフのバッグ・小物",
+   "release": "2026-12-05",
+   "price": "ポーチ4,700円／ショルダーバッグ13,200円",
+   "where": "Maison de FLEUR",
+   "desc": "ミッキーとミニーの顔を大きくあしらったバッグ、ポーチ、キーリングなどのシリーズです。",
+   "url": "https://ure.pia.co.jp/articles/-/3575473",
+   "src": "ウレぴあ総研",
+   "addedAt": "2026-12-09",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ],
+   "img": "https://urepia.ismcdn.jp/mwimgs/6/8/-/img_6822503a11facccd7e412de4134fa554126582.jpg"
+  },
+  {
+   "id": "c-shimamura-ainoeri-1208",
+   "cat": "collab",
+   "grp": "アパレル",
+   "title": "しまむら×愛野えり ディズニーコレクション第4弾",
+   "release": "2026-12-08",
+   "price": "—",
+   "where": "しまむら（一部店舗・オンライン）",
+   "desc": "ミッキー、プーさん、アリス、アナ雪をテーマにした全74点のコラボ。クラシカルな服や小物がそろいます。",
+   "url": "https://hashout.jp/sns/15345/",
+   "src": "hashout",
+   "addedAt": "2026-12-09",
+   "chars": [
+    "ミッキー＆フレンズ",
+    "くまのプーさん",
+    "ふしぎの国のアリス",
+    "アナと雪の女王"
+   ],
+   "img": "https://hashout.jp/wp-content/uploads/2026/12/sba0699f-img-1200x675.png"
+  },
+  {
+   "id": "c-shimamura-kaho-1208",
+   "cat": "collab",
+   "grp": "アパレル",
+   "title": "しまむら×kaho ディズニーコラボ（イヤーマフラー・アクセサリー）",
+   "release": "2026-12-08",
+   "price": "—",
+   "where": "しまむら（一部店舗・しまむらパーク）",
+   "desc": "ズートピア、プーさん、ダンボのイヤーマフラー全5種が登場。イヤリングなどはオンラインの受注生産です。",
+   "url": "https://www.oricon.co.jp/news/2498040/full/",
+   "src": "ORICON NEWS",
+   "addedAt": "2026-12-09",
+   "deadline": "2026-12-20",
+   "deadlineNote": "アクセサリー等の受注締切",
+   "chars": [
+    "ズートピア",
+    "くまのプーさん",
+    "ダンボ"
+   ],
+   "img": "https://contents.oricon.co.jp/upimg/news/2499000/2498040/20261202_120437_p_o_44822118.jpg"
+  },
+  {
+   "id": "c-loewe-nightmare-1112",
+   "cat": "collab",
+   "grp": "ファッション",
+   "title": "ロエベ×『ナイトメアー・ビフォア・クリスマス』コレクション",
+   "release": "2026-11-12",
+   "price": "68,200円〜902,000円",
+   "where": "ロエベ店舗・公式オンライン",
+   "desc": "ジャック、サリー、ゼロをモチーフにしたバッグや財布などのコレクション。日本限定バッグもあります。",
+   "url": "https://www.cinemacafe.net/article/2026/11/09/113958.html",
+   "src": "シネマカフェ",
+   "addedAt": "2026-12-09",
+   "chars": [
+    "ナイトメアー・ビフォア・クリスマス"
+   ],
+   "img": "https://www.cinemacafe.net/imgs/ogp_f/845483.webp"
   }
  ],
  "lastRun": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "added": [
-   "c-lawson-baymax-1208",
-   "p-tdl-tissue-1210"
+   "p-tds25-capsule2-resale",
+   "c-avail-twst-chef-1212",
+   "c-gashapon-princess-mirror",
+   "c-shimamura-fukubukuro-2027",
+   "c-birthday-fukubukuro-2027",
+   "c-maisondefleur-mm-1205",
+   "c-shimamura-ainoeri-1208",
+   "c-shimamura-kaho-1208",
+   "c-loewe-nightmare-1112"
   ],
-  "changed": [],
-  "summary": "新着2件（ローソン第6弾ベイマックス、ランドのティッシュボックスカバー）、古い2件を削除。公式販売予定ページと照合済み"
+  "changed": [
+   "c-lawson-baymax-1208"
+  ],
+  "summary": "新着9件（福袋、しまむらコラボ、ロエベなど）、ローソン第6弾の価格を確定。パーク公式の販売予定ページは今回取得できず未照合"
  },
  "notes": {
   "collab": "他ブランド・企業とのコラボやライセンス商品。販売場所は各ブランドの店舗やサイトです。",
   "park": "東京ディズニーランド・シーのパーク内で売られるグッズ。多くは公式アプリのオンライン販売にも対応（入園日当日のみなど条件あり）。",
   "store": "ディズニーストア（店舗・公式オンライン）とディズニーフラッグシップ東京のグッズ。発売日当日の来店は予約制になることがあります。"
  },
- "updatedAt": "2026-12-08T04:55:00+09:00"
+ "updatedAt": "2026-12-09T04:56:38+09:00"
 }
