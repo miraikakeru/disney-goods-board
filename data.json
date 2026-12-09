@@ -1,57 +1,6 @@
 {
  "items": [
   {
-   "addedAt": "2026-10-13",
-   "cat": "collab",
-   "chars": [
-    "ミッキー＆フレンズ"
-   ],
-   "desc": "GDCがミッキーマウスをあしらったホリデー向けのスウェットとTシャツの2型を発売。",
-   "grp": "アパレル",
-   "id": "c-gdc-holiday",
-   "img": "https://www.fullress.com/wp-content/uploads/2026/10/1111qGaregwegsd-1-768x959.jpg",
-   "price": "Crew Sweat 29,700円／Tee 13,200円",
-   "release": "2026-10-12",
-   "src": "fullress",
-   "title": "Disney Mickey Mouse × GDC “Holiday Special”",
-   "url": "https://www.fullress.com/disney-mickey-mouse-gdc-holiday-special/",
-   "where": "GDC オフィシャルオンラインストア"
-  },
-  {
-   "addedAt": "2026-10-15",
-   "cat": "collab",
-   "chars": [
-    "ズートピア"
-   ],
-   "desc": "ローソン限定のディズニーグッズシリーズ第5弾として、『ズートピア』のめじるしアクリルチャームやステッカー類が店頭に登場。",
-   "grp": "コンビニ",
-   "id": "c-lawson-zootopia",
-   "img": "https://convenicheck.com/wp-content/uploads/2026/10/lawson_zootpiagd26101.jpg",
-   "price": "—",
-   "release": "2026-10-13",
-   "src": "コンビニチェック",
-   "title": "ローソン×ディズニー「Disney shopping collection」第5弾『ズートピア』",
-   "url": "https://convenicheck.com/newitem/newit_lawson/137843/",
-   "where": "ローソン"
-  },
-  {
-   "addedAt": "2026-10-19",
-   "cat": "collab",
-   "chars": [
-    "トイ・ストーリー"
-   ],
-   "desc": "きらきら素材のキッチンスポンジにウッディ柄が加わり、バズ・エイリアンとあわせて3柄に。",
-   "grp": "キッチン雑貨",
-   "id": "c-skater-kirameki-woody",
-   "img": "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/premium/wp-content/uploads/sites/5/2026/10/17164312/news_image_001-9-4.jpg",
-   "price": "各440円",
-   "release": "2026-10-13",
-   "src": "キャラホビ",
-   "title": "スケーター キラメキキッチンスポンジ『トイ・ストーリー』ウッディ",
-   "url": "https://premium.gamepedia.jp/hobby/archives/278048",
-   "where": "スケーター公式オンラインショップ、全国の量販店・雑貨店"
-  },
-  {
    "addedAt": "2026-10-14",
    "cat": "collab",
    "chars": [
@@ -1795,7 +1744,7 @@
    "grp": "書籍",
    "id": "c-disney-poster-collection-book",
    "img": "https://prcdn.freetls.fastly.net/release_image/9728/2403/9728-2403-b668bf5795c71fcf185e96e4c78709d6-970x600.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-   "price": "—",
+   "price": "3,740円",
    "release": "2026-12-10",
    "src": "PR TIMES",
    "title": "『ディズニー ポスターコレクション』（世界文化社）",
@@ -2575,11 +2524,11 @@
    "grp": "アパレル",
    "title": "しまむら×愛野えり ディズニーコレクション第4弾",
    "release": "2026-12-08",
-   "price": "—",
-   "where": "しまむら（一部店舗・オンライン）",
+   "price": "ワンピース10,989円／バッグ4,950〜6,600円／ハット2,189円",
+   "where": "しまむら（一部店舗・オンライン。受注生産・オンライン限定品あり）",
    "desc": "ミッキー、プーさん、アリス、アナ雪をテーマにした全74点のコラボ。クラシカルな服や小物がそろいます。",
-   "url": "https://hashout.jp/sns/15345/",
-   "src": "hashout",
+   "url": "https://puchipurabu.com/shimamura-ainoeri/",
+   "src": "プチプラ部",
    "addedAt": "2026-12-09",
    "chars": [
     "ミッキー＆フレンズ",
@@ -2626,30 +2575,109 @@
     "ナイトメアー・ビフォア・クリスマス"
    ],
    "img": "https://www.cinemacafe.net/imgs/ogp_f/845483.webp"
+  },
+  {
+   "id": "c-avail-nightmare-chipdale-1212",
+   "cat": "collab",
+   "grp": "アパレル",
+   "title": "アベイル チップ＆デール／ナイトメアー／フランケンウィニーのプルオーバー・サンダル",
+   "release": "2026-12-12",
+   "price": "プルオーバー2,750〜3,300円／サンダル2,750円",
+   "where": "アベイル店舗・公式オンラインストア（12時から）",
+   "desc": "チップ＆デールとクラリス、ジャック、スパーキーをデザインしたレディース向けアイテム。フランケンウィニーはサンダルも出ます。",
+   "chars": [
+    "ミッキー＆フレンズ",
+    "ナイトメアー・ビフォア・クリスマス",
+    "フランケンウィニー"
+   ],
+   "url": "https://nijimen.kusuguru.co.jp/topics/679528",
+   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/8328cdcbce9140ac9c2657f0ce37236d.png",
+   "src": "にじめん",
+   "addedAt": "2026-12-10"
+  },
+  {
+   "id": "c-tokyobanana-minnie-parfait-1211",
+   "cat": "collab",
+   "grp": "お菓子",
+   "title": "東京ばな奈 ミニーマウス『いちごパフェ風ケーキ』＆限定グッズ",
+   "release": "2026-12-11",
+   "price": "4個入895円／8個入1,780円／エコバッグ1,200円／タンブラー2,890円",
+   "where": "東京ばな奈各店・通販（12/7から東京駅で先行販売）",
+   "desc": "ミニーマウスをテーマにした新作スイーツと全6種の限定グッズ。販売は2027年4月中旬ごろまでの予定です。",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000002198.000025606.html",
+   "img": "https://prcdn.freetls.fastly.net/release_image/25606/2198/25606-2198-16e91d9d5e9eb435cddc3bfa8c096d7b-1000x692.jpg",
+   "src": "PR TIMES",
+   "addedAt": "2026-12-10"
+  },
+  {
+   "id": "c-madhappy-disney-1127",
+   "cat": "collab",
+   "grp": "アパレル",
+   "title": "Madhappy × Disney 新コレクション",
+   "release": "2026-11-27",
+   "price": "Tシャツ17,600円／フリースフーディー40,700円／ニットボンバー56,100円",
+   "where": "Madhappy Tokyo Store・公式オンラインストア",
+   "desc": "ミッキーやプルートなどをあしらったアパレルと小物のコラボ。商品によって発売時期が異なります。",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000054.000140715.html",
+   "img": "https://prcdn.freetls.fastly.net/release_image/140715/54/140715-54-5c8dfcf4b29f30920ad42cc27888c253-1080x1350.jpg",
+   "src": "PR TIMES",
+   "addedAt": "2026-12-10"
+  },
+  {
+   "id": "p-tds25-popcornbucket-0112",
+   "cat": "park",
+   "grp": "東京ディズニーシー25周年",
+   "title": "25周年 3段折りたたみ式ポップコーンバケット",
+   "release": "2027-01-12",
+   "until": "2027-04-11",
+   "price": "3,300円（ポップコーン付き）",
+   "where": "東京ディズニーシー：ポップコーンワゴン",
+   "desc": "2001年の開業時に売られた形を踏まえた折りたたみ式バケット。1会計につき1人1個までです。",
+   "url": "https://travel.watch.impress.co.jp/docs/news/2161704.html",
+   "img": "https://travel.watch.impress.co.jp/img/trw/list/2161/704/001.jpg",
+   "src": "トラベル Watch",
+   "addedAt": "2026-12-10"
+  },
+  {
+   "id": "p-tds-anniv-capsule-2027",
+   "cat": "park",
+   "grp": "東京ディズニーシー25周年",
+   "title": "歴代の周年グッズをモチーフにしたカプセルトイ",
+   "release": "2027-01-01",
+   "releaseLabel": "2027年1月予定",
+   "price": "—",
+   "where": "東京ディズニーシー",
+   "desc": "過去の周年グッズがカプセルトイになって期間限定で登場すると報じられています。日付と価格は未確認です。",
+   "url": "https://article.auone.jp/7ce8cfca-f967-4a05-a223-a0bcc337b652",
+   "src": "クランクイン！（au Webポータル）",
+   "addedAt": "2026-12-10"
   }
  ],
  "lastRun": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "added": [
-   "p-tds25-capsule2-resale",
-   "c-avail-twst-chef-1212",
-   "c-gashapon-princess-mirror",
-   "c-shimamura-fukubukuro-2027",
-   "c-birthday-fukubukuro-2027",
-   "c-maisondefleur-mm-1205",
-   "c-shimamura-ainoeri-1208",
-   "c-shimamura-kaho-1208",
-   "c-loewe-nightmare-1112"
+   "c-avail-nightmare-chipdale-1212",
+   "c-tokyobanana-minnie-parfait-1211",
+   "c-madhappy-disney-1127",
+   "p-tds25-popcornbucket-0112",
+   "p-tds-anniv-capsule-2027"
   ],
   "changed": [
-   "c-lawson-baymax-1208"
+   "c-disney-poster-collection-book",
+   "c-shimamura-ainoeri-1208"
   ],
-  "summary": "新着9件（福袋、しまむらコラボ、ロエベなど）、ローソン第6弾の価格を確定。パーク公式の販売予定ページは今回取得できず未照合"
+  "summary": "新着5件（アベイル、東京ばな奈、Madhappy、シー25周年2件）、価格確定2件。パーク公式とディズニーストア公式は今回取得できず未照合"
  },
  "notes": {
   "collab": "他ブランド・企業とのコラボやライセンス商品。販売場所は各ブランドの店舗やサイトです。",
   "park": "東京ディズニーランド・シーのパーク内で売られるグッズ。多くは公式アプリのオンライン販売にも対応（入園日当日のみなど条件あり）。",
   "store": "ディズニーストア（店舗・公式オンライン）とディズニーフラッグシップ東京のグッズ。発売日当日の来店は予約制になることがあります。"
  },
- "updatedAt": "2026-12-09T04:56:38+09:00"
+ "updatedAt": "2026-12-10T04:55:51+09:00"
 }
