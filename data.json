@@ -1,75 +1,6 @@
 {
  "items": [
   {
-   "addedAt": "2026-10-14",
-   "cat": "collab",
-   "chars": [
-    "ミッキー＆フレンズ"
-   ],
-   "desc": "宇宙モチーフのミッキー＆フレンズを、スニーカー「Super-Star」やボンバージャケット、キャップなどに展開。10/23に銀座でその場でデザインを加えるCo-Creationイベントも開催。",
-   "grp": "アパレル",
-   "id": "c-goldengoose-mickey",
-   "img": "https://prcdn.freetls.fastly.net/release_image/122351/34/122351-34-acb21701b2fd2fc9e7fa1e637d986acc-1920x1080.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-   "price": "—",
-   "release": "2026-10-14",
-   "releaseLabel": "10月14日発表・販売中",
-   "src": "PR TIMES",
-   "title": "Golden Goose × ディズニー「ミッキー＆フレンズ」カプセルコレクション",
-   "url": "https://prtimes.jp/main/html/rd/p/000000034.000122351.html",
-   "where": "Golden Goose 直営限定店舗（HAUS Tokyo 銀座、心斎橋など）、公式オンラインストア"
-  },
-  {
-   "addedAt": "2026-10-11-initial",
-   "cat": "store",
-   "chars": [
-    "くまのプーさん"
-   ],
-   "desc": "原作100周年プロジェクト「HAPPIER WITH YOU.」の記念コレクション。",
-   "grp": "くまのプーさん100周年",
-   "id": "s-pooh100-collection",
-   "img": "https://asset.watch.impress.co.jp/img/trw/docs/2144/427/006_m.jpg",
-   "price": "ぬいぐるみ3,800円／トート3,300円／カップ＆ソーサー3,500円",
-   "release": "2026-10-14",
-   "src": "トラベル Watch",
-   "title": "100 Years of Winnie the Pooh コレクション",
-   "url": "https://travel.watch.impress.co.jp/docs/news/2144427.html",
-   "where": "ディズニーストア"
-  },
-  {
-   "addedAt": "2026-10-12",
-   "cat": "park",
-   "chars": [
-    "ミッキー＆フレンズ"
-   ],
-   "desc": "ドナルドをあしらったクッションやティッシュボックスカバー、バススポンジなど、家で使える雑貨のシリーズ。",
-   "grp": "ドナルドダック",
-   "id": "p-donald-home",
-   "img": "https://urepia.ismcdn.jp/mwimgs/d/0/-/img_d0a11b25f572f1f8d1036e21f92077b5109873.jpg",
-   "price": "クッション3,500円／シートクッション3,900円／トート4,600円",
-   "release": "2026-10-15",
-   "src": "ウレぴあ総研",
-   "title": "ドナルドダックのおうちグッズ",
-   "url": "https://ure.pia.co.jp/articles/-/3466913",
-   "where": "ランド：ホームストア、シー：ヴィラ・ドナルド・ホームショップ"
-  },
-  {
-   "addedAt": "2026-10-12",
-   "cat": "park",
-   "chars": [
-    "ミッキー＆フレンズ"
-   ],
-   "desc": "写真家・浅田政志さんがパークで撮影したミッキーたちの写真を使った25周年グッズ。ポーチやレジャーシートもある。",
-   "grp": "東京ディズニーシー25周年",
-   "id": "p-tds25-imagining",
-   "img": "https://urepia.ismcdn.jp/mwimgs/f/6/-/img_f61e4da69bf85c599689b8bb1c61f3f383382.jpg",
-   "price": "トートバッグ3,700円／ブランケット6,000円／ショッピングバッグ2,500円",
-   "release": "2026-10-15",
-   "src": "ウレぴあ総研",
-   "title": "イマジニング・ザ・マジック 25周年グッズ",
-   "url": "https://ure.pia.co.jp/articles/-/3447712",
-   "where": "両パーク"
-  },
-  {
    "addedAt": "2026-10-17",
    "cat": "collab",
    "chars": [
@@ -2657,27 +2588,93 @@
    "url": "https://article.auone.jp/7ce8cfca-f967-4a05-a223-a0bcc337b652",
    "src": "クランクイン！（au Webポータル）",
    "addedAt": "2026-12-10"
+  },
+  {
+   "id": "c-avail-kingdomhearts-1212",
+   "cat": "collab",
+   "grp": "雑貨チェーン",
+   "title": "アベイル『キングダム ハーツ』グッズ",
+   "release": "2026-12-12",
+   "price": "770〜1,650円（巾着770円／アクリルスタンド1,650円／マフラータオル1,320円）",
+   "where": "アベイル、公式オンラインストア（12時から）",
+   "desc": "ソラや王様、ロクサスたちを描いたバッグ、チャーム、本の形のクッションなど。購入は1商品につき1点まで。",
+   "chars": [
+    "キングダム ハーツ",
+    "ミッキー＆フレンズ"
+   ],
+   "url": "https://www.famitsu.com/article/202612/96707",
+   "img": "https://cimg.kgl-systems.io/camion/files/96707/thumbnail_KeeW.jpg?x=1280",
+   "src": "ファミ通.com",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "id": "c-ooedoonsen-disney-1210",
+   "cat": "collab",
+   "grp": "雑貨",
+   "title": "大江戸温泉物語グループ限定 ミッキー＆ミニー旅デザイングッズ",
+   "release": "2026-12-10",
+   "price": "マルチチャーム・ピンバッジ各550円／ハンカチ990円／巾着1,100円／エコバッグ1,490円",
+   "where": "大江戸温泉物語グループの54施設",
+   "desc": "日本を旅するミッキーとミニーを描いた全7アイテム。各ホテルでチェックイン時から順次販売され、予約はできません。",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ],
+   "url": "https://prtimes.jp/main/html/rd/p/000000797.000018653.html",
+   "img": "https://prcdn.freetls.fastly.net/release_image/18653/797/18653-797-3abe94cd926803e265933fb0136ff10a-3900x2775.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+   "src": "PR TIMES",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "id": "p-minnies-funderland-2027",
+   "cat": "park",
+   "grp": "ディズニー・パルパルーザ",
+   "title": "“ミニーのファンダーランド” スペシャルグッズ",
+   "release": "2027-01-12",
+   "price": "—",
+   "where": "東京ディズニーランド",
+   "desc": "パルパルーザ最終回のグッズ。別売りのアクセサリーで飾り替えできるワンドやカチューシャなどが登場します。",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ],
+   "url": "https://travel.watch.impress.co.jp/docs/news/2153415.html",
+   "img": "https://travel.watch.impress.co.jp/img/trw/list/2153/415/002.jpg",
+   "src": "トラベル Watch",
+   "addedAt": "2026-12-11"
+  },
+  {
+   "id": "c-hottoys-stitch-doom-2027",
+   "cat": "collab",
+   "grp": "フィギュア・ホビー",
+   "title": "ホットトイズ「スティッチ／ドクター・ドゥーム」フィギュア",
+   "release": "2027-03-01",
+   "releaseLabel": "2027年3月予定",
+   "price": "45,000円",
+   "where": "トイサピエンスなど（予約受付中）",
+   "desc": "スティッチがマーベルのドクター・ドゥームの衣装をまとった、全高約39cmのふわふわしたフィギュア。",
+   "chars": [
+    "スティッチ"
+   ],
+   "url": "https://www.cinemacafe.net/article/2026/12/06/114715.html",
+   "img": "https://www.cinemacafe.net/imgs/ogp_f/852249.jpg",
+   "src": "シネマカフェ",
+   "addedAt": "2026-12-11"
   }
  ],
  "lastRun": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "added": [
-   "c-avail-nightmare-chipdale-1212",
-   "c-tokyobanana-minnie-parfait-1211",
-   "c-madhappy-disney-1127",
-   "p-tds25-popcornbucket-0112",
-   "p-tds-anniv-capsule-2027"
+   "c-avail-kingdomhearts-1212",
+   "c-ooedoonsen-disney-1210",
+   "p-minnies-funderland-2027",
+   "c-hottoys-stitch-doom-2027"
   ],
-  "changed": [
-   "c-disney-poster-collection-book",
-   "c-shimamura-ainoeri-1208"
-  ],
-  "summary": "新着5件（アベイル、東京ばな奈、Madhappy、シー25周年2件）、価格確定2件。パーク公式とディズニーストア公式は今回取得できず未照合"
+  "changed": [],
+  "summary": "新着4件（アベイル、大江戸温泉物語、ミニーのファンダーランド、ホットトイズ）。ランドの販売予定グッズとディズニーストアの公式ニュースは取得できず未照合"
  },
  "notes": {
   "collab": "他ブランド・企業とのコラボやライセンス商品。販売場所は各ブランドの店舗やサイトです。",
   "park": "東京ディズニーランド・シーのパーク内で売られるグッズ。多くは公式アプリのオンライン販売にも対応（入園日当日のみなど条件あり）。",
   "store": "ディズニーストア（店舗・公式オンライン）とディズニーフラッグシップ東京のグッズ。発売日当日の来店は予約制になることがあります。"
  },
- "updatedAt": "2026-12-10T04:55:51+09:00"
+ "updatedAt": "2026-12-11T04:56:20+09:00"
 }
