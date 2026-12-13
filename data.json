@@ -1,23 +1,6 @@
 {
  "items": [
   {
-   "addedAt": "2026-10-17",
-   "cat": "collab",
-   "chars": [
-    "ツイステッドワンダーランド"
-   ],
-   "desc": "ナイトレイブンカレッジの制服や式典服をイメージしたシャツやジャケット。シャツは7寮のカラー展開。",
-   "grp": "アパレル",
-   "id": "c-axesfemme-twst",
-   "img": "https://tfi.gamepedia.jp/image/w=1200,h=630,fit=pad,f=webp/media.gamepedia.jp/premium/wp-content/uploads/sites/5/2026/10/15195826/axes_femme__1.jpg",
-   "price": "タイ付シャツ11,000円／ローブデザインジャケット14,300円",
-   "release": "2026-10-16",
-   "src": "キャラホビ",
-   "title": "axes femme『ディズニー ツイステッドワンダーランド』スペシャルコレクション",
-   "url": "https://premium.gamepedia.jp/hobby/archives/276519",
-   "where": "axes femmeオンライン・ZOZOTOWN（10/16 12時〜）、一部店舗・アニメイト池袋本店（10/17〜）"
-  },
-  {
    "addedAt": "2026-10-15",
    "cat": "store",
    "desc": "公式オンラインストアのグッズを全国9都市で販売する巡回イベントの第1会場。ぬいぐるみや雑貨のほか会場限定アイテムもあり、以降は沖縄・愛知・山口などを巡る予定。",
@@ -1409,20 +1392,20 @@
    "where": "ディズニーフラッグシップ東京、東京ディズニーリゾート店、公式オンライン（11/17先行販売）"
   },
   {
-   "id": "c-xgirlstages-frozen-1121",
+   "addedAt": "2026-12-02",
    "cat": "collab",
-   "grp": "アパレル",
-   "title": "X-girl Stages『アナと雪の女王』コラボ（子ども服3型）",
-   "release": "2026-11-21",
-   "price": "スカート9,240円／トレーナー9,900円／パーカー10,890円",
-   "where": "全国のX-girl Stages店舗、NARUMIYA ONLINE",
-   "desc": "映画の名シーンをコラージュしたデザインの子ども服。トレーナーとパーカーはオーバーサイズ仕立て。",
    "chars": [
     "アナと雪の女王"
    ],
-   "url": "https://bestcalendar.jp/press/166090",
+   "desc": "映画の名シーンをコラージュしたデザインの子ども服。トレーナーとパーカーはオーバーサイズ仕立て。",
+   "grp": "アパレル",
+   "id": "c-xgirlstages-frozen-1121",
+   "price": "スカート9,240円／トレーナー9,900円／パーカー10,890円",
+   "release": "2026-11-21",
    "src": "ベストカレンダー",
-   "addedAt": "2026-12-02"
+   "title": "X-girl Stages『アナと雪の女王』コラボ（子ども服3型）",
+   "url": "https://bestcalendar.jp/press/166090",
+   "where": "全国のX-girl Stages店舗、NARUMIYA ONLINE"
   },
   {
    "addedAt": "2026-11-02",
@@ -1595,22 +1578,22 @@
    "where": "東京ディズニーリゾート（両パーク）"
   },
   {
-   "id": "s-newyear-eto-2027",
+   "addedAt": "2026-11-30",
    "cat": "store",
-   "grp": "お正月2027",
-   "title": "ディズニーストア お正月2027（ETO COLLECTION・チップ＆デール・だるま）",
-   "release": "2026-12-01",
-   "price": "ぬいぐるみM5,200円／S3,000円／チップ＆デールしめ飾り4,600円／だるまぬいぐるみセット3,300円",
-   "where": "ディズニーストア公式オンライン・一部店舗（12/1先行）、店舗は12/4から順次",
-   "desc": "2027年の干支ひつじにちなみ、ひつじ姿のプーさんやスティッチのぬいぐるみ、チップ＆デールのしめ飾り・鏡餅、ミッキーたちのだるま雑貨が登場。発売日当日の店舗購入は来店予約が必要な場合あり。",
    "chars": [
     "くまのプーさん",
     "スティッチ",
     "ミッキー＆フレンズ"
    ],
-   "url": "https://dpost.jp/2026/11/27/wp-143892/",
+   "desc": "2027年の干支ひつじにちなみ、ひつじ姿のプーさんやスティッチのぬいぐるみ、チップ＆デールのしめ飾り・鏡餅、ミッキーたちのだるま雑貨が登場。発売日当日の店舗購入は来店予約が必要な場合あり。",
+   "grp": "お正月2027",
+   "id": "s-newyear-eto-2027",
+   "price": "ぬいぐるみM5,200円／S3,000円／チップ＆デールしめ飾り4,600円／だるまぬいぐるみセット3,300円",
+   "release": "2026-12-01",
    "src": "Dpost／GAME Watch",
-   "addedAt": "2026-11-30"
+   "title": "ディズニーストア お正月2027（ETO COLLECTION・チップ＆デール・だるま）",
+   "url": "https://dpost.jp/2026/11/27/wp-143892/",
+   "where": "ディズニーストア公式オンライン・一部店舗（12/1先行）、店舗は12/4から順次"
   },
   {
    "addedAt": "2026-11-13",
@@ -1683,21 +1666,21 @@
    "where": "書店・通販"
   },
   {
-   "id": "p-chipdale-1217",
+   "addedAt": "2026-11-24",
    "cat": "park",
-   "grp": "チップ＆デール",
-   "title": "チップ＆デール ふわもこベレー・シマシマカチューシャ新アイテム",
-   "release": "2026-12-17",
-   "price": "ベレー帽3,400円／カチューシャ2,400円／トレーナー4,500円／パーカー6,800円",
-   "where": "ランド：グランドエンポーリアム、シー：フィガロズ・クロージアー",
-   "desc": "チップ＆デールの背中の模様をデザインしたベレー帽・カチューシャ・ウェアのほか、どんぐりを運ぶイラストの雑貨も登場。",
    "chars": [
     "ミッキー＆フレンズ"
    ],
-   "url": "https://travel.watch.impress.co.jp/docs/news/2157936.html",
+   "desc": "チップ＆デールの背中の模様をデザインしたベレー帽・カチューシャ・ウェアのほか、どんぐりを運ぶイラストの雑貨も登場。",
+   "grp": "チップ＆デール",
+   "id": "p-chipdale-1217",
    "img": "https://travel.watch.impress.co.jp/img/trw/list/2157/936/001.jpg",
+   "price": "ベレー帽3,400円／カチューシャ2,400円／トレーナー4,500円／パーカー6,800円",
+   "release": "2026-12-17",
    "src": "トラベル Watch",
-   "addedAt": "2026-11-24"
+   "title": "チップ＆デール ふわもこベレー・シマシマカチューシャ新アイテム",
+   "url": "https://travel.watch.impress.co.jp/docs/news/2157936.html",
+   "where": "ランド：グランドエンポーリアム、シー：フィガロズ・クロージアー"
   },
   {
    "addedAt": "2026-10-19",
@@ -1717,20 +1700,20 @@
    "where": "一番くじ取扱店"
   },
   {
-   "id": "p-newyear-souvenircup-2027",
+   "addedAt": "2026-11-26",
    "cat": "park",
-   "grp": "お正月2027",
-   "title": "湯呑み型スーベニアカップ（ミッキー・ミニー・こひつじのダニー）",
-   "release": "2026-12-26",
-   "price": "対象デザート550円＋カップ付き900円",
-   "where": "東京ディズニーリゾート内の一部レストラン",
-   "desc": "お正月イベントにあわせ、こひつじのダニーなどを描いた湯呑み形のスーベニアカップが一部店舗で登場。対象デザートに追加料金を払って付ける。",
    "chars": [
     "ミッキー＆フレンズ"
    ],
-   "url": "https://travel.watch.impress.co.jp/docs/news/2151250.html",
+   "desc": "お正月イベントにあわせ、こひつじのダニーなどを描いた湯呑み形のスーベニアカップが一部店舗で登場。対象デザートに追加料金を払って付ける。",
+   "grp": "お正月2027",
+   "id": "p-newyear-souvenircup-2027",
+   "price": "対象デザート550円＋カップ付き900円",
+   "release": "2026-12-26",
    "src": "トラベル Watch",
-   "addedAt": "2026-11-26"
+   "title": "湯呑み型スーベニアカップ（ミッキー・ミニー・こひつじのダニー）",
+   "url": "https://travel.watch.impress.co.jp/docs/news/2151250.html",
+   "where": "東京ディズニーリゾート内の一部レストラン"
   },
   {
    "addedAt": "2026-11-14",
@@ -1738,6 +1721,8 @@
    "chars": [
     "ミッキー＆フレンズ"
    ],
+   "deadline": "2026-12-18",
+   "deadlineNote": "オンライン予約締切（ラッキーバッグ・9:59まで予定）",
    "desc": "干支デザインの限定ぬいぐるみとステンレスボトルなどが入った新年の福袋。オンラインでは11月17日にプレミアムメンバー先行予約、12月4日に一般予約（バッグのみ）が始まり、予約分は12月27日お届け予定。",
    "grp": "福袋",
    "id": "s-lucky-2027",
@@ -1747,9 +1732,7 @@
    "src": "ディズニーストア公式",
    "title": "ディズニーストア 2027年 ラッキーバッグ／ラッキーボックス",
    "url": "https://www.disney.co.jp/store/news/new/if202611_04",
-   "where": "ディズニーストア.jp（予約）、ディズニーストア店舗（ラッキーバッグを1月1日から順次）",
-   "deadline": "2026-12-18",
-   "deadlineNote": "オンライン予約締切（ラッキーバッグ・9:59まで予定）"
+   "where": "ディズニーストア.jp（予約）、ディズニーストア店舗（ラッキーバッグを1月1日から順次）"
   },
   {
    "addedAt": "2026-11-04",
@@ -1760,14 +1743,14 @@
    "desc": "スマホゲーム『ディズニー スパークリンク・スターズ』をテーマにした一番くじ。詳細は今後公開予定。",
    "grp": "くじ・コンビニ",
    "id": "c-ichibankuji-sparklink",
+   "img": "https://assets.1kuji.com/uploads/product/top_banner/10807/dde8d6c8-4f0c-498b-9812-5cd11716e3be.webp",
    "price": "1回790円",
    "release": "2027-02-01",
    "releaseLabel": "2027年2月予定",
    "src": "一番くじ倶楽部",
    "title": "一番くじ『ディズニー スパークリンク・スターズ』",
    "url": "https://1kuji.com/products/disney_sparklink-stars",
-   "where": "一番くじ取扱店",
-   "img": "https://assets.1kuji.com/uploads/product/top_banner/10807/dde8d6c8-4f0c-498b-9812-5cd11716e3be.webp"
+   "where": "一番くじ取扱店"
   },
   {
    "addedAt": "2026-11-04",
@@ -1778,13 +1761,13 @@
    "desc": "アニメ版『ツイステッドワンダーランド』の一番くじ。賞品や価格の詳細は今後公開予定。",
    "grp": "くじ・コンビニ",
    "id": "c-ichibankuji-twst-anime",
+   "img": "https://assets.1kuji.com/uploads/product/top_banner/10861/a54d57d4-4de4-42a1-91d4-b04e23bcebb7.webp",
    "price": "1回781円",
    "release": "2027-03-20",
    "src": "一番くじ倶楽部",
    "title": "一番くじ『ディズニー ツイステッドワンダーランド ザ アニメーション』",
    "url": "https://1kuji.com/products/disney_tw9",
-   "where": "セブン‐イレブン、イトーヨーカドー、ゆめタウンなど",
-   "img": "https://assets.1kuji.com/uploads/product/top_banner/10861/a54d57d4-4de4-42a1-91d4-b04e23bcebb7.webp"
+   "where": "セブン‐イレブン、イトーヨーカドー、ゆめタウンなど"
   },
   {
    "addedAt": "2026-10-14",
@@ -1823,68 +1806,59 @@
    "where": "ディズニーストア"
   },
   {
-   "id": "s-ladytramp-maryquant",
+   "addedAt": "2026-12-03",
    "cat": "store",
-   "grp": "わんわん物語×マリークワント",
-   "title": "『わんわん物語』×MARY QUANT 新アイテム",
-   "release": "2026-11-27",
-   "price": "トートバッグ5,900円／手袋5,000円／ポーチ3,300円／カーディガン9,500円",
-   "where": "ディズニーストア（ディズニーフラッグシップ東京、東京ディズニーリゾート内店舗、公式オンライン。11/24から先行販売）",
-   "desc": "『わんわん物語』デザインをマリークワントとコラボ。ふわもこ素材のバッグやポーチ、手袋、カーディガンなどが並ぶ。",
    "chars": [
     "わんわん物語"
    ],
-   "url": "https://travel.watch.impress.co.jp/docs/news/2158266.html",
+   "desc": "『わんわん物語』デザインをマリークワントとコラボ。ふわもこ素材のバッグやポーチ、手袋、カーディガンなどが並ぶ。",
+   "grp": "わんわん物語×マリークワント",
+   "id": "s-ladytramp-maryquant",
    "img": "https://travel.watch.impress.co.jp/img/trw/list/2158/266/001.jpg",
+   "price": "トートバッグ5,900円／手袋5,000円／ポーチ3,300円／カーディガン9,500円",
+   "release": "2026-11-27",
    "src": "トラベル Watch",
-   "addedAt": "2026-12-03"
+   "title": "『わんわん物語』×MARY QUANT 新アイテム",
+   "url": "https://travel.watch.impress.co.jp/docs/news/2158266.html",
+   "where": "ディズニーストア（ディズニーフラッグシップ東京、東京ディズニーリゾート内店舗、公式オンライン。11/24から先行販売）"
   },
   {
-   "id": "p-tds25-finale-0112",
+   "addedAt": "2026-12-04",
    "cat": "park",
-   "grp": "東京ディズニーシー25周年",
-   "title": "25周年グランドフィナーレ グッズ（ジュビリーブルー）",
-   "release": "2027-01-12",
-   "price": "つり革風キーチェーン1,900円／Tシャツ4,500円／トートバッグ5,800円／ブランケット6,500円",
-   "where": "東京ディズニーシー",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ],
    "desc": "25周年のテーマカラー、ジュビリーブルーを使った締めくくりのシリーズ。モノレールのつり革風キーチェーンや手持ちバルーン、オルゴールなど30点以上が登場する。",
-   "url": "https://travel.watch.impress.co.jp/docs/news/2161789.html",
-   "src": "トラベル Watch",
-   "addedAt": "2026-12-04",
-   "chars": [
-    "ミッキー＆フレンズ"
-   ],
-   "img": "https://travel.watch.impress.co.jp/img/trw/list/2161/789/001.jpg"
-  },
-  {
-   "id": "p-tds25-loungefly-0112",
-   "cat": "park",
    "grp": "東京ディズニーシー25周年",
-   "title": "ラウンジフライ初コラボ（25周年フィナーレ）",
+   "id": "p-tds25-finale-0112",
+   "img": "https://travel.watch.impress.co.jp/img/trw/list/2161/789/001.jpg",
+   "price": "つり革風キーチェーン1,900円／Tシャツ4,500円／トートバッグ5,800円／ブランケット6,500円",
    "release": "2027-01-12",
-   "price": "リュックサック18,000円／カチューシャ7,000円／バッグチャームケース4,500円",
-   "where": "シー：ファンタジースプリングス・ギフト",
-   "desc": "ファッションブランドのラウンジフライと東京ディズニーシーの初コラボ。ジュビリーブルーのスパンコールを使った3アイテム。",
-   "url": "https://travel.watch.impress.co.jp/docs/news/2161732.html",
    "src": "トラベル Watch",
+   "title": "25周年グランドフィナーレ グッズ（ジュビリーブルー）",
+   "url": "https://travel.watch.impress.co.jp/docs/news/2161789.html",
+   "where": "東京ディズニーシー"
+  },
+  {
    "addedAt": "2026-12-04",
+   "cat": "park",
    "chars": [
     "ミッキー＆フレンズ"
    ],
-   "img": "https://travel.watch.impress.co.jp/img/trw/list/2161/732/001.jpg"
+   "desc": "ファッションブランドのラウンジフライと東京ディズニーシーの初コラボ。ジュビリーブルーのスパンコールを使った3アイテム。",
+   "grp": "東京ディズニーシー25周年",
+   "id": "p-tds25-loungefly-0112",
+   "img": "https://travel.watch.impress.co.jp/img/trw/list/2161/732/001.jpg",
+   "price": "リュックサック18,000円／カチューシャ7,000円／バッグチャームケース4,500円",
+   "release": "2027-01-12",
+   "src": "トラベル Watch",
+   "title": "ラウンジフライ初コラボ（25周年フィナーレ）",
+   "url": "https://travel.watch.impress.co.jp/docs/news/2161732.html",
+   "where": "シー：ファンタジースプリングス・ギフト"
   },
   {
-   "id": "c-urbanresearch-holiday-1204",
-   "cat": "collab",
-   "grp": "アパレル",
-   "title": "アーバンリサーチ ディズニー ホリデーコレクション「STAR OF THE SHOW」",
-   "release": "2026-12-04",
-   "price": "—",
-   "where": "URBAN RESEARCHグループ各店、公式オンラインストア",
-   "desc": "アーバンリサーチの複数レーベルが、ディズニー作品を題材にしたホリデー向けのウェアや雑貨を展開する。",
-   "url": "https://www.cinemacafe.net/article/2026/11/29/114504.html",
-   "src": "シネマカフェ",
    "addedAt": "2026-12-04",
+   "cat": "collab",
    "chars": [
     "ミッキー＆フレンズ",
     "プリンセス",
@@ -1892,20 +1866,20 @@
     "ピノキオ",
     "オズワルド"
    ],
-   "img": "https://www.cinemacafe.net/imgs/ogp_f/850090.jpg"
+   "desc": "アーバンリサーチの複数レーベルが、ディズニー作品を題材にしたホリデー向けのウェアや雑貨を展開する。",
+   "grp": "アパレル",
+   "id": "c-urbanresearch-holiday-1204",
+   "img": "https://www.cinemacafe.net/imgs/ogp_f/850090.jpg",
+   "price": "—",
+   "release": "2026-12-04",
+   "src": "シネマカフェ",
+   "title": "アーバンリサーチ ディズニー ホリデーコレクション「STAR OF THE SHOW」",
+   "url": "https://www.cinemacafe.net/article/2026/11/29/114504.html",
+   "where": "URBAN RESEARCHグループ各店、公式オンラインストア"
   },
   {
-   "id": "c-plaza-pixar-1204",
-   "cat": "collab",
-   "grp": "雑貨",
-   "title": "PLAZA ピクサーのホリデー新アイテム",
-   "release": "2026-12-04",
-   "price": "ぬいぐるみクッション3,300円／チャームポーチ1,980円／星形プレート1,540円／ニット7,150円",
-   "where": "全国のPLAZA",
-   "desc": "PLAZAのクリスマス企画にピクサーデザインの新商品が加わる。ピクサー・ボールのモチーフや作品ごとの雑貨がそろい、企画は12/25まで。",
-   "url": "https://www.cinemacafe.net/article/2026/11/28/114494.html",
-   "src": "シネマカフェ",
    "addedAt": "2026-12-04",
+   "cat": "collab",
    "chars": [
     "トイ・ストーリー",
     "モンスターズ・インク",
@@ -1913,282 +1887,281 @@
     "カールじいさんの空飛ぶ家",
     "レミーのおいしいレストラン"
    ],
-   "img": "https://www.cinemacafe.net/imgs/ogp_f/849947.jpg"
+   "desc": "PLAZAのクリスマス企画にピクサーデザインの新商品が加わる。ピクサー・ボールのモチーフや作品ごとの雑貨がそろい、企画は12/25まで。",
+   "grp": "雑貨",
+   "id": "c-plaza-pixar-1204",
+   "img": "https://www.cinemacafe.net/imgs/ogp_f/849947.jpg",
+   "price": "ぬいぐるみクッション3,300円／チャームポーチ1,980円／星形プレート1,540円／ニット7,150円",
+   "release": "2026-12-04",
+   "src": "シネマカフェ",
+   "title": "PLAZA ピクサーのホリデー新アイテム",
+   "url": "https://www.cinemacafe.net/article/2026/11/28/114494.html",
+   "where": "全国のPLAZA"
   },
   {
-   "id": "c-cando-classic-1203",
-   "cat": "collab",
-   "grp": "雑貨",
-   "title": "キャンドゥ ディズニー映画クラシックデザインシリーズ",
-   "release": "2026-12-03",
-   "price": "めじるしチャーム110円／ミニバッグ220円／ミニトート550円",
-   "where": "全国のキャンドゥ（一部除く）、公式ネットショップ",
-   "desc": "『バンビ』『101匹わんちゃん』『ライオン・キング』『わんわん物語』を落ち着いた色合いでデザインした全44品番。店舗ごとに順次並ぶ。",
-   "url": "https://www.cinemacafe.net/article/2026/12/02/114617.html",
-   "src": "シネマカフェ",
    "addedAt": "2026-12-04",
+   "cat": "collab",
    "chars": [
     "バンビ",
     "101匹わんちゃん",
     "ライオン・キング",
     "わんわん物語"
    ],
-   "img": "https://www.cinemacafe.net/imgs/ogp_f/851313.jpg"
+   "desc": "『バンビ』『101匹わんちゃん』『ライオン・キング』『わんわん物語』を落ち着いた色合いでデザインした全44品番。店舗ごとに順次並ぶ。",
+   "grp": "雑貨",
+   "id": "c-cando-classic-1203",
+   "img": "https://www.cinemacafe.net/imgs/ogp_f/851313.jpg",
+   "price": "めじるしチャーム110円／ミニバッグ220円／ミニトート550円",
+   "release": "2026-12-03",
+   "src": "シネマカフェ",
+   "title": "キャンドゥ ディズニー映画クラシックデザインシリーズ",
+   "url": "https://www.cinemacafe.net/article/2026/12/02/114617.html",
+   "where": "全国のキャンドゥ（一部除く）、公式ネットショップ"
   },
   {
-   "id": "c-bape-mickey-1205",
-   "cat": "collab",
-   "grp": "アパレル",
-   "title": "BAPE × ディズニー「MICKEY & FRIENDS」2026秋冬",
-   "release": "2026-12-05",
-   "price": "メンズフルジップパーカー55,000円／キッズ27,500円〜",
-   "where": "A BATHING APE正規取扱店、BAPE.COM",
-   "desc": "迷彩柄やBABY MILOのグラフィックを使ったコラボで、シャークフーディーなどを大人用・子ども用で展開する。",
-   "url": "https://uptodate.tokyo/bape-x-disney-26fw-mickey-friends-collection/",
-   "src": "UP TO DATE",
    "addedAt": "2026-12-04",
+   "cat": "collab",
    "chars": [
     "ミッキー＆フレンズ"
    ],
-   "img": "https://uptodate.tokyo/wp-content/uploads/2026/11/IMG_7455_4CC95645-768x1024.jpeg"
+   "desc": "迷彩柄やBABY MILOのグラフィックを使ったコラボで、シャークフーディーなどを大人用・子ども用で展開する。",
+   "grp": "アパレル",
+   "id": "c-bape-mickey-1205",
+   "img": "https://uptodate.tokyo/wp-content/uploads/2026/11/IMG_7455_4CC95645-768x1024.jpeg",
+   "price": "メンズフルジップパーカー55,000円／キッズ27,500円〜",
+   "release": "2026-12-05",
+   "src": "UP TO DATE",
+   "title": "BAPE × ディズニー「MICKEY & FRIENDS」2026秋冬",
+   "url": "https://uptodate.tokyo/bape-x-disney-26fw-mickey-friends-collection/",
+   "where": "A BATHING APE正規取扱店、BAPE.COM"
   },
   {
-   "id": "c-fluffybrothers-toystory",
-   "cat": "collab",
-   "grp": "アパレル",
-   "title": "Fluffy BROTHERS『トイ・ストーリー』コレクション",
-   "release": "2026-12-02",
-   "price": "ロングTシャツ2,700円／トレーナー3,500円／サコッシュ2,900円",
-   "where": "Fluffy BROTHERS公式オンラインストア、楽天公式ショップ",
-   "desc": "子ども向けのラグランTシャツとトレーナー、エイリアン柄のサコッシュの限定3型。楽天では12/3から販売。",
-   "url": "https://prtimes.jp/main/html/rd/p/000000008.000174521.html",
-   "src": "PR TIMES",
    "addedAt": "2026-12-04",
+   "cat": "collab",
    "chars": [
     "トイ・ストーリー"
    ],
-   "img": "https://prcdn.freetls.fastly.net/release_image/174521/8/174521-8-bcaa0cea6219f95991b9ee7a226feac3-1100x600.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+   "desc": "子ども向けのラグランTシャツとトレーナー、エイリアン柄のサコッシュの限定3型。楽天では12/3から販売。",
+   "grp": "アパレル",
+   "id": "c-fluffybrothers-toystory",
+   "img": "https://prcdn.freetls.fastly.net/release_image/174521/8/174521-8-bcaa0cea6219f95991b9ee7a226feac3-1100x600.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+   "price": "ロングTシャツ2,700円／トレーナー3,500円／サコッシュ2,900円",
+   "release": "2026-12-02",
+   "src": "PR TIMES",
+   "title": "Fluffy BROTHERS『トイ・ストーリー』コレクション",
+   "url": "https://prtimes.jp/main/html/rd/p/000000008.000174521.html",
+   "where": "Fluffy BROTHERS公式オンラインストア、楽天公式ショップ"
   },
   {
-   "id": "c-yunth-frozen-1201",
-   "cat": "collab",
-   "grp": "コスメ・美容",
-   "title": "Yunth『アナと雪の女王』限定パッケージ美容液",
-   "release": "2026-12-01",
-   "price": "各3,960円",
-   "where": "ロフト、ハンズ、PLAZA、ドラッグストア、通販サイトなど",
-   "desc": "美容液2種（生VC美白美容液・生PDRN美容液）が、冬季・数量限定の『アナと雪の女王』パッケージで登場。",
-   "url": "https://bestcalendar.jp/press/166013",
-   "src": "ベストカレンダー",
    "addedAt": "2026-12-04",
+   "cat": "collab",
    "chars": [
     "アナと雪の女王"
    ],
-   "img": "https://cdn.bestcalendar.jp/press-release-images/166013/1-large.webp"
+   "desc": "美容液2種（生VC美白美容液・生PDRN美容液）が、冬季・数量限定の『アナと雪の女王』パッケージで登場。",
+   "grp": "コスメ・美容",
+   "id": "c-yunth-frozen-1201",
+   "img": "https://cdn.bestcalendar.jp/press-release-images/166013/1-large.webp",
+   "price": "各3,960円",
+   "release": "2026-12-01",
+   "src": "ベストカレンダー",
+   "title": "Yunth『アナと雪の女王』限定パッケージ美容液",
+   "url": "https://bestcalendar.jp/press/166013",
+   "where": "ロフト、ハンズ、PLAZA、ドラッグストア、通販サイトなど"
   },
   {
-   "id": "s-winter-tabletop-1208",
-   "cat": "store",
-   "grp": "テーブルウェア",
-   "title": "WINTER TABLETOP（ベイマックス・スティッチの冬の食器）",
-   "release": "2026-12-08",
-   "price": "土鍋5,500円／どんぶり2,700円／湯のみ2,200円／とんすい1,600円",
-   "where": "ディズニーストア",
-   "desc": "ベイマックスとスティッチ柄の土鍋やとんすい、茶碗、箸など、冬の食卓向けの食器シリーズ。",
-   "url": "https://travel.watch.impress.co.jp/docs/news/2161933.html",
-   "src": "トラベル Watch",
    "addedAt": "2026-12-05",
+   "cat": "store",
    "chars": [
     "ベイマックス",
     "スティッチ"
    ],
-   "img": "https://travel.watch.impress.co.jp/img/trw/list/2161/933/001.jpg"
+   "desc": "ベイマックスとスティッチ柄の土鍋やとんすい、茶碗、箸など、冬の食卓向けの食器シリーズ。",
+   "grp": "テーブルウェア",
+   "id": "s-winter-tabletop-1208",
+   "img": "https://travel.watch.impress.co.jp/img/trw/list/2161/933/001.jpg",
+   "price": "土鍋5,500円／どんぶり2,700円／湯のみ2,200円／とんすい1,600円",
+   "release": "2026-12-08",
+   "src": "トラベル Watch",
+   "title": "WINTER TABLETOP（ベイマックス・スティッチの冬の食器）",
+   "url": "https://travel.watch.impress.co.jp/docs/news/2161933.html",
+   "where": "ディズニーストア"
   },
   {
-   "id": "s-pooh100-exclusive-1218",
-   "cat": "store",
-   "grp": "くまのプーさん100周年",
-   "title": "プーさん100周年 Noritake・モロゾフ・ミヨシラグ コラボ",
-   "release": "2026-12-18",
-   "price": "マグカップ2,200円／トート2,900円／クッキー缶1,500円／ラグ10,000円〜",
-   "where": "ディズニーストア店舗・公式オンライン",
-   "desc": "Noritakeさん描き下ろしの雑貨、モロゾフのクッキー缶、手作りラグが登場。ラグは12/18からオンラインで先行予約し、2027年4月ごろ販売予定。",
-   "url": "https://travel.watch.impress.co.jp/docs/news/2160895.html",
-   "src": "トラベル Watch",
    "addedAt": "2026-12-05",
+   "cat": "store",
    "chars": [
     "くまのプーさん"
    ],
-   "img": "https://travel.watch.impress.co.jp/img/trw/list/2160/895/001.jpg"
+   "desc": "Noritakeさん描き下ろしの雑貨、モロゾフのクッキー缶、手作りラグが登場。ラグは12/18からオンラインで先行予約し、2027年4月ごろ販売予定。",
+   "grp": "くまのプーさん100周年",
+   "id": "s-pooh100-exclusive-1218",
+   "img": "https://travel.watch.impress.co.jp/img/trw/list/2160/895/001.jpg",
+   "price": "マグカップ2,200円／トート2,900円／クッキー缶1,500円／ラグ10,000円〜",
+   "release": "2026-12-18",
+   "src": "トラベル Watch",
+   "title": "プーさん100周年 Noritake・モロゾフ・ミヨシラグ コラボ",
+   "url": "https://travel.watch.impress.co.jp/docs/news/2160895.html",
+   "where": "ディズニーストア店舗・公式オンライン"
   },
   {
-   "id": "s-idolstyle-0105",
-   "cat": "store",
-   "grp": "ディズニーストア",
-   "title": "IDOL STYLE シリーズ",
-   "release": "2027-01-05",
-   "price": "—",
-   "where": "ディズニーストア店舗",
-   "desc": "1月5日発売の新シリーズ。一部店舗は発売日の購入に来店予約が必要で、受付は1月4日16時から。",
-   "url": "https://store.disney.co.jp/news-detail/?id=if20261204_102&isRSSFeed=true",
-   "src": "ディズニーストア公式",
-   "addedAt": "2026-12-05"
-  },
-  {
-   "id": "s-frozen-childhood-2612",
-   "cat": "store",
-   "grp": "アナと雪の女王",
-   "title": "DISNEY FROZEN CHILDHOOD MEMORIES",
-   "release": "2026-12-01",
-   "price": "—",
-   "where": "ディズニーストア",
-   "desc": "幼いころのアナとエルサなどを描いた、トートバッグやぬいぐるみキーホルダー、文具のシリーズ。",
-   "url": "https://dpost.jp/2026/11/24/wp-143770/",
-   "src": "Dpost",
    "addedAt": "2026-12-05",
-   "releaseLabel": "2026年12月予定",
+   "cat": "store",
+   "desc": "1月5日発売の新シリーズ。一部店舗は発売日の購入に来店予約が必要で、受付は1月4日16時から。",
+   "grp": "ディズニーストア",
+   "id": "s-idolstyle-0105",
+   "price": "—",
+   "release": "2027-01-05",
+   "src": "ディズニーストア公式",
+   "title": "IDOL STYLE シリーズ",
+   "url": "https://store.disney.co.jp/news-detail/?id=if20261204_102&isRSSFeed=true",
+   "where": "ディズニーストア店舗"
+  },
+  {
+   "addedAt": "2026-12-05",
+   "cat": "store",
    "chars": [
     "アナと雪の女王"
-   ]
+   ],
+   "desc": "幼いころのアナとエルサなどを描いた、トートバッグやぬいぐるみキーホルダー、文具のシリーズ。",
+   "grp": "アナと雪の女王",
+   "id": "s-frozen-childhood-2612",
+   "price": "—",
+   "release": "2026-12-01",
+   "releaseLabel": "2026年12月予定",
+   "src": "Dpost",
+   "title": "DISNEY FROZEN CHILDHOOD MEMORIES",
+   "url": "https://dpost.jp/2026/11/24/wp-143770/",
+   "where": "ディズニーストア"
   },
   {
-   "id": "s-estherkim-2612",
-   "cat": "store",
-   "grp": "ディズニーストア",
-   "title": "Illustrated by Esther Kim（ミニー＆デイジー）",
-   "release": "2026-12-01",
-   "price": "—",
-   "where": "ディズニーストア",
-   "desc": "エスター・キムさんがミニーとデイジーを描いたコレクション。ぬいぐるみキーホルダーなどが登場する。",
-   "url": "https://dpost.jp/2026/11/24/wp-143770/",
-   "src": "Dpost",
    "addedAt": "2026-12-05",
-   "releaseLabel": "2026年12月予定",
+   "cat": "store",
    "chars": [
     "ミッキー＆フレンズ"
-   ]
+   ],
+   "desc": "エスター・キムさんがミニーとデイジーを描いたコレクション。ぬいぐるみキーホルダーなどが登場する。",
+   "grp": "ディズニーストア",
+   "id": "s-estherkim-2612",
+   "price": "バインダー2,000円／ポーチ2,200円／キーチェーン2,800円／トート2,500円",
+   "release": "2026-12-15",
+   "src": "トラベル Watch",
+   "title": "Illustrated by Esther Kim（ミニー＆デイジー）",
+   "url": "https://travel.watch.impress.co.jp/docs/news/2164212.html",
+   "where": "ディズニーストア",
+   "img": "https://travel.watch.impress.co.jp/img/trw/list/2164/212/001.jpg"
   },
   {
-   "id": "c-threeppy-cinderella-1207",
-   "cat": "collab",
-   "grp": "雑貨チェーン",
-   "title": "THREEPPY『シンデレラ』デザインシリーズ（全64種）",
-   "release": "2026-12-07",
-   "price": "220〜1,100円（エコバッグ550円／ステンレスボトル1,100円）",
-   "where": "THREEPPY店舗、ダイソーネットストア",
-   "desc": "ブルーとネイビーを基調にしたシンデレラの日用品シリーズ。12月7日から順次発売。",
-   "url": "https://nijimen.kusuguru.co.jp/topics/674727",
-   "src": "にじめん",
    "addedAt": "2026-12-05",
+   "cat": "collab",
    "chars": [
     "プリンセス"
    ],
-   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/3e45a6e1b80440a7820527ad8daf8f7c.png"
+   "desc": "ブルーとネイビーを基調にしたシンデレラの日用品シリーズ。12月7日から順次発売。",
+   "grp": "雑貨チェーン",
+   "id": "c-threeppy-cinderella-1207",
+   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/3e45a6e1b80440a7820527ad8daf8f7c.png",
+   "price": "220〜1,100円（エコバッグ550円／ステンレスボトル1,100円）",
+   "release": "2026-12-07",
+   "src": "にじめん",
+   "title": "THREEPPY『シンデレラ』デザインシリーズ（全64種）",
+   "url": "https://nijimen.kusuguru.co.jp/topics/674727",
+   "where": "THREEPPY店舗、ダイソーネットストア"
   },
   {
-   "id": "c-tenma-fitschest-1201",
-   "cat": "collab",
-   "grp": "インテリア・収納",
-   "title": "天馬「フィッツチェスト」ディズニーデザイン（全4種）",
-   "release": "2026-12-01",
-   "price": "—",
-   "where": "天馬公式通販サイト",
-   "desc": "ミッキー＆フレンズとくまのプーさんのデザインを施した収納チェスト。",
-   "url": "https://prtimes.jp/main/html/rd/p/000000044.000072178.html",
-   "src": "PR TIMES（天馬）",
    "addedAt": "2026-12-05",
+   "cat": "collab",
    "chars": [
     "ミッキー＆フレンズ",
     "くまのプーさん"
    ],
-   "img": "https://prcdn.freetls.fastly.net/release_image/72178/44/72178-44-53e5f84e8ba5494df4e0906eae22f893-3900x3201.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
+   "desc": "ミッキー＆フレンズとくまのプーさんのデザインを施した収納チェスト。",
+   "grp": "インテリア・収納",
+   "id": "c-tenma-fitschest-1201",
+   "img": "https://prcdn.freetls.fastly.net/release_image/72178/44/72178-44-53e5f84e8ba5494df4e0906eae22f893-3900x3201.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+   "price": "—",
+   "release": "2026-12-01",
+   "src": "PR TIMES（天馬）",
+   "title": "天馬「フィッツチェスト」ディズニーデザイン（全4種）",
+   "url": "https://prtimes.jp/main/html/rd/p/000000044.000072178.html",
+   "where": "天馬公式通販サイト"
   },
   {
-   "id": "c-avail-aristocats-1205",
-   "cat": "collab",
-   "grp": "雑貨チェーン",
-   "title": "アベイル『おしゃれキャット』グッズ（全10品種）",
-   "release": "2026-12-05",
-   "price": "550〜2,310円（メラミンプレート770円／収納ボックス2,310円）",
-   "where": "アベイル（一部店舗除く）、公式オンラインストア",
-   "desc": "マリーと子猫たちを描いた食器や収納雑貨。オンラインは当日12時から。",
-   "url": "https://nijimen.kusuguru.co.jp/topics/672276",
-   "src": "にじめん",
    "addedAt": "2026-12-05",
+   "cat": "collab",
    "chars": [
     "ディズニーの猫たち"
    ],
-   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/1ee38d1304504fddbe2001c67e808958.png"
-  },
-  {
-   "id": "c-avail-stitch-men-1205",
-   "cat": "collab",
-   "grp": "アパレル",
-   "title": "アベイル「スティッチ」メンズプルオーバー",
-   "release": "2026-12-05",
-   "price": "2,750円／3,300円",
-   "where": "アベイル（一部店舗除く）、公式オンラインストア",
-   "desc": "ギターを弾くスティッチなどの刺しゅうを施したプルオーバー。",
-   "url": "https://nijimen.kusuguru.co.jp/topics/673578",
-   "src": "にじめん",
-   "addedAt": "2026-12-05",
-   "chars": [
-    "スティッチ"
-   ],
-   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/ab94b4412b0e4890b2cec639d8a87dc1.png"
-  },
-  {
-   "id": "c-avail-stitch-1212",
-   "cat": "collab",
+   "desc": "マリーと子猫たちを描いた食器や収納雑貨。オンラインは当日12時から。",
    "grp": "雑貨チェーン",
-   "title": "アベイル「スティッチ」グッズ（全11商品）",
-   "release": "2026-12-12",
-   "price": "770〜3,850円（トート3,850円／カードホルダー1,980円）",
-   "where": "アベイル、公式オンラインストア",
-   "desc": "スティッチ、エンジェル、スクランプのバッグやチャーム、カードホルダーなど。",
-   "url": "https://nijimen.kusuguru.co.jp/topics/676651",
+   "id": "c-avail-aristocats-1205",
+   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/1ee38d1304504fddbe2001c67e808958.png",
+   "price": "550〜2,310円（メラミンプレート770円／収納ボックス2,310円）",
+   "release": "2026-12-05",
    "src": "にじめん",
+   "title": "アベイル『おしゃれキャット』グッズ（全10品種）",
+   "url": "https://nijimen.kusuguru.co.jp/topics/672276",
+   "where": "アベイル（一部店舗除く）、公式オンラインストア"
+  },
+  {
    "addedAt": "2026-12-05",
+   "cat": "collab",
    "chars": [
     "スティッチ"
    ],
-   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/c0bdbe764d4b4e5badabbe27606ef828.png"
+   "desc": "ギターを弾くスティッチなどの刺しゅうを施したプルオーバー。",
+   "grp": "アパレル",
+   "id": "c-avail-stitch-men-1205",
+   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/ab94b4412b0e4890b2cec639d8a87dc1.png",
+   "price": "2,750円／3,300円",
+   "release": "2026-12-05",
+   "src": "にじめん",
+   "title": "アベイル「スティッチ」メンズプルオーバー",
+   "url": "https://nijimen.kusuguru.co.jp/topics/673578",
+   "where": "アベイル（一部店舗除く）、公式オンラインストア"
   },
   {
-   "id": "c-avail-fukubukuro-2027",
-   "cat": "collab",
-   "grp": "福袋",
-   "title": "アベイル ディズニーキャラクターデザイン福袋",
-   "release": "2026-12-19",
-   "price": "レディース5点セット5,500円／ルームウェア3,300円／ソックス等1,100円",
-   "where": "アベイル店舗（オンラインは12/1から先行販売）",
-   "desc": "バズとジェシーのレディース5点セットなどの福袋。レディース福袋のオンライン予約は12/5の23時まで。",
-   "url": "https://nijimen.kusuguru.co.jp/topics/671013",
-   "src": "にじめん",
    "addedAt": "2026-12-05",
-   "deadline": "2026-12-05",
-   "deadlineNote": "オンライン予約締切（レディース福袋）",
+   "cat": "collab",
+   "chars": [
+    "スティッチ"
+   ],
+   "desc": "スティッチ、エンジェル、スクランプのバッグやチャーム、カードホルダーなど。",
+   "grp": "雑貨チェーン",
+   "id": "c-avail-stitch-1212",
+   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/c0bdbe764d4b4e5badabbe27606ef828.png",
+   "price": "770〜3,850円（トート3,850円／カードホルダー1,980円）",
+   "release": "2026-12-12",
+   "src": "にじめん",
+   "title": "アベイル「スティッチ」グッズ（全11商品）",
+   "url": "https://nijimen.kusuguru.co.jp/topics/676651",
+   "where": "アベイル、公式オンラインストア"
+  },
+  {
+   "addedAt": "2026-12-05",
+   "cat": "collab",
    "chars": [
     "トイ・ストーリー",
     "スティッチ",
     "ズートピア",
     "スター・ウォーズ"
    ],
-   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/ed1f18c8c3374be9a56319cf991313b8.webp"
+   "deadline": "2026-12-05",
+   "deadlineNote": "オンライン予約締切（レディース福袋）",
+   "desc": "バズとジェシーのレディース5点セットなどの福袋。レディース福袋のオンライン予約は12/5の23時まで。",
+   "grp": "福袋",
+   "id": "c-avail-fukubukuro-2027",
+   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/ed1f18c8c3374be9a56319cf991313b8.webp",
+   "price": "レディース5点セット5,500円／ルームウェア3,300円／ソックス等1,100円",
+   "release": "2026-12-19",
+   "src": "にじめん",
+   "title": "アベイル ディズニーキャラクターデザイン福袋",
+   "url": "https://nijimen.kusuguru.co.jp/topics/671013",
+   "where": "アベイル店舗（オンラインは12/1から先行販売）"
   },
   {
-   "id": "c-gashapon-bonbondrop-mini",
-   "cat": "collab",
-   "grp": "カプセルトイ",
-   "title": "ガシャポン「ディズニーキャラクター」ボンボンドロップミニチュアチャーム",
-   "release": "2026-12-21",
-   "price": "1回400円（全5種）",
-   "where": "ガシャポン設置店",
-   "desc": "ボンボンドロップシールを再現したミニチュアチャーム。",
-   "url": "https://www.inside-games.jp/article/2026/12/01/191897.html",
-   "src": "インサイド",
    "addedAt": "2026-12-05",
-   "releaseLabel": "12月第4週",
+   "cat": "collab",
    "chars": [
     "ズートピア",
     "ベイマックス",
@@ -2196,53 +2169,57 @@
     "スティッチ",
     "くまのプーさん"
    ],
-   "img": "https://www.inside-games.jp/imgs/ogp_f/1814604.jpg"
+   "desc": "ボンボンドロップシールを再現したミニチュアチャーム。",
+   "grp": "カプセルトイ",
+   "id": "c-gashapon-bonbondrop-mini",
+   "img": "https://www.inside-games.jp/imgs/ogp_f/1814604.jpg",
+   "price": "1回400円（全5種）",
+   "release": "2026-12-21",
+   "releaseLabel": "12月第4週",
+   "src": "インサイド",
+   "title": "ガシャポン「ディズニーキャラクター」ボンボンドロップミニチュアチャーム",
+   "url": "https://www.inside-games.jp/article/2026/12/01/191897.html",
+   "where": "ガシャポン設置店"
   },
   {
-   "id": "c-shimamura-socks-happybag-1121",
-   "cat": "collab",
-   "grp": "雑貨チェーン",
-   "title": "しまむら ディズニー巾着付きソックスハッピーバッグ（6足入り）",
-   "release": "2026-11-21",
-   "price": "1,100円",
-   "where": "しまむら、しまむらパーク",
-   "desc": "レディースとキッズ向けの、巾着が付いた靴下6足のセット。",
-   "url": "https://www.inside-games.jp/article/2026/11/20/191326.html",
-   "src": "インサイド",
    "addedAt": "2026-12-05",
+   "cat": "collab",
    "chars": [
     "ナイトメアー・ビフォア・クリスマス",
     "モンスターズ・インク",
     "レミーのおいしいレストラン"
    ],
-   "img": "https://www.inside-games.jp/imgs/ogp_f/1808942.jpg"
+   "desc": "レディースとキッズ向けの、巾着が付いた靴下6足のセット。",
+   "grp": "雑貨チェーン",
+   "id": "c-shimamura-socks-happybag-1121",
+   "img": "https://www.inside-games.jp/imgs/ogp_f/1808942.jpg",
+   "price": "1,100円",
+   "release": "2026-11-21",
+   "src": "インサイド",
+   "title": "しまむら ディズニー巾着付きソックスハッピーバッグ（6足入り）",
+   "url": "https://www.inside-games.jp/article/2026/11/20/191326.html",
+   "where": "しまむら、しまむらパーク"
   },
   {
-   "id": "p-tds25-imagining-3",
+   "addedAt": "2026-12-06",
    "cat": "park",
-   "grp": "東京ディズニーシー25周年",
-   "title": "イマジニング・ザ・マジック グッズ第3弾",
-   "release": "2027-01-12",
-   "price": "写真2L各500円／トートバッグ5,800円／ブランケット6,000円／晴雨兼用傘7,000円",
-   "where": "シー：エンポーリオ",
-   "desc": "「ダンス・ザ・グローブ！」の衣装を着たミッキーたちの写真を使ったグッズ。ショー鑑賞で使えるブランケットやトートバッグなどが登場する。",
    "chars": [
     "ミッキー＆フレンズ"
    ],
-   "url": "https://www.crank-in.net/trend/trip/194867",
+   "desc": "「ダンス・ザ・グローブ！」の衣装を着たミッキーたちの写真を使ったグッズ。ショー鑑賞で使えるブランケットやトートバッグなどが登場する。",
+   "grp": "東京ディズニーシー25周年",
+   "id": "p-tds25-imagining-3",
+   "img": "https://www.crank-in.net/img/db/264118257163077_1200.jpg",
+   "price": "写真2L各500円／トートバッグ5,800円／ブランケット6,000円／晴雨兼用傘7,000円",
+   "release": "2027-01-12",
    "src": "クランクイン!トレンド",
-   "addedAt": "2026-12-06",
-   "img": "https://www.crank-in.net/img/db/264118257163077_1200.jpg"
+   "title": "イマジニング・ザ・マジック グッズ第3弾",
+   "url": "https://www.crank-in.net/trend/trip/194867",
+   "where": "シー：エンポーリオ"
   },
   {
-   "id": "s-party-with-magic-popup",
+   "addedAt": "2026-12-06",
    "cat": "store",
-   "grp": "期間限定ストア",
-   "title": "Disney Party with the Magic POP UP STORE 限定グッズ（東京・大阪）",
-   "release": "2026-12-02",
-   "price": "クリスマス スウェット8,800円／大阪限定の雑貨440〜770円",
-   "where": "東京タワー（〜1/3）、グラングリーン大阪（〜12/25）",
-   "desc": "東京と大阪の期間限定ストアで、5柄のクリスマススウェットを12/2から販売。大阪限定のアクリルキーチェーンやステッカーなどもある。",
    "chars": [
     "ミッキー＆フレンズ",
     "アナと雪の女王",
@@ -2251,157 +2228,154 @@
     "スパイダーマン",
     "スター・ウォーズ"
    ],
-   "url": "https://www.disney.co.jp/shopping/eventnews/20261125_01",
+   "desc": "東京と大阪の期間限定ストアで、5柄のクリスマススウェットを12/2から販売。大阪限定のアクリルキーチェーンやステッカーなどもある。",
+   "grp": "期間限定ストア",
+   "id": "s-party-with-magic-popup",
+   "img": "https://lumiere-a.akamaihd.net/v1/images/1124_popup_limited_b2d1dce2.jpeg?region=0,0,1200,677",
+   "price": "クリスマス スウェット8,800円／大阪限定の雑貨440〜770円",
+   "release": "2026-12-02",
    "src": "ディズニー公式",
-   "addedAt": "2026-12-06",
+   "title": "Disney Party with the Magic POP UP STORE 限定グッズ（東京・大阪）",
    "until": "2027-01-03",
-   "img": "https://lumiere-a.akamaihd.net/v1/images/1124_popup_limited_b2d1dce2.jpeg?region=0,0,1200,677"
+   "url": "https://www.disney.co.jp/shopping/eventnews/20261125_01",
+   "where": "東京タワー（〜1/3）、グラングリーン大阪（〜12/25）"
   },
   {
-   "id": "c-takeokikuchi-oswald-1204",
+   "addedAt": "2026-12-06",
    "cat": "collab",
-   "grp": "アパレル",
-   "title": "tk.TAKEO KIKUCHI「オズワルド」ディズニーカプセルコレクション",
-   "release": "2026-12-04",
-   "price": "シャツ・スウェット各13,200円／巾着バッグ9,900円／キャップ6,930円",
-   "where": "tk.TAKEO KIKUCHI／TAKEO KIKUCHIの一部店舗、公式オンライン、ZOZOTOWN",
-   "desc": "オズワルドの刺しゅうや短編映画の場面をあしらった、男女で使えるウェアと小物の全5種。",
    "chars": [
     "オズワルド"
    ],
-   "url": "https://animeanime.jp/article/2026/11/21/104978.html",
+   "desc": "オズワルドの刺しゅうや短編映画の場面をあしらった、男女で使えるウェアと小物の全5種。",
+   "grp": "アパレル",
+   "id": "c-takeokikuchi-oswald-1204",
+   "img": "https://animeanime.jp/imgs/zoom/957052.jpg",
+   "price": "シャツ・スウェット各13,200円／巾着バッグ9,900円／キャップ6,930円",
+   "release": "2026-12-04",
    "src": "アニメ！アニメ！／ウレぴあ総研",
-   "addedAt": "2026-12-06",
-   "img": "https://animeanime.jp/imgs/zoom/957052.jpg"
+   "title": "tk.TAKEO KIKUCHI「オズワルド」ディズニーカプセルコレクション",
+   "url": "https://animeanime.jp/article/2026/11/21/104978.html",
+   "where": "tk.TAKEO KIKUCHI／TAKEO KIKUCHIの一部店舗、公式オンライン、ZOZOTOWN"
   },
   {
-   "id": "c-namco-billie-1204",
+   "addedAt": "2026-12-06",
    "cat": "collab",
-   "grp": "プライズ（ゲームセンター景品）",
-   "title": "ナムコ限定『ビリーと魔法のはじまり』ぬいぐるみ・マスコット",
-   "release": "2026-12-04",
-   "price": "—",
-   "where": "ナムコの店舗、ナムコオンラインクレーン",
-   "desc": "映画の公開にあわせたナムコ限定のぬいぐるみとマスコット。12月4日から順次登場し、数に限りがある。",
    "chars": [
     "ビリーと魔法のはじまり"
    ],
-   "url": "https://www.inside-games.jp/release/prtimes/20261125/319965.html",
+   "desc": "映画の公開にあわせたナムコ限定のぬいぐるみとマスコット。12月4日から順次登場し、数に限りがある。",
+   "grp": "プライズ（ゲームセンター景品）",
+   "id": "c-namco-billie-1204",
+   "price": "—",
+   "release": "2026-12-04",
    "src": "PR TIMES（インサイド掲載）",
-   "addedAt": "2026-12-06"
+   "title": "ナムコ限定『ビリーと魔法のはじまり』ぬいぐるみ・マスコット",
+   "url": "https://www.inside-games.jp/release/prtimes/20261125/319965.html",
+   "where": "ナムコの店舗、ナムコオンラインクレーン"
   },
   {
-   "id": "c-thankyoumart-dumbo-1208",
+   "addedAt": "2026-12-06",
    "cat": "collab",
-   "grp": "雑貨チェーン",
-   "title": "サンキューマート『ダンボ』雑貨（全15アイテム）",
-   "release": "2026-12-08",
-   "price": "各429円（クリアステッカーは2枚で429円）",
-   "where": "サンキューマート店舗、公式オンラインショップ（WEB予約あり）",
-   "desc": "ダンボとティモシーをレトロなパステル調で描いたエコバッグやポーチ、ヘアクリップなど。入荷時期は店舗により異なる。",
    "chars": [
     "ダンボ"
    ],
-   "url": "https://nijimen.kusuguru.co.jp/topics/676644",
+   "desc": "ダンボとティモシーをレトロなパステル調で描いたエコバッグやポーチ、ヘアクリップなど。入荷時期は店舗により異なる。",
+   "grp": "雑貨チェーン",
+   "id": "c-thankyoumart-dumbo-1208",
+   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/5ad86a29681849619c2fab58bcbe7b76.png",
+   "price": "各429円（クリアステッカーは2枚で429円）",
+   "release": "2026-12-08",
    "src": "にじめん",
-   "addedAt": "2026-12-06",
-   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/5ad86a29681849619c2fab58bcbe7b76.png"
+   "title": "サンキューマート『ダンボ』雑貨（全15アイテム）",
+   "url": "https://nijimen.kusuguru.co.jp/topics/676644",
+   "where": "サンキューマート店舗、公式オンラインショップ（WEB予約あり）"
   },
   {
-   "id": "c-lawson-baymax-1208",
+   "addedAt": "2026-12-08",
    "cat": "collab",
-   "grp": "コンビニ",
-   "title": "ローソン×ディズニー「Disney shopping collection」第6弾『ベイマックス』",
-   "release": "2026-12-08",
-   "price": "コレクションバッジ1,320円／刺繍ミニトート1,430円",
-   "where": "ローソン（店頭）",
-   "desc": "ローソン限定グッズシリーズ第6弾。『ベイマックス』のコレクションバッジ（全5種）や刺繡ミニトートなどが登場する。",
    "chars": [
     "ベイマックス"
    ],
-   "url": "https://www.lawson.co.jp/lab/entertainment/art/1532516_5839.html",
+   "desc": "ローソン限定グッズシリーズ第6弾。『ベイマックス』のコレクションバッジ（全5種）や刺繡ミニトートなどが登場する。",
+   "grp": "コンビニ",
+   "id": "c-lawson-baymax-1208",
+   "img": "https://www.lawson.co.jp/lab/entertainment/art/__icsFiles/afieldfile/2026/11/25/baymax_kv_b.jpg",
+   "price": "コレクションバッジ1,320円／刺繍ミニトート1,430円",
+   "release": "2026-12-08",
    "src": "ローソン公式",
+   "title": "ローソン×ディズニー「Disney shopping collection」第6弾『ベイマックス』",
+   "url": "https://www.lawson.co.jp/lab/entertainment/art/1532516_5839.html",
+   "where": "ローソン（店頭）"
+  },
+  {
    "addedAt": "2026-12-08",
-   "img": "https://www.lawson.co.jp/lab/entertainment/art/__icsFiles/afieldfile/2026/11/25/baymax_kv_b.jpg"
-  },
-  {
-   "id": "p-tdl-tissue-1210",
    "cat": "park",
-   "grp": "パークグッズ",
-   "title": "12月10日発売のランドグッズ（ティッシュボックスカバー）",
-   "release": "2026-12-10",
-   "price": "ティッシュボックスカバー3,200円",
-   "where": "東京ディズニーランド",
    "desc": "公式の販売予定グッズに掲載されたティッシュボックスカバー。デザインやキャラクターは掲載ページでは未確認。",
-   "url": "https://www.tokyodisneyresort.jp/tdl/goods/comingsoon/",
+   "grp": "パークグッズ",
+   "id": "p-tdl-tissue-1210",
+   "price": "ティッシュボックスカバー3,200円",
+   "release": "2026-12-10",
    "src": "東京ディズニーリゾート公式",
-   "addedAt": "2026-12-08"
+   "title": "12月10日発売のランドグッズ（ティッシュボックスカバー）",
+   "url": "https://www.tokyodisneyresort.jp/tdl/goods/comingsoon/",
+   "where": "東京ディズニーランド"
   },
   {
-   "id": "p-tds25-capsule2-resale",
-   "cat": "park",
-   "grp": "東京ディズニーシー25周年",
-   "title": "25周年カプセルトイ第2弾（ミッキーのキーチェーン）再販売",
-   "release": "2026-12-21",
-   "price": "1回500円",
-   "where": "シー：マーメイドトレジャーなど",
-   "desc": "周年アートの衣装を着たミッキーのキーチェーンが再び登場予定。2027年1月中下旬ごろまでの見込みで、開始時期は変わる可能性があります。",
-   "url": "https://mediadogs.jp/2026/12/01/tds-capsule-toy-shop/",
-   "src": "mediadogs",
    "addedAt": "2026-12-09",
-   "releaseLabel": "12月下旬予定",
+   "cat": "park",
    "chars": [
     "ミッキー＆フレンズ"
-   ]
+   ],
+   "desc": "周年アートの衣装を着たミッキーのキーチェーンが再び登場予定。2027年1月中下旬ごろまでの見込みで、開始時期は変わる可能性があります。",
+   "grp": "東京ディズニーシー25周年",
+   "id": "p-tds25-capsule2-resale",
+   "price": "1回500円",
+   "release": "2026-12-21",
+   "releaseLabel": "12月下旬予定",
+   "src": "mediadogs",
+   "title": "25周年カプセルトイ第2弾（ミッキーのキーチェーン）再販売",
+   "url": "https://mediadogs.jp/2026/12/01/tds-capsule-toy-shop/",
+   "where": "シー：マーメイドトレジャーなど"
   },
   {
-   "id": "c-avail-twst-chef-1212",
-   "cat": "collab",
-   "grp": "アパレル",
-   "title": "アベイル『ツイステッドワンダーランド』シェフ姿の寮長グッズ",
-   "release": "2026-12-12",
-   "price": "—",
-   "where": "全国のアベイル",
-   "desc": "色とりどりのコックコートを着た7人の寮長をデザインしたグッズ。商品内容と価格はこの時点で未発表です。",
-   "url": "https://collabo-cafe.com/events/collabo/twisted-wonderland-fashion-avail-chef-2026",
-   "src": "コラボカフェ",
    "addedAt": "2026-12-09",
+   "cat": "collab",
    "chars": [
     "ツイステッドワンダーランド"
    ],
-   "img": "https://collabo-cafe.com/wp-content/uploads/twisted-wonderland-fashion-avail-chef-2026-featured.jpg"
+   "desc": "色とりどりのコックコートを着た7人の寮長をデザインしたグッズ。商品内容と価格はこの時点で未発表です。",
+   "grp": "アパレル",
+   "id": "c-avail-twst-chef-1212",
+   "img": "https://collabo-cafe.com/wp-content/uploads/twisted-wonderland-fashion-avail-chef-2026-featured.jpg",
+   "price": "—",
+   "release": "2026-12-12",
+   "src": "コラボカフェ",
+   "title": "アベイル『ツイステッドワンダーランド』シェフ姿の寮長グッズ",
+   "url": "https://collabo-cafe.com/events/collabo/twisted-wonderland-fashion-avail-chef-2026",
+   "where": "全国のアベイル"
   },
   {
-   "id": "c-gashapon-princess-mirror",
-   "cat": "collab",
-   "grp": "カプセルトイ",
-   "title": "ガシャポン『ディズニープリンセス コンパクトミラー』",
-   "release": "2026-12-21",
-   "price": "1回500円",
-   "where": "全国のカプセル自販機",
-   "desc": "ラプンツェルやアリエルなど5人のプリンセスをモチーフにした、小物入れ付きのミラー。全5種です。",
-   "url": "https://collabo-cafe.com/events/collabo/disney-princess-compact-mirror-gashapon-2026",
-   "src": "コラボカフェ",
    "addedAt": "2026-12-09",
-   "releaseLabel": "12月下旬",
+   "cat": "collab",
    "chars": [
     "プリンセス",
     "美女と野獣"
    ],
-   "img": "https://collabo-cafe.com/wp-content/uploads/c913328dfb2adea67c346820e2b94dc9.jpg"
+   "desc": "ラプンツェルやアリエルなど5人のプリンセスをモチーフにした、小物入れ付きのミラー。全5種です。",
+   "grp": "カプセルトイ",
+   "id": "c-gashapon-princess-mirror",
+   "img": "https://collabo-cafe.com/wp-content/uploads/c913328dfb2adea67c346820e2b94dc9.jpg",
+   "price": "1回500円",
+   "release": "2026-12-21",
+   "releaseLabel": "12月下旬",
+   "src": "コラボカフェ",
+   "title": "ガシャポン『ディズニープリンセス コンパクトミラー』",
+   "url": "https://collabo-cafe.com/events/collabo/disney-princess-compact-mirror-gashapon-2026",
+   "where": "全国のカプセル自販機"
   },
   {
-   "id": "c-shimamura-fukubukuro-2027",
-   "cat": "collab",
-   "grp": "福袋",
-   "title": "しまむら ディズニー2027年福袋・ハッピーバッグ",
-   "release": "2026-12-19",
-   "price": "バッグ5点セット3,300円／収納ボックス3点1,100円ほか",
-   "where": "しまむら",
-   "desc": "バッグ、タオル、寝具などのセットが12月19日から店頭に並び、一部は2027年1月1日発売。商品ごとに発売日や取り扱いが異なります。",
-   "url": "https://puchipurabu.com/shimamura-disney-261201/",
-   "src": "ぷちぷらぶ",
    "addedAt": "2026-12-09",
+   "cat": "collab",
    "chars": [
     "ミッキー＆フレンズ",
     "トイ・ストーリー",
@@ -2409,20 +2383,20 @@
     "ズートピア",
     "アナと雪の女王"
    ],
-   "img": "https://puchipurabu.com/wp-content/uploads/2026/11/shima-fuku-27-28.jpg"
+   "desc": "バッグ、タオル、寝具などのセットが12月19日から店頭に並び、一部は2027年1月1日発売。商品ごとに発売日や取り扱いが異なります。",
+   "grp": "福袋",
+   "id": "c-shimamura-fukubukuro-2027",
+   "img": "https://puchipurabu.com/wp-content/uploads/2026/11/shima-fuku-27-28.jpg",
+   "price": "バッグ5点セット3,300円／収納ボックス3点1,100円ほか",
+   "release": "2026-12-19",
+   "src": "ぷちぷらぶ",
+   "title": "しまむら ディズニー2027年福袋・ハッピーバッグ",
+   "url": "https://puchipurabu.com/shimamura-disney-261201/",
+   "where": "しまむら"
   },
   {
-   "id": "c-birthday-fukubukuro-2027",
-   "cat": "collab",
-   "grp": "福袋",
-   "title": "バースデイ ディズニー2027年福袋・ハッピーバッグ",
-   "release": "2026-12-16",
-   "price": "タオル10点1,100円／お出かけグッズ5点3,300円ほか",
-   "where": "バースデイ",
-   "desc": "子ども向けの衣料や入園グッズなどのセット。12月16日と2027年1月1日など、商品により店頭発売日が分かれます。",
-   "url": "https://puchipurabu.com/fukubukuro-birthday-disney/",
-   "src": "ぷちぷらぶ",
    "addedAt": "2026-12-09",
+   "cat": "collab",
    "chars": [
     "プリンセス",
     "アナと雪の女王",
@@ -2430,266 +2404,275 @@
     "ズートピア",
     "くまのプーさん"
    ],
-   "img": "https://puchipurabu.com/wp-content/uploads/2026/11/birth-fuku-27-56.jpg"
+   "desc": "子ども向けの衣料や入園グッズなどのセット。12月16日と2027年1月1日など、商品により店頭発売日が分かれます。",
+   "grp": "福袋",
+   "id": "c-birthday-fukubukuro-2027",
+   "img": "https://puchipurabu.com/wp-content/uploads/2026/11/birth-fuku-27-56.jpg",
+   "price": "タオル10点1,100円／お出かけグッズ5点3,300円ほか",
+   "release": "2026-12-16",
+   "src": "ぷちぷらぶ",
+   "title": "バースデイ ディズニー2027年福袋・ハッピーバッグ",
+   "url": "https://puchipurabu.com/fukubukuro-birthday-disney/",
+   "where": "バースデイ"
   },
   {
-   "id": "c-maisondefleur-mm-1205",
-   "cat": "collab",
-   "grp": "バッグ・雑貨",
-   "title": "Maison de FLEUR ミッキー＆ミニー 顔モチーフのバッグ・小物",
-   "release": "2026-12-05",
-   "price": "ポーチ4,700円／ショルダーバッグ13,200円",
-   "where": "Maison de FLEUR",
-   "desc": "ミッキーとミニーの顔を大きくあしらったバッグ、ポーチ、キーリングなどのシリーズです。",
-   "url": "https://ure.pia.co.jp/articles/-/3575473",
-   "src": "ウレぴあ総研",
    "addedAt": "2026-12-09",
+   "cat": "collab",
    "chars": [
     "ミッキー＆フレンズ"
    ],
-   "img": "https://urepia.ismcdn.jp/mwimgs/6/8/-/img_6822503a11facccd7e412de4134fa554126582.jpg"
+   "desc": "ミッキーとミニーの顔を大きくあしらったバッグ、ポーチ、キーリングなどのシリーズです。",
+   "grp": "バッグ・雑貨",
+   "id": "c-maisondefleur-mm-1205",
+   "img": "https://urepia.ismcdn.jp/mwimgs/6/8/-/img_6822503a11facccd7e412de4134fa554126582.jpg",
+   "price": "ポーチ4,700円／ショルダーバッグ13,200円",
+   "release": "2026-12-05",
+   "src": "ウレぴあ総研",
+   "title": "Maison de FLEUR ミッキー＆ミニー 顔モチーフのバッグ・小物",
+   "url": "https://ure.pia.co.jp/articles/-/3575473",
+   "where": "Maison de FLEUR"
   },
   {
-   "id": "c-shimamura-ainoeri-1208",
-   "cat": "collab",
-   "grp": "アパレル",
-   "title": "しまむら×愛野えり ディズニーコレクション第4弾",
-   "release": "2026-12-08",
-   "price": "ワンピース10,989円／バッグ4,950〜6,600円／ハット2,189円",
-   "where": "しまむら（一部店舗・オンライン。受注生産・オンライン限定品あり）",
-   "desc": "ミッキー、プーさん、アリス、アナ雪をテーマにした全74点のコラボ。クラシカルな服や小物がそろいます。",
-   "url": "https://puchipurabu.com/shimamura-ainoeri/",
-   "src": "プチプラ部",
    "addedAt": "2026-12-09",
+   "cat": "collab",
    "chars": [
     "ミッキー＆フレンズ",
     "くまのプーさん",
     "ふしぎの国のアリス",
     "アナと雪の女王"
    ],
-   "img": "https://hashout.jp/wp-content/uploads/2026/12/sba0699f-img-1200x675.png"
+   "desc": "ミッキー、プーさん、アリス、アナ雪をテーマにした全74点のコラボ。クラシカルな服や小物がそろいます。",
+   "grp": "アパレル",
+   "id": "c-shimamura-ainoeri-1208",
+   "img": "https://hashout.jp/wp-content/uploads/2026/12/sba0699f-img-1200x675.png",
+   "price": "ワンピース10,989円／バッグ4,950〜6,600円／ハット2,189円",
+   "release": "2026-12-08",
+   "src": "プチプラ部",
+   "title": "しまむら×愛野えり ディズニーコレクション第4弾",
+   "url": "https://puchipurabu.com/shimamura-ainoeri/",
+   "where": "しまむら（一部店舗・オンライン。受注生産・オンライン限定品あり）"
   },
   {
-   "id": "c-shimamura-kaho-1208",
-   "cat": "collab",
-   "grp": "アパレル",
-   "title": "しまむら×kaho ディズニーコラボ（イヤーマフラー・アクセサリー）",
-   "release": "2026-12-08",
-   "price": "—",
-   "where": "しまむら（一部店舗・しまむらパーク）",
-   "desc": "ズートピア、プーさん、ダンボのイヤーマフラー全5種が登場。イヤリングなどはオンラインの受注生産です。",
-   "url": "https://www.oricon.co.jp/news/2498040/full/",
-   "src": "ORICON NEWS",
    "addedAt": "2026-12-09",
-   "deadline": "2026-12-20",
-   "deadlineNote": "アクセサリー等の受注締切",
+   "cat": "collab",
    "chars": [
     "ズートピア",
     "くまのプーさん",
     "ダンボ"
    ],
-   "img": "https://contents.oricon.co.jp/upimg/news/2499000/2498040/20261202_120437_p_o_44822118.jpg"
+   "deadline": "2026-12-20",
+   "deadlineNote": "アクセサリー等の受注締切",
+   "desc": "ズートピア、プーさん、ダンボのイヤーマフラー全5種が登場。イヤリングなどはオンラインの受注生産です。",
+   "grp": "アパレル",
+   "id": "c-shimamura-kaho-1208",
+   "img": "https://contents.oricon.co.jp/upimg/news/2499000/2498040/20261202_120437_p_o_44822118.jpg",
+   "price": "—",
+   "release": "2026-12-08",
+   "src": "ORICON NEWS",
+   "title": "しまむら×kaho ディズニーコラボ（イヤーマフラー・アクセサリー）",
+   "url": "https://www.oricon.co.jp/news/2498040/full/",
+   "where": "しまむら（一部店舗・しまむらパーク）"
   },
   {
-   "id": "c-loewe-nightmare-1112",
-   "cat": "collab",
-   "grp": "ファッション",
-   "title": "ロエベ×『ナイトメアー・ビフォア・クリスマス』コレクション",
-   "release": "2026-11-12",
-   "price": "68,200円〜902,000円",
-   "where": "ロエベ店舗・公式オンライン",
-   "desc": "ジャック、サリー、ゼロをモチーフにしたバッグや財布などのコレクション。日本限定バッグもあります。",
-   "url": "https://www.cinemacafe.net/article/2026/11/09/113958.html",
-   "src": "シネマカフェ",
    "addedAt": "2026-12-09",
+   "cat": "collab",
    "chars": [
     "ナイトメアー・ビフォア・クリスマス"
    ],
-   "img": "https://www.cinemacafe.net/imgs/ogp_f/845483.webp"
+   "desc": "ジャック、サリー、ゼロをモチーフにしたバッグや財布などのコレクション。日本限定バッグもあります。",
+   "grp": "ファッション",
+   "id": "c-loewe-nightmare-1112",
+   "img": "https://www.cinemacafe.net/imgs/ogp_f/845483.webp",
+   "price": "68,200円〜902,000円",
+   "release": "2026-11-12",
+   "src": "シネマカフェ",
+   "title": "ロエベ×『ナイトメアー・ビフォア・クリスマス』コレクション",
+   "url": "https://www.cinemacafe.net/article/2026/11/09/113958.html",
+   "where": "ロエベ店舗・公式オンライン"
   },
   {
-   "id": "c-avail-nightmare-chipdale-1212",
+   "addedAt": "2026-12-10",
    "cat": "collab",
-   "grp": "アパレル",
-   "title": "アベイル チップ＆デール／ナイトメアー／フランケンウィニーのプルオーバー・サンダル",
-   "release": "2026-12-12",
-   "price": "プルオーバー2,750〜3,300円／サンダル2,750円",
-   "where": "アベイル店舗・公式オンラインストア（12時から）",
-   "desc": "チップ＆デールとクラリス、ジャック、スパーキーをデザインしたレディース向けアイテム。フランケンウィニーはサンダルも出ます。",
    "chars": [
     "ミッキー＆フレンズ",
     "ナイトメアー・ビフォア・クリスマス",
     "フランケンウィニー"
    ],
-   "url": "https://nijimen.kusuguru.co.jp/topics/679528",
-   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/8328cdcbce9140ac9c2657f0ce37236d.png",
-   "src": "にじめん",
-   "addedAt": "2026-12-10"
-  },
-  {
-   "id": "c-tokyobanana-minnie-parfait-1211",
-   "cat": "collab",
-   "grp": "お菓子",
-   "title": "東京ばな奈 ミニーマウス『いちごパフェ風ケーキ』＆限定グッズ",
-   "release": "2026-12-11",
-   "price": "4個入895円／8個入1,780円／エコバッグ1,200円／タンブラー2,890円",
-   "where": "東京ばな奈各店・通販（12/7から東京駅で先行販売）",
-   "desc": "ミニーマウスをテーマにした新作スイーツと全6種の限定グッズ。販売は2027年4月中旬ごろまでの予定です。",
-   "chars": [
-    "ミッキー＆フレンズ"
-   ],
-   "url": "https://prtimes.jp/main/html/rd/p/000002198.000025606.html",
-   "img": "https://prcdn.freetls.fastly.net/release_image/25606/2198/25606-2198-16e91d9d5e9eb435cddc3bfa8c096d7b-1000x692.jpg",
-   "src": "PR TIMES",
-   "addedAt": "2026-12-10"
-  },
-  {
-   "id": "c-madhappy-disney-1127",
-   "cat": "collab",
+   "desc": "チップ＆デールとクラリス、ジャック、スパーキーをデザインしたレディース向けアイテム。フランケンウィニーはサンダルも出ます。",
    "grp": "アパレル",
-   "title": "Madhappy × Disney 新コレクション",
-   "release": "2026-11-27",
-   "price": "Tシャツ17,600円／フリースフーディー40,700円／ニットボンバー56,100円",
-   "where": "Madhappy Tokyo Store・公式オンラインストア",
-   "desc": "ミッキーやプルートなどをあしらったアパレルと小物のコラボ。商品によって発売時期が異なります。",
+   "id": "c-avail-nightmare-chipdale-1212",
+   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/12/8328cdcbce9140ac9c2657f0ce37236d.png",
+   "price": "プルオーバー2,750〜3,300円／サンダル2,750円",
+   "release": "2026-12-12",
+   "src": "にじめん",
+   "title": "アベイル チップ＆デール／ナイトメアー／フランケンウィニーのプルオーバー・サンダル",
+   "url": "https://nijimen.kusuguru.co.jp/topics/679528",
+   "where": "アベイル店舗・公式オンラインストア（12時から）"
+  },
+  {
+   "addedAt": "2026-12-10",
+   "cat": "collab",
    "chars": [
     "ミッキー＆フレンズ"
    ],
-   "url": "https://prtimes.jp/main/html/rd/p/000000054.000140715.html",
-   "img": "https://prcdn.freetls.fastly.net/release_image/140715/54/140715-54-5c8dfcf4b29f30920ad42cc27888c253-1080x1350.jpg",
+   "desc": "ミニーマウスをテーマにした新作スイーツと全6種の限定グッズ。販売は2027年4月中旬ごろまでの予定です。",
+   "grp": "お菓子",
+   "id": "c-tokyobanana-minnie-parfait-1211",
+   "img": "https://prcdn.freetls.fastly.net/release_image/25606/2198/25606-2198-16e91d9d5e9eb435cddc3bfa8c096d7b-1000x692.jpg",
+   "price": "4個入895円／8個入1,780円／エコバッグ1,200円／タンブラー2,890円",
+   "release": "2026-12-11",
    "src": "PR TIMES",
-   "addedAt": "2026-12-10"
+   "title": "東京ばな奈 ミニーマウス『いちごパフェ風ケーキ』＆限定グッズ",
+   "url": "https://prtimes.jp/main/html/rd/p/000002198.000025606.html",
+   "where": "東京ばな奈各店・通販（12/7から東京駅で先行販売）"
   },
   {
-   "id": "p-tds25-popcornbucket-0112",
+   "addedAt": "2026-12-10",
+   "cat": "collab",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ],
+   "desc": "ミッキーやプルートなどをあしらったアパレルと小物のコラボ。商品によって発売時期が異なります。",
+   "grp": "アパレル",
+   "id": "c-madhappy-disney-1127",
+   "img": "https://prcdn.freetls.fastly.net/release_image/140715/54/140715-54-5c8dfcf4b29f30920ad42cc27888c253-1080x1350.jpg",
+   "price": "Tシャツ17,600円／フリースフーディー40,700円／ニットボンバー56,100円",
+   "release": "2026-11-27",
+   "src": "PR TIMES",
+   "title": "Madhappy × Disney 新コレクション",
+   "url": "https://prtimes.jp/main/html/rd/p/000000054.000140715.html",
+   "where": "Madhappy Tokyo Store・公式オンラインストア"
+  },
+  {
+   "addedAt": "2026-12-10",
    "cat": "park",
-   "grp": "東京ディズニーシー25周年",
-   "title": "25周年 3段折りたたみ式ポップコーンバケット",
-   "release": "2027-01-12",
-   "until": "2027-04-11",
-   "price": "3,300円（ポップコーン付き）",
-   "where": "東京ディズニーシー：ポップコーンワゴン",
    "desc": "2001年の開業時に売られた形を踏まえた折りたたみ式バケット。1会計につき1人1個までです。",
-   "url": "https://travel.watch.impress.co.jp/docs/news/2161704.html",
+   "grp": "東京ディズニーシー25周年",
+   "id": "p-tds25-popcornbucket-0112",
    "img": "https://travel.watch.impress.co.jp/img/trw/list/2161/704/001.jpg",
+   "price": "3,300円（ポップコーン付き）",
+   "release": "2027-01-12",
    "src": "トラベル Watch",
-   "addedAt": "2026-12-10"
+   "title": "25周年 3段折りたたみ式ポップコーンバケット",
+   "until": "2027-04-11",
+   "url": "https://travel.watch.impress.co.jp/docs/news/2161704.html",
+   "where": "東京ディズニーシー：ポップコーンワゴン"
   },
   {
-   "id": "p-tds-anniv-capsule-2027",
+   "addedAt": "2026-12-10",
    "cat": "park",
+   "desc": "過去の周年グッズがカプセルトイになって期間限定で登場すると報じられています。日付と価格は未確認です。",
    "grp": "東京ディズニーシー25周年",
-   "title": "歴代の周年グッズをモチーフにしたカプセルトイ",
+   "id": "p-tds-anniv-capsule-2027",
+   "price": "—",
    "release": "2027-01-01",
    "releaseLabel": "2027年1月予定",
-   "price": "—",
-   "where": "東京ディズニーシー",
-   "desc": "過去の周年グッズがカプセルトイになって期間限定で登場すると報じられています。日付と価格は未確認です。",
-   "url": "https://article.auone.jp/7ce8cfca-f967-4a05-a223-a0bcc337b652",
    "src": "クランクイン！（au Webポータル）",
-   "addedAt": "2026-12-10"
+   "title": "歴代の周年グッズをモチーフにしたカプセルトイ",
+   "url": "https://article.auone.jp/7ce8cfca-f967-4a05-a223-a0bcc337b652",
+   "where": "東京ディズニーシー"
   },
   {
-   "id": "c-avail-kingdomhearts-1212",
+   "addedAt": "2026-12-11",
    "cat": "collab",
-   "grp": "雑貨チェーン",
-   "title": "アベイル『キングダム ハーツ』グッズ",
-   "release": "2026-12-12",
-   "price": "770〜1,650円（巾着770円／アクリルスタンド1,650円／マフラータオル1,320円）",
-   "where": "アベイル、公式オンラインストア（12時から）",
-   "desc": "ソラや王様、ロクサスたちを描いたバッグ、チャーム、本の形のクッションなど。購入は1商品につき1点まで。",
    "chars": [
     "キングダム ハーツ",
     "ミッキー＆フレンズ"
    ],
-   "url": "https://www.famitsu.com/article/202612/96707",
+   "desc": "ソラや王様、ロクサスたちを描いたバッグ、チャーム、本の形のクッションなど。購入は1商品につき1点まで。",
+   "grp": "雑貨チェーン",
+   "id": "c-avail-kingdomhearts-1212",
    "img": "https://cimg.kgl-systems.io/camion/files/96707/thumbnail_KeeW.jpg?x=1280",
+   "price": "770〜1,650円（巾着770円／アクリルスタンド1,650円／マフラータオル1,320円）",
+   "release": "2026-12-12",
    "src": "ファミ通.com",
-   "addedAt": "2026-12-11"
+   "title": "アベイル『キングダム ハーツ』グッズ",
+   "url": "https://www.famitsu.com/article/202612/96707",
+   "where": "アベイル、公式オンラインストア（12時から）"
   },
   {
-   "id": "c-ooedoonsen-disney-1210",
+   "addedAt": "2026-12-11",
    "cat": "collab",
-   "grp": "雑貨",
-   "title": "大江戸温泉物語グループ限定 ミッキー＆ミニー旅デザイングッズ",
-   "release": "2026-12-10",
-   "price": "マルチチャーム・ピンバッジ各550円／ハンカチ990円／巾着1,100円／エコバッグ1,490円",
-   "where": "大江戸温泉物語グループの54施設",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ],
    "desc": "日本を旅するミッキーとミニーを描いた全7アイテム。各ホテルでチェックイン時から順次販売され、予約はできません。",
-   "chars": [
-    "ミッキー＆フレンズ"
-   ],
-   "url": "https://prtimes.jp/main/html/rd/p/000000797.000018653.html",
+   "grp": "雑貨",
+   "id": "c-ooedoonsen-disney-1210",
    "img": "https://prcdn.freetls.fastly.net/release_image/18653/797/18653-797-3abe94cd926803e265933fb0136ff10a-3900x2775.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
+   "price": "マルチチャーム・ピンバッジ各550円／ハンカチ990円／巾着1,100円／エコバッグ1,490円",
+   "release": "2026-12-10",
    "src": "PR TIMES",
-   "addedAt": "2026-12-11"
+   "title": "大江戸温泉物語グループ限定 ミッキー＆ミニー旅デザイングッズ",
+   "url": "https://prtimes.jp/main/html/rd/p/000000797.000018653.html",
+   "where": "大江戸温泉物語グループの54施設"
   },
   {
-   "id": "p-minnies-funderland-2027",
+   "addedAt": "2026-12-11",
    "cat": "park",
-   "grp": "ディズニー・パルパルーザ",
-   "title": "“ミニーのファンダーランド” スペシャルグッズ",
-   "release": "2027-01-12",
-   "price": "—",
-   "where": "東京ディズニーランド",
-   "desc": "パルパルーザ最終回のグッズ。別売りのアクセサリーで飾り替えできるワンドやカチューシャなどが登場します。",
    "chars": [
     "ミッキー＆フレンズ"
    ],
-   "url": "https://travel.watch.impress.co.jp/docs/news/2153415.html",
+   "desc": "パルパルーザ最終回のグッズ。別売りのアクセサリーで飾り替えできるワンドやカチューシャなどが登場します。",
+   "grp": "ディズニー・パルパルーザ",
+   "id": "p-minnies-funderland-2027",
    "img": "https://travel.watch.impress.co.jp/img/trw/list/2153/415/002.jpg",
+   "price": "—",
+   "release": "2027-01-12",
    "src": "トラベル Watch",
-   "addedAt": "2026-12-11"
+   "title": "“ミニーのファンダーランド” スペシャルグッズ",
+   "url": "https://travel.watch.impress.co.jp/docs/news/2153415.html",
+   "where": "東京ディズニーランド"
   },
   {
-   "id": "c-hottoys-stitch-doom-2027",
+   "addedAt": "2026-12-11",
    "cat": "collab",
-   "grp": "フィギュア・ホビー",
-   "title": "ホットトイズ「スティッチ／ドクター・ドゥーム」フィギュア",
-   "release": "2027-03-01",
-   "releaseLabel": "2027年3月予定",
-   "price": "45,000円",
-   "where": "トイサピエンスなど（予約受付中）",
-   "desc": "スティッチがマーベルのドクター・ドゥームの衣装をまとった、全高約39cmのふわふわしたフィギュア。",
    "chars": [
     "スティッチ"
    ],
-   "url": "https://www.cinemacafe.net/article/2026/12/06/114715.html",
+   "desc": "スティッチがマーベルのドクター・ドゥームの衣装をまとった、全高約39cmのふわふわしたフィギュア。",
+   "grp": "フィギュア・ホビー",
+   "id": "c-hottoys-stitch-doom-2027",
    "img": "https://www.cinemacafe.net/imgs/ogp_f/852249.jpg",
+   "price": "45,000円",
+   "release": "2027-03-01",
+   "releaseLabel": "2027年3月予定",
    "src": "シネマカフェ",
-   "addedAt": "2026-12-11"
+   "title": "ホットトイズ「スティッチ／ドクター・ドゥーム」フィギュア",
+   "url": "https://www.cinemacafe.net/article/2026/12/06/114715.html",
+   "where": "トイサピエンスなど（予約受付中）"
   },
   {
-   "id": "p-tds-future-journey-0112",
+   "addedAt": "2026-12-12",
    "cat": "park",
-   "grp": "東京ディズニーシー25周年",
-   "title": "未来への旅をテーマにしたグッズ（コレクションカード・バスボール・タンブラーほか）",
-   "release": "2027-01-12",
-   "price": "コレクションカード600円／カードホルダー2,500円／バスボールセット4,800円／タンブラー2,800円／Tシャツ4,500円／マシュマロ800円",
-   "where": "シー：エンポーリオ、ヴァレンティーナズ・スウィーツ（一部アプリでも販売）",
-   "desc": "ディズニーの仲間たちが未来へ旅するデザインで統一したシリーズ。集めて楽しいカードや、溶けるとボートのフィギュアが出るバスボールなどが並ぶ。",
    "chars": [
     "ミッキー＆フレンズ",
     "ダッフィー＆フレンズ"
    ],
-   "url": "https://www.tokyodisneyresort.jp/goods/112002512/",
+   "desc": "ディズニーの仲間たちが未来へ旅するデザインで統一したシリーズ。集めて楽しいカードや、溶けるとボートのフィギュアが出るバスボールなどが並ぶ。",
+   "grp": "東京ディズニーシー25周年",
+   "id": "p-tds-future-journey-0112",
    "img": "https://media1.tokyodisneyresort.jp/images/adventure/goods/6aead45515296_1.jpg?mod=20261211103428",
+   "price": "コレクションカード600円／カードホルダー2,500円／バスボールセット4,800円／タンブラー2,800円／Tシャツ4,500円／マシュマロ800円",
+   "release": "2027-01-12",
    "src": "東京ディズニーリゾート公式",
-   "addedAt": "2026-12-12"
+   "title": "未来への旅をテーマにしたグッズ（コレクションカード・バスボール・タンブラーほか）",
+   "url": "https://www.tokyodisneyresort.jp/goods/112002512/",
+   "where": "シー：エンポーリオ、ヴァレンティーナズ・スウィーツ（一部アプリでも販売）"
   }
  ],
  "lastRun": {
-  "date": "2026-12-12",
-  "added": [
-   "p-tds-future-journey-0112"
+  "date": "2026-12-14",
+  "added": [],
+  "changed": [
+   "s-estherkim-2612"
   ],
-  "changed": [],
-  "summary": "ランド・シーの販売予定グッズページを照合し、1月12日発売のシー商品1件を追加（それ以外は既存項目と一致）"
+  "summary": "Esther Kim コレクションの発売日が12月15日に確定（価格も反映）。ランド・シーの販売予定グッズ（12/17・1/12発売分）は既存項目と一致を確認"
  },
  "notes": {
   "collab": "他ブランド・企業とのコラボやライセンス商品。販売場所は各ブランドの店舗やサイトです。",
   "park": "東京ディズニーランド・シーのパーク内で売られるグッズ。多くは公式アプリのオンライン販売にも対応（入園日当日のみなど条件あり）。",
   "store": "ディズニーストア（店舗・公式オンライン）とディズニーフラッグシップ東京のグッズ。発売日当日の来店は予約制になることがあります。"
  },
- "updatedAt": "2026-12-12T22:36:00+09:00"
+ "updatedAt": "2026-12-14T05:00:00+09:00"
 }
