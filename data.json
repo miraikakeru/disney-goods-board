@@ -1,41 +1,6 @@
 {
  "items": [
   {
-   "addedAt": "2026-10-15",
-   "cat": "store",
-   "desc": "公式オンラインストアのグッズを全国9都市で販売する巡回イベントの第1会場。ぬいぐるみや雑貨のほか会場限定アイテムもあり、以降は沖縄・愛知・山口などを巡る予定。",
-   "grp": "ポップアップ",
-   "id": "s-japantour-kanagawa",
-   "img": "https://lumiere-a.akamaihd.net/v1/images/26_0810_405_banner_1200x677px_81c00bc8.jpeg?region=0,0,1200,677",
-   "price": "—",
-   "release": "2026-10-16",
-   "src": "ディズニーストア公式",
-   "title": "Disney store.jp Japan Tour 神奈川会場",
-   "until": "2026-11-15",
-   "url": "https://www.disney.co.jp/store/news/information/if20261009_101",
-   "where": "テラスモール湘南 1F 北アトリウム"
-  },
-  {
-   "addedAt": "2026-10-19",
-   "cat": "store",
-   "chars": [
-    "ミッキー＆フレンズ",
-    "プリンセス",
-    "ズートピア"
-   ],
-   "desc": "ミッキーやプリンセス、ズートピアの仲間など多彩なキャラクターの2026年版オーナメント。ライトアップ式やドーム型も並ぶ。",
-   "grp": "クリスマス2026",
-   "id": "s-xmas-ornament-2026",
-   "img": "https://urepia.ismcdn.jp/mwimgs/9/e/-/img_9efd92e7a949bdaf35de57f9cf1d0fef80763.jpg",
-   "price": "ミッキー／ミニー各2,200円／汽車に乗ったミッキー（ドーム）3,000円／ジュディ＆ニック（ライトアップ）2,800円",
-   "release": "2026-10-16",
-   "releaseLabel": "発売中（10月16日時点）",
-   "src": "ウレぴあ総研",
-   "title": "ディズニーキャラクター クリスマスオーナメント 2026",
-   "url": "https://ure.pia.co.jp/articles/-/3507719",
-   "where": "ディズニーストア"
-  },
-  {
    "addedAt": "2026-10-11-initial",
    "cat": "collab",
    "chars": [
@@ -2043,13 +2008,13 @@
    "desc": "エスター・キムさんがミニーとデイジーを描いたコレクション。ぬいぐるみキーホルダーなどが登場する。",
    "grp": "ディズニーストア",
    "id": "s-estherkim-2612",
-   "price": "バインダー2,000円／ポーチ2,200円／キーチェーン2,800円／トート2,500円",
+   "price": "バインダー2,000円／ポーチ2,200円／キーチェーン2,800円／ボールペン3本セット950円／シュシュ1,800円",
    "release": "2026-12-15",
-   "src": "トラベル Watch",
+   "src": "PR TIMES（ウォルト・ディズニー・ジャパン）",
    "title": "Illustrated by Esther Kim（ミニー＆デイジー）",
-   "url": "https://travel.watch.impress.co.jp/docs/news/2164212.html",
-   "where": "ディズニーストア",
-   "img": "https://travel.watch.impress.co.jp/img/trw/list/2164/212/001.jpg"
+   "url": "https://prtimes.jp/main/html/rd/p/000000812.000002021.html",
+   "where": "ディズニーストア公式オンライン・フラッグシップ東京・東京ディズニーリゾート店（12/15〜）、各店舗は12/18から順次",
+   "img": "https://prcdn.freetls.fastly.net/release_image/2021/812/2021-812-64d640afb5ece42f9022b942491c032c-3900x2295.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260"
   },
   {
    "addedAt": "2026-12-05",
@@ -2659,18 +2624,39 @@
    "title": "未来への旅をテーマにしたグッズ（コレクションカード・バスボール・タンブラーほか）",
    "url": "https://www.tokyodisneyresort.jp/goods/112002512/",
    "where": "シー：エンポーリオ、ヴァレンティーナズ・スウィーツ（一部アプリでも販売）"
+  },
+  {
+   "id": "p-tds-storybeyond-0112",
+   "cat": "park",
+   "grp": "東京ディズニーシー",
+   "title": "ディズニーストーリービヨンド／パラッツォ・カナル グッズ（トート・バッグチャーム・ピンバッジほか）",
+   "release": "2027-01-12",
+   "price": "トートバッグ3,200円／ショッピングバッグ2,500円／バッグチャーム1,800円／ピンバッジ1,400円／シュシュセット11,000円",
+   "where": "シー：ヴェネツィアン・カーニバル・マーケットほか",
+   "desc": "ゴンドリエ姿のミッキーをあしらったパラッツォ・カナル柄のグッズと、ディズニーストーリービヨンドのシュシュ・チャームなど。公式の販売予定グッズから確認した新アイテム。",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ],
+   "url": "https://www.tokyodisneyresort.jp/goods/134002741/",
+   "img": "https://media1.tokyodisneyresort.jp/images/adventure/goods/6b0e541c06e1a_1.jpg?mod=20261215160005",
+   "src": "東京ディズニーリゾート公式",
+   "addedAt": "2026-12-16"
   }
  ],
  "lastRun": {
-  "date": "2026-12-15",
-  "added": [],
-  "changed": [],
-  "summary": "新規・変更なし。ランド・シーの販売予定グッズ（12/17発売分）と新しいグッズは既存項目と一致を確認。シー25周年フィナーレ・ラウンジフライ・Esther Kim等も既存項目どおり。TDS comingsoonページは未照合。"
+  "date": "2026-12-16",
+  "added": [
+   "p-tds-storybeyond-0112"
+  ],
+  "changed": [
+   "s-estherkim-2612"
+  ],
+  "summary": "シー1/12発売の公式販売予定グッズ（ストーリービヨンド／パラッツォ・カナル）を追加。エスター・キムの店舗発売日（12/18）と価格を更新。発売済み2件を削除。"
  },
  "notes": {
   "collab": "他ブランド・企業とのコラボやライセンス商品。販売場所は各ブランドの店舗やサイトです。",
   "park": "東京ディズニーランド・シーのパーク内で売られるグッズ。多くは公式アプリのオンライン販売にも対応（入園日当日のみなど条件あり）。",
   "store": "ディズニーストア（店舗・公式オンライン）とディズニーフラッグシップ東京のグッズ。発売日当日の来店は予約制になることがあります。"
  },
- "updatedAt": "2026-12-15T04:55:00+09:00"
+ "updatedAt": "2026-12-16T05:30:00+09:00"
 }
