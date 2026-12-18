@@ -1,60 +1,6 @@
 {
  "items": [
   {
-   "addedAt": "2026-10-14",
-   "cat": "collab",
-   "chars": [
-    "ディズニーの猫たち"
-   ],
-   "desc": "マリー、フィガロ、ルシファー、モチの猫キャラ全4種のスイングマスコット。ボールチェーンと猫型プレート付き。",
-   "grp": "カプセルトイ",
-   "id": "c-gashapon-cat-swing",
-   "img": "https://www.inside-games.jp/imgs/ogp_f/1792957.jpg",
-   "price": "1回400円",
-   "release": "2026-10-19",
-   "releaseLabel": "10月第4週",
-   "src": "インサイド",
-   "title": "ガシャポン「ディズニーキャラクター」CAT スイングマスコット",
-   "url": "https://www.inside-games.jp/article/2026/10/13/189177.html",
-   "where": "ガシャポン（カプセルトイ売り場）"
-  },
-  {
-   "addedAt": "2026-10-25",
-   "cat": "collab",
-   "chars": [
-    "ズートピア"
-   ],
-   "desc": "『ズートピア2』に登場する商品を再現したミニチュアとパッケージのコレクション。",
-   "grp": "カプセルトイ",
-   "id": "c-gashapon-zootopia2-miniature",
-   "img": "https://gashapon.jp/disney/images/item_renew/2026/item137/img_dp.png",
-   "price": "1回500円（全4種）",
-   "release": "2026-10-19",
-   "releaseLabel": "10月第4週",
-   "src": "ガシャポン公式",
-   "title": "ガシャポン『ズートピア2』ミニチュア＆パッケージコレクション",
-   "url": "https://gashapon.jp/products/detail.html?jan_code=4582770026955000",
-   "where": "ガシャポン設置店"
-  },
-  {
-   "addedAt": "2026-10-25",
-   "cat": "collab",
-   "chars": [
-    "トイ・ストーリー"
-   ],
-   "desc": "洗剤や掃除道具を詰め合わせた数量限定の年末ボックスを『トイ・ストーリー』デザインで。2個以上購入でエコバッグのプレゼントも。",
-   "grp": "雑貨",
-   "id": "c-duskin-toystory-box",
-   "img": "https://prcdn.freetls.fastly.net/release_image/5720/1160/5720-1160-dc1ebe256cd14a1878a75df0564acbc8-294x240.png?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-   "price": "1,500円",
-   "release": "2026-10-19",
-   "src": "PR TIMES（ダスキン）",
-   "title": "ダスキン「くらしキレイBOX」トイ・ストーリーデザイン",
-   "until": "2026-12-18",
-   "url": "https://prtimes.jp/main/html/rd/p/000001160.000005720.html",
-   "where": "ダスキン（訪問販売・公式サイト・コンタクトセンター）"
-  },
-  {
    "addedAt": "2026-10-17",
    "cat": "collab",
    "chars": [
@@ -1957,13 +1903,13 @@
    "desc": "幼いころのアナとエルサなどを描いた、トートバッグやぬいぐるみキーホルダー、文具のシリーズ。",
    "grp": "アナと雪の女王",
    "id": "s-frozen-childhood-2612",
-   "price": "—",
-   "release": "2026-12-01",
-   "releaseLabel": "2026年12月予定",
-   "src": "Dpost",
+   "price": "ぬいぐるみキーチェーン2,800円／トート4,900円／ポーチ2,700円／シュシュ2,200円",
+   "release": "2026-12-25",
+   "src": "GAME Watch",
    "title": "DISNEY FROZEN CHILDHOOD MEMORIES",
-   "url": "https://dpost.jp/2026/11/24/wp-143770/",
-   "where": "ディズニーストア"
+   "url": "https://game.watch.impress.co.jp/docs/news/2166069.html",
+   "where": "ディズニーストア（12/22にフラッグシップ東京・東京ディズニーリゾート店・公式オンラインで先行、12/25から店舗で順次）",
+   "img": "https://asset.watch.impress.co.jp/img/gmw/docs/2166/069/000_l.jpg"
   },
   {
    "addedAt": "2026-12-05",
@@ -2644,17 +2590,17 @@
   }
  ],
  "lastRun": {
-  "date": "2026-12-18",
-  "added": [
-   "c-greenparks-minnie-0101"
+  "date": "2026-12-19",
+  "added": [],
+  "changed": [
+   "s-frozen-childhood-2612"
   ],
-  "changed": [],
-  "summary": "Green Parksのミニーコレクション(1/1発売)を追加。パーク公式の販売予定グッズ(ランド3件・シー20件)は既存項目と照合し取りこぼしなし。削除なし。"
+  "summary": "アナ雪「CHILDHOOD MEMORIES」の発売日が12/25(12/22先行)に確定し価格を追記。パーク公式の販売予定グッズ(ランド・シー各20件)は既存項目と照合し取りこぼしなし。古い項目3件を削除。"
  },
  "notes": {
   "collab": "他ブランド・企業とのコラボやライセンス商品。販売場所は各ブランドの店舗やサイトです。",
   "park": "東京ディズニーランド・シーのパーク内で売られるグッズ。多くは公式アプリのオンライン販売にも対応（入園日当日のみなど条件あり）。",
   "store": "ディズニーストア（店舗・公式オンライン）とディズニーフラッグシップ東京のグッズ。発売日当日の来店は予約制になることがあります。"
  },
- "updatedAt": "2026-12-18T05:00:00+09:00"
+ "updatedAt": "2026-12-19T05:00:00+09:00"
 }
