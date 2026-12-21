@@ -1,25 +1,6 @@
 {
  "items": [
   {
-   "addedAt": "2026-10-25",
-   "cat": "collab",
-   "chars": [
-    "スティッチ",
-    "くまのプーさん"
-   ],
-   "desc": "スティッチや森のなかまたちのブラインド型ぬいぐるみキーチェーンと、ハニカム型ケースに入ったプーさんのフィギュアの新作。",
-   "grp": "雑貨・トイ",
-   "id": "c-hottoys-happyhole",
-   "img": "https://prcdn.freetls.fastly.net/release_image/70091/225/70091-225-f245581289c082014144f8eb1febe37e-1400x1400.jpg?format=jpeg&auto=webp&fit=bounds&width=2400&height=1260",
-   "price": "ぬいぐるみキーチェーン各2,800円／トレーディング・フィギュア（プーさん）2,500円",
-   "release": "2026-10-22",
-   "releaseLabel": "発売中（10月22日時点）",
-   "src": "PR TIMES（ホットトイズジャパン）",
-   "title": "ハッピー・ホール『ディズニー』ぬいぐるみキーチェーン／プーさんトレーディングフィギュア",
-   "url": "https://prtimes.jp/main/html/rd/p/000000225.000070091.html",
-   "where": "トイサピエンス、PLAZA、トイザらス、ヨドバシカメラ、ヴィレッジヴァンガードほか（一部店舗除く）"
-  },
-  {
    "addedAt": "2026-10-11-initial",
    "cat": "store",
    "chars": [
@@ -2417,11 +2398,11 @@
    "grp": "ディズニー・パルパルーザ",
    "id": "p-minnies-funderland-2027",
    "img": "https://travel.watch.impress.co.jp/img/trw/list/2153/415/002.jpg",
-   "price": "—",
+   "price": "ぬいぐるみ5,800円／ファンキャップ3,600円／トート5,500円",
    "release": "2027-01-12",
    "src": "トラベル Watch",
    "title": "“ミニーのファンダーランド” スペシャルグッズ",
-   "url": "https://travel.watch.impress.co.jp/docs/news/2153415.html",
+   "url": "https://travel.watch.impress.co.jp/docs/news/2165769.html",
    "where": "東京ディズニーランド"
   },
   {
@@ -2517,30 +2498,31 @@
    "grp": "ダッフィー＆フレンズ",
    "title": "ダッフィー＆フレンズ ハートバウンド・リボン スペシャルグッズ",
    "release": "2027-01-14",
-   "price": "—",
+   "price": "ぬいぐるみバッジ2,800円／バッグチャーム2,500円／トート3,300円",
    "where": "東京ディズニーリゾート（販売場所は公式で要確認）。販売開始後にアプリでの予約販売の可能性あり",
    "desc": "ダッフィー＆フレンズの新しいキャンペーン「ハートバウンド・リボン」のスペシャルグッズ。公式ページには商品画像5点が掲載され、1日1店舗1回までの購入制限が設けられる場合があります。商品名・価格は未発表。",
    "chars": [
     "ダッフィー＆フレンズ"
    ],
-   "url": "https://www.tokyodisneyresort.jp/treasure/duffy/special/heartboundribbons/goods.html",
+   "url": "https://travel.watch.impress.co.jp/docs/news/2165394.html",
    "img": "https://www.tokyodisneyresort.jp/treasure/duffy/special/heartboundribbons/assets/images/ogp.jpg",
-   "src": "東京ディズニーリゾート公式",
+   "src": "トラベル Watch",
    "addedAt": "2026-12-21"
   }
  ],
  "lastRun": {
-  "date": "2026-12-21",
-  "added": [
+  "date": "2026-12-22",
+  "added": [],
+  "changed": [
+   "p-minnies-funderland-2027",
    "p-duffy-heartbound-0114"
   ],
-  "changed": [],
-  "summary": "ダッフィー＆フレンズ「ハートバウンド・リボン」スペシャルグッズ（1/14発売開始）を追加。パーク公式の販売予定グッズ（ランド・シー各20件、1/12）は既存項目と照合済み。古い項目3件を削除。"
+  "summary": "ミニーのファンダーランド・ダッフィー ハートバウンド・リボンの価格を報道記事で確定。古い項目1件を削除。新規追加なし。"
  },
  "notes": {
   "collab": "他ブランド・企業とのコラボやライセンス商品。販売場所は各ブランドの店舗やサイトです。",
   "park": "東京ディズニーランド・シーのパーク内で売られるグッズ。多くは公式アプリのオンライン販売にも対応（入園日当日のみなど条件あり）。",
   "store": "ディズニーストア（店舗・公式オンライン）とディズニーフラッグシップ東京のグッズ。発売日当日の来店は予約制になることがあります。"
  },
- "updatedAt": "2026-12-21T05:00:00+09:00"
+ "updatedAt": "2026-12-22T05:00:00+09:00"
 }
