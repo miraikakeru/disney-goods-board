@@ -3494,48 +3494,192 @@
    "url": "https://www.disney.co.jp/shopping/itemnews/20261218_02",
    "src": "ディズニー公式",
    "addedAt": "2026-12-24"
+  },
+  {
+   "id": "c-pixio-mikapikazo-1224",
+   "cat": "collab",
+   "grp": "雑貨",
+   "title": "Pixio「Disney Collection by Mika Pikazo」ガラスマウスパッド（Mサイズ）",
+   "release": "2026-12-24",
+   "price": "10,980円",
+   "where": "Pixio公式ストア、Amazon、楽天市場、Yahoo!ショッピング",
+   "desc": "イラストレーターMika Pikazoさんが鮮やかな色で描いたミッキー、ミニー、ドナルドのガラス製マウスパッド。",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ],
+   "url": "https://dtimes.jp/post-1520198/",
+   "img": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-d9361fc6a1d82eba1ad62bf893ae78fd-20261224-21de58.jpg",
+   "src": "ドリームタイムズ",
+   "addedAt": "2026-12-25"
+  },
+  {
+   "id": "c-twst-magicalpen-savanaclaw",
+   "cat": "collab",
+   "grp": "ツイステッドワンダーランド",
+   "title": "『ツイステッドワンダーランド』サバナクロー寮 マジカルペン（予約販売）",
+   "release": "2026-12-23",
+   "price": "5,940円（送料・手数料別）",
+   "where": "プレミアムバンダイほか",
+   "desc": "バンダイのなりきり玩具。12月23日に予約が始まり、お届けは2027年6月の予定。準備数に達すると早く終わる場合がある。",
+   "chars": [
+    "ツイステッドワンダーランド"
+   ],
+   "url": "https://dtimes.jp/post-1520384/",
+   "img": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-0c786c1ab658ba11d60af74c157d75c8-20261224-ea54d3.jpg",
+   "src": "ドリームタイムズ",
+   "addedAt": "2026-12-25",
+   "releaseLabel": "12月23日予約開始（2027年6月お届け予定）",
+   "deadline": "2027-02-02",
+   "deadlineNote": "予約締切"
+  },
+  {
+   "id": "c-plusanq-marypoppins-1224",
+   "cat": "collab",
+   "grp": "バッグ・ファッション雑貨",
+   "title": "Plus Anq『メリー・ポピンズ』ジャガード ボストンバッグ＆ポーチ",
+   "release": "2026-12-24",
+   "price": "ボストンバッグ36,300円／ポーチ14,300円",
+   "where": "Plus Anq公式オンラインショップ",
+   "desc": "作中の魔法のバッグをイメージしたジャガード織りのバッグとポーチ。12月24日から一般予約を受け付けている。",
+   "chars": [
+    "メリー・ポピンズ"
+   ],
+   "url": "https://dtimes.jp/post-1506502/",
+   "img": "https://dtimes.jp/wp-content/uploads/2026/12/plusanq_marypoppins_banner_202612-20261223-ab0345.png",
+   "src": "ドリームタイムズ",
+   "addedAt": "2026-12-25",
+   "releaseLabel": "12月24日一般予約開始"
+  },
+  {
+   "id": "c-bellemaison-billy-keychain",
+   "cat": "collab",
+   "grp": "雑貨",
+   "title": "ベルメゾン『ビリーと魔法のはじまり』アクリルキーホルダー（2個セット）",
+   "release": "2026-12-24",
+   "price": "1,690円",
+   "where": "ベルメゾン ディズニーファンタジーショップ",
+   "desc": "ビリーとビーフのキーホルダーが1つずつ入ったセット。",
+   "chars": [
+    "ビリーと魔法のはじまり"
+   ],
+   "url": "https://dtimes.jp/post-1495540/",
+   "img": "https://dtimes.jp/wp-content/uploads/2026/12/imgi_90_1296048_h1_001-20261209-4d5fe0.jpg",
+   "src": "ドリームタイムズ",
+   "addedAt": "2026-12-25",
+   "releaseLabel": "発売中（12月24日掲載）"
+  },
+  {
+   "id": "c-bellemaison-tvstand-mickey",
+   "cat": "collab",
+   "grp": "インテリア・収納",
+   "title": "ベルメゾン ミッキーモチーフのコーナーテレビ台",
+   "release": "2026-12-24",
+   "price": "27,900円（大型商品送料2,490円別）",
+   "where": "ベルメゾン ディズニーファンタジーショップ",
+   "desc": "部屋の角に置ける、ミッキーをさりげなく取り入れたテレビ台。",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ],
+   "url": "https://dtimes.jp/post-1517206/",
+   "img": "https://dtimes.jp/wp-content/uploads/2026/12/imgi_113_1069735_h1_001-20261222-9845a9.jpg",
+   "src": "ドリームタイムズ",
+   "addedAt": "2026-12-25",
+   "releaseLabel": "発売中（12月24日掲載）"
+  },
+  {
+   "id": "c-edison-hashi-frozen",
+   "cat": "collab",
+   "grp": "ベビー・キッズ",
+   "title": "エジソンのお箸Ⅰ『アナと雪の女王』スノークリスタル",
+   "release": "2026-12-23",
+   "price": "1,210円",
+   "where": "EDISONmama公式オンライン、ベビー用品店、量販店",
+   "desc": "アナ、エルサ、オラフを描いた2歳からの練習用のお箸。右手用と左手用があり、販売時期は店舗により異なる。",
+   "chars": [
+    "アナと雪の女王"
+   ],
+   "url": "https://dtimes.jp/post-1519023/",
+   "img": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-ca81828c9991818a7abcc389e9adda45-20261223-39e8a6.jpg",
+   "src": "ドリームタイムズ",
+   "addedAt": "2026-12-25",
+   "releaseLabel": "12月23日掲載（発売日の記載なし）"
+  },
+  {
+   "id": "c-skater-mickey-otona-lunch",
+   "cat": "collab",
+   "grp": "ランチグッズ",
+   "title": "スケーター「ミッキーマウス」大人向けランチシリーズ 新作（コンビセット・マグボトル）",
+   "release": "2026-12-22",
+   "price": "コンビセット990円／ハンドル付きマグボトル3,850円",
+   "where": "スケーター公式オンラインショップ、専門店、雑貨店、量販店",
+   "desc": "大人向けランチシリーズに、洗いやすいコンビセットと400mlのハンドル付きボトルが加わる。ボトルは順次発売の予定。",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ],
+   "url": "https://dtimes.jp/post-1516785/",
+   "img": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-9ea1c2229dba6f2f7802f3924a5d5a87-20261222-7c4ba8.jpg",
+   "src": "ドリームタイムズ",
+   "addedAt": "2026-12-25",
+   "releaseLabel": "12月22日掲載（順次発売）"
+  },
+  {
+   "id": "c-twst-frame-stamp-2612",
+   "cat": "collab",
+   "grp": "ツイステッドワンダーランド",
+   "title": "『ツイステッドワンダーランド』フレーム切手セット（全7種・受注生産）",
+   "release": "2026-12-01",
+   "price": "各8,980円／アクリルパーツ単品 各498円",
+   "where": "郵便局のネットショップ",
+   "desc": "寮ごとの切手とカードケース、飾り付け用のアクリルパーツのセット。2027年5月10日から順次発送の予定。",
+   "chars": [
+    "ツイステッドワンダーランド"
+   ],
+   "url": "https://nijimen.kusuguru.co.jp/topics/669370",
+   "img": "https://nijimen.kusuguru.co.jp/uploads/wp/2026/11/0bbf8e904978449eadaa784d619a6da9.png",
+   "src": "にじめん",
+   "addedAt": "2026-12-25",
+   "deadline": "2027-01-31",
+   "deadlineNote": "受注締切"
+  },
+  {
+   "id": "c-sparklink-wafer-2702",
+   "cat": "collab",
+   "grp": "お菓子・食品",
+   "title": "『ディズニー スパークリンク・スターズ』ウエハース（ホロカード付き）",
+   "release": "2027-02-01",
+   "price": "176円",
+   "where": "全国の量販店の菓子売り場ほか",
+   "desc": "メタリックなプラカードが1枚付くバンダイのウエハース。カードは全34種で、すべてホロ仕様。",
+   "chars": [
+    "ディズニー スパークリンク・スターズ"
+   ],
+   "url": "https://collabo-cafe.com/events/collabo/sparklink-stars-goods-bandai-wafer-2027/",
+   "img": "https://collabo-cafe.com/wp-content/uploads/sparklink-stars-goods-bandai-wafer-2027-eyecatch.jpg",
+   "src": "コラボカフェ",
+   "addedAt": "2026-12-25",
+   "releaseLabel": "2027年2月予定"
   }
  ],
  "lastRun": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "added": [
-   "s-haneda-stitch-1227",
-   "s-japantour-popup-2026",
-   "s-valentine-frozen-2027",
-   "s-valentine-mickey-2027",
-   "s-sakura-2027",
-   "s-book-collection-2027",
-   "s-unibearsity-coco-2027",
-   "c-shimamurapark-jacket-1226",
-   "c-twst-diasomnia-ring-1223",
-   "c-animate-twst-savanaclaw-1223",
-   "c-loft-kingdomhearts-1211",
-   "c-chamuuu-popup-1218",
-   "c-kiddyland-sparklink-1211",
-   "c-bellemaison-fukubukuro-2027",
-   "c-isetan-themarket-0103",
-   "c-marie-ohmycafe-0115",
-   "c-harvestmarket-winter-1226",
-   "c-tomica-donald-2702",
-   "c-poohten-goods-2027",
-   "c-prize-furyu-bandai-2612",
-   "c-qpot-mickey-2612",
-   "c-whiteclover-pairring-2612"
+   "c-pixio-mikapikazo-1224",
+   "c-twst-magicalpen-savanaclaw",
+   "c-plusanq-marypoppins-1224",
+   "c-bellemaison-billy-keychain",
+   "c-bellemaison-tvstand-mickey",
+   "c-edison-hashi-frozen",
+   "c-skater-mickey-otona-lunch",
+   "c-twst-frame-stamp-2612",
+   "c-sparklink-wafer-2702"
   ],
-  "changed": [
-   "c-gashapon-princess-mirror",
-   "c-shimamura-fukubukuro-2027",
-   "p-tds25-capsule2-resale",
-   "p-tds-future-journey-0112",
-   "p-minnies-funderland-2027",
-   "p-tds-storybeyond-0112"
-  ],
-  "summary": "新着22件・変更6件・削除1件。ディズニーストア1月の新シリーズ、羽田空港の限定スティッチ、伊勢丹新宿店の催事、マリーのカフェなどを追加"
+  "changed": [],
+  "summary": "新着9件・変更0件・削除0件。Mika Pikazoさんのマウスパッド、ツイステのマジカルペン予約、メリー・ポピンズのバッグなどを追加"
  },
  "notes": {
   "collab": "他ブランド・企業とのコラボやライセンス商品。販売場所は各ブランドの店舗やサイトです。",
   "park": "東京ディズニーランド・シーのパーク内で売られるグッズ。多くは公式アプリのオンライン販売にも対応（入園日当日のみなど条件あり）。",
   "store": "ディズニーストア（店舗・公式オンライン）とディズニーフラッグシップ東京のグッズ。発売日当日の来店は予約制になることがあります。"
  },
- "updatedAt": "2026-12-24T04:59:38+09:00"
+ "updatedAt": "2026-12-25T05:04:36+09:00"
 }
