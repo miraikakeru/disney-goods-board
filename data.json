@@ -2,57 +2,6 @@
  "items": [
   {
    "addedAt": "2026-10-25",
-   "cat": "collab",
-   "chars": [
-    "ミッキー＆フレンズ"
-   ],
-   "desc": "東京駅をテーマにしたミッキー＆フレンズの新グッズ。10月29〜31日は合言葉で購入金額に応じたノベルティがもらえる5周年キャンペーンも。",
-   "grp": "雑貨",
-   "id": "c-fantasyshop-tokyost-5th",
-   "img": "https://urepia.ismcdn.jp/mwimgs/a/b/-/img_ab7144b976f41e01dab16dac7c4da1e2197828.jpg",
-   "price": "ブランケット3,790円／パスケース2,290円／アクリル万年カレンダー3,190円",
-   "release": "2026-10-26",
-   "releaseLabel": "10月26日から順次",
-   "src": "ウレぴあ総研",
-   "title": "Disney Fantasy Shop by ベルメゾン 東京駅店 5周年グッズ",
-   "url": "https://ure.pia.co.jp/articles/-/3522472",
-   "where": "Disney Fantasy Shop 東京駅店（京葉線地下八重洲口改札内）、ブランケットはベルメゾンネットでも"
-  },
-  {
-   "addedAt": "2026-10-25",
-   "cat": "collab",
-   "desc": "キャラクターのふわふわマスコットが付いた目印用アクセサリー。",
-   "grp": "カプセルトイ",
-   "id": "c-gashapon-fuwafuwa-mejirushi",
-   "img": "https://gashapon.jp/disney/images/item_renew/2026/item135/img_dp.png",
-   "price": "1回300円（全5種）",
-   "release": "2026-10-26",
-   "releaseLabel": "10月第5週",
-   "src": "ガシャポン公式",
-   "title": "ガシャポン「ディズニーキャラクター」ふわふわめじるしアクセサリー",
-   "url": "https://gashapon.jp/products/detail.html?jan_code=4582770068252000",
-   "where": "ガシャポン設置店"
-  },
-  {
-   "addedAt": "2026-10-25",
-   "cat": "collab",
-   "chars": [
-    "トイ・ストーリー"
-   ],
-   "desc": "肩にのせられる「肩ズンFig.」と、笑顔の「HAHAHA!Fig.」の『トイ・ストーリー5』版。",
-   "grp": "カプセルトイ",
-   "id": "c-capsule-toystory5-1026",
-   "img": "https://gachaimg.com/thumb/fig-5-part1-7391a187.webp",
-   "price": "各1回400円（全5種）",
-   "release": "2026-10-26",
-   "releaseLabel": "10月26日週",
-   "src": "ガチャなう",
-   "title": "『トイ・ストーリー5』カプセルトイ（肩ズンFig.／HAHAHA!Fig.）",
-   "url": "https://gacha-now.net/brand/disney",
-   "where": "カプセルトイ設置店"
-  },
-  {
-   "addedAt": "2026-10-25",
    "cat": "store",
    "chars": [
     "美女と野獣",
@@ -1595,10 +1544,10 @@
    "img": "https://travel.watch.impress.co.jp/img/trw/list/2161/732/001.jpg",
    "price": "リュックサック18,000円／カチューシャ7,000円／バッグチャームケース4,500円",
    "release": "2027-01-12",
-   "src": "トラベル Watch",
+   "src": "東京ディズニーリゾート公式",
    "title": "ラウンジフライ初コラボ（25周年フィナーレ）",
-   "url": "https://travel.watch.impress.co.jp/docs/news/2161732.html",
-   "where": "シー：ファンタジースプリングス・ギフト"
+   "url": "https://www.tokyodisneyresort.jp/treasure/tds25th/goods10.html",
+   "where": "シー：エンポーリオ"
   },
   {
    "addedAt": "2026-12-04",
@@ -2601,16 +2550,16 @@
    "grp": "アパレル・雑貨",
    "title": "しまむら『キングダム ハーツ』グッズ（全11アイテム）",
    "release": "2026-12-23",
-   "price": "—",
+   "price": "トートバッグ1,419円／キーケース1,419円／巾着429円／3連チャーム979円ほか",
    "where": "しまむら店舗、しまむらパーク（12月23日15時から）",
    "desc": "キーブレードやクラウンをデザインしたトート、キーケース、巾着、3連チャームなど。",
    "chars": [
     "キングダム ハーツ",
     "ミッキー＆フレンズ"
    ],
-   "url": "https://www.inside-games.jp/article/2026/12/22/193181.html",
+   "url": "https://www.fullress.com/kingdom-hearts-shimamura/",
    "img": "https://www.inside-games.jp/imgs/ogp_f/1823855.jpg",
-   "src": "インサイド",
+   "src": "FULLRESS",
    "addedAt": "2026-12-23"
   },
   {
@@ -2619,15 +2568,15 @@
    "grp": "アパレル・雑貨",
    "title": "しまむらパーク限定 ミッキー＆ミニー バッグ・ポーチ（4アイテム）",
    "release": "2026-12-23",
-   "price": "—",
+   "price": "ビッグバッグ2,739円／サコッシュ・ポーチチャーム・2個組ポーチ各1,419円",
    "where": "しまむらパーク（オンライン限定・12月23日15時から）",
    "desc": "大容量のビッグバッグ、顔型サコッシュ、ポーチチャーム、2個組ポーチの4点。",
    "chars": [
     "ミッキー＆フレンズ"
    ],
-   "url": "https://www.inside-games.jp/article/2026/12/22/193158.html",
+   "url": "https://puchipurabu.com/shimamura-disney/",
    "img": "https://www.inside-games.jp/imgs/ogp_f/1824182.jpg",
-   "src": "インサイド",
+   "src": "ぷちぷらぶ",
    "addedAt": "2026-12-23"
   },
   {
@@ -3658,28 +3607,324 @@
    "src": "コラボカフェ",
    "addedAt": "2026-12-25",
    "releaseLabel": "2027年2月予定"
+  },
+  {
+   "id": "p-wonderfind-journey-0121",
+   "cat": "park",
+   "grp": "東京ディズニーシー25周年",
+   "title": "ディズニー・ワンダーファインド・ジャーニー（ジュビリーブルーの記念品と引き換えるキット）",
+   "release": "2027-01-21",
+   "price": "キット1,700円",
+   "where": "シー：エンポーリオ（記念品の引き換えはチケットに記された対象店舗）",
+   "desc": "キットのチケットに書かれた店舗を訪ね、フィギュア・キーチェーン・小皿・ミニタオルなどの記念品と引き換える参加型グッズ。中身のデザインは選べません。",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ],
+   "url": "https://www.tokyodisneyresort.jp/treasure/tds25th/goods11.html",
+   "src": "東京ディズニーリゾート公式",
+   "addedAt": "2026-12-26"
+  },
+  {
+   "id": "c-bellemaison-moufu-pooh",
+   "cat": "collab",
+   "grp": "インテリア・収納",
+   "title": "ベルメゾン くまのプーさん「あったかなめらかな2枚合わせ毛布」",
+   "release": "2026-12-25",
+   "releaseLabel": "発売中（12月25日掲載）",
+   "price": "ハーフ3,990円／シングル6,490円／ダブル11,900円",
+   "where": "ベルメゾン ディズニーファンタジーショップ",
+   "desc": "なめらかなメルトロ素材を2枚合わせにした毛布。プーさん柄のベージュとホワイトの2色。",
+   "chars": [
+    "くまのプーさん"
+   ],
+   "url": "https://dtimes.jp/post-935291/",
+   "img": "https://dtimes.jp/wp-content/uploads/2024/10/imgi_3_1250499_h1_001-20261224-4979c4.jpg",
+   "src": "ドリームタイムズ",
+   "addedAt": "2026-12-26"
+  },
+  {
+   "id": "c-bellemaison-futoncover-pooh",
+   "cat": "collab",
+   "grp": "インテリア・収納",
+   "title": "ベルメゾン クラシック・プー「ワッフル織の布団カバー3点セット」",
+   "release": "2026-12-25",
+   "releaseLabel": "発売中（12月25日掲載）",
+   "price": "シングル13,900円／ダブル16,900円",
+   "where": "ベルメゾン ディズニーファンタジーショップ",
+   "desc": "クラシック・プーと仲間たちの柄を使った、ワッフル織の寝具カバーのセット。洋式と和式がある。",
+   "chars": [
+    "くまのプーさん"
+   ],
+   "url": "https://dtimes.jp/post-1517221/",
+   "img": "https://dtimes.jp/wp-content/uploads/2026/12/imgi_95_1276244_h1_001-20261222-261105.jpg",
+   "src": "ドリームタイムズ",
+   "addedAt": "2026-12-26"
+  },
+  {
+   "id": "c-bellemaison-pajama-pooh",
+   "cat": "collab",
+   "grp": "アパレル",
+   "title": "ベルメゾン くまのプーさん「ふわほか裏シャギーセットアップパジャマ」",
+   "release": "2026-12-13",
+   "releaseLabel": "発売中（12月13日掲載）",
+   "price": "6,990円",
+   "where": "ベルメゾン ディズニーファンタジーショップ",
+   "desc": "裏側が起毛した上下セットの冬用パジャマ。サイズは140・150・160。",
+   "chars": [
+    "くまのプーさん"
+   ],
+   "url": "https://dtimes.jp/post-1464451/",
+   "img": "https://dtimes.jp/wp-content/uploads/2026/11/imgi_90_1289270_h1_001-20261110-8cc9c6.jpg",
+   "src": "ドリームタイムズ",
+   "addedAt": "2026-12-26"
+  },
+  {
+   "id": "c-rageblue-kingdomhearts-1211",
+   "cat": "collab",
+   "grp": "アパレル",
+   "title": "RAGEBLUE『キングダム ハーツ』カプセルコレクション（全7型）",
+   "release": "2026-12-11",
+   "price": "スウェット7,990円／パーカー8,990円／ブルゾン9,990円／ニット帽3,990円／アクリルキーホルダー1,650円",
+   "where": "RAGEBLUE全店舗、公式WEBストア and ST、ZOZOTOWNほか",
+   "desc": "ソラやリク、王様たちに加え、ハートレスなどのシンボルを取り入れた服と小物。",
+   "chars": [
+    "キングダム ハーツ",
+    "ミッキー＆フレンズ"
+   ],
+   "url": "https://dtimes.jp/post-1491333/",
+   "img": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-7af5c7ae6a04af72852a52b6aaaa9e5b-20261205-974969.jpg",
+   "src": "ドリームタイムズ",
+   "addedAt": "2026-12-26"
+  },
+  {
+   "id": "c-shimamurapark-monsters-1223",
+   "cat": "collab",
+   "grp": "アパレル・雑貨",
+   "title": "しまむらパーク限定『モンスターズ・インク』バッグ・ポーチ",
+   "release": "2026-12-23",
+   "price": "ビッグバッグ2,739円／トートバッグ2,189円／2個組ポーチ1,419円",
+   "where": "しまむらパーク（オンライン限定・12月23日15時から）",
+   "desc": "サリー、マイク、リトル・マイキーをデザインした3種類のアイテム。店頭販売はありません。",
+   "chars": [
+    "モンスターズ・インク"
+   ],
+   "url": "https://puchipurabu.com/shimamura-monstersinc/",
+   "img": "https://puchipurabu.com/wp-content/uploads/2026/11/shimamura-261220-4.jpg",
+   "src": "ぷちぷらぶ",
+   "addedAt": "2026-12-26"
+  },
+  {
+   "id": "c-sega-prize-2027-01",
+   "cat": "collab",
+   "grp": "プライズ（ゲームセンター景品）",
+   "title": "セガ ディズニープライズ 1月登場分（プーさんでかぱる、ベイマックスのマスコットほか）",
+   "release": "2027-01-08",
+   "releaseLabel": "1月8日から週ごとに順次",
+   "price": "—",
+   "where": "ゲームセンター（セガのプライズ）",
+   "desc": "1月8日にプーさんのでかぱる、15日にSLEEPぬいぐるみとベイマックスの赤いほっぺマスコット、22日にベイマックスのカラビナ付きマスコットが登場予定。",
+   "chars": [
+    "くまのプーさん",
+    "ベイマックス"
+   ],
+   "url": "https://premium.gamepedia.jp/hobby/prize/s-01J7DKHA6WRPRTVJK2VQABZHZ6",
+   "src": "キャラホビ",
+   "addedAt": "2026-12-26"
+  },
+  {
+   "id": "c-furyu-prize-2027-01",
+   "cat": "collab",
+   "grp": "プライズ（ゲームセンター景品）",
+   "title": "フリュー ディズニープライズ 1月登場分（マリーのバレエコア、『ズートピア2』ニックほか）",
+   "release": "2027-01-10",
+   "releaseLabel": "1月第3〜4週",
+   "price": "—",
+   "where": "ゲームセンター（フリューのプライズ）",
+   "desc": "マリーのバレエコアシリーズ（BIGぬいぐるみ、パールマスコット、フリルトート、クッションなど）と、タキシード姿のニックのBIGぬいぐるみなどが週ごとに登場予定。",
+   "chars": [
+    "ディズニーの猫たち",
+    "ズートピア"
+   ],
+   "url": "https://furyuprize.com/item/23033",
+   "img": "https://furyuprize.com/files/images/prz/pi-main-23033.webp",
+   "src": "フリュー公式",
+   "addedAt": "2026-12-26"
+  },
+  {
+   "id": "c-capsule-stitch-hideseek-2612",
+   "cat": "collab",
+   "grp": "カプセルトイ",
+   "title": "『リロ＆スティッチ』Hide＆Seek かくれんぼフィギュア",
+   "release": "2026-12-14",
+   "releaseLabel": "12月中旬",
+   "price": "1回400円（全4種）",
+   "where": "カプセルトイ設置店（タカラトミーアーツ）",
+   "desc": "リロ、スティッチ、エンジェル、ルーベンが顔を隠してかくれんぼするポーズのフィギュア。",
+   "chars": [
+    "スティッチ"
+   ],
+   "url": "https://hobby.watch.impress.co.jp/docs/news/2159719.html",
+   "img": "https://hobby.watch.impress.co.jp/img/hbw/list/2159/719/01.jpg",
+   "src": "HOBBY Watch",
+   "addedAt": "2026-12-26"
+  },
+  {
+   "id": "c-capsule-stitch-costume-dx-2701",
+   "cat": "collab",
+   "grp": "カプセルトイ",
+   "title": "『リロ＆スティッチ』コスチュームフィギュアコレクションDX",
+   "release": "2027-01-01",
+   "releaseLabel": "2027年1月予定",
+   "price": "1回400円（全4種）",
+   "where": "カプセルトイ設置店（タカラトミーアーツ）",
+   "desc": "フラダンスやスイミングなど、装いの違うスティッチのフィギュア。",
+   "chars": [
+    "スティッチ"
+   ],
+   "url": "https://charagoo.jp/disney-capsuletoy/",
+   "src": "キャラグー",
+   "addedAt": "2026-12-26"
+  },
+  {
+   "id": "c-capsule-toystory5-katazun2",
+   "cat": "collab",
+   "grp": "カプセルトイ",
+   "title": "肩ズンFig.『トイ・ストーリー5』Part2",
+   "release": "2026-12-21",
+   "releaseLabel": "12月21日週",
+   "price": "1回400円（全4種）",
+   "where": "カプセルトイ設置店（タカラトミーアーツ）",
+   "desc": "「肩ズンFig.」シリーズの『トイ・ストーリー5』版、第2弾。",
+   "chars": [
+    "トイ・ストーリー"
+   ],
+   "url": "https://charagoo.jp/disney-capsuletoy/",
+   "src": "キャラグー",
+   "addedAt": "2026-12-26"
+  },
+  {
+   "id": "c-babycheer-pooh100-1211",
+   "cat": "collab",
+   "grp": "くまのプーさん100周年",
+   "title": "baby cheer くまのプーさん 原作100周年コレクション（子ども服7種）",
+   "release": "2026-12-11",
+   "price": "ボアコート14,080円／トレーナー8,690円・9,790円／レギンス6,490円ほか",
+   "where": "全国のベイビーチアー店舗、NARUMIYA ONLINE",
+   "desc": "ハニーポットのポシェット付きトップスや100エーカーの森のトレーナーなど、80〜120cmの子ども服。",
+   "chars": [
+    "くまのプーさん"
+   ],
+   "url": "https://report.iko-yo.net/articles/36356",
+   "img": "https://d28w2qw7dtr435.cloudfront.net/uploaded/cover_images/images/36675/normal.jpg?1796952945",
+   "src": "いこーよ",
+   "addedAt": "2026-12-26"
+  },
+  {
+   "id": "c-elleair-ina-pooh100",
+   "cat": "collab",
+   "grp": "くまのプーさん100周年",
+   "title": "エリエール i:na ティシュー くまのプーさん100周年限定デザイン",
+   "release": "2026-12-10",
+   "price": "オープン価格（150組5箱パック）",
+   "where": "全国（北海道を除く・数量限定）",
+   "desc": "プーさんと仲間たちの記念アートを使った、5色のボックスが入る限定パック。",
+   "chars": [
+    "くまのプーさん"
+   ],
+   "url": "https://dtimes.jp/post-1479145/",
+   "img": "https://dtimes.jp/wp-content/uploads/2026/11/dtimes-engine-2267896352377d0649543123cd4063a3-20261125-6f19d7.jpg",
+   "src": "ドリームタイムズ",
+   "addedAt": "2026-12-26"
+  },
+  {
+   "id": "c-illusie300-lucifer",
+   "cat": "collab",
+   "grp": "アパレル・雑貨",
+   "title": "illusie300『シンデレラ』ルシファー ランチ用品・雑貨",
+   "release": "2026-11-25",
+   "releaseLabel": "11月25日から順次",
+   "price": "330〜1,100円（ダイカットクッション1,100円／ランチボックス550円）",
+   "where": "全国のillusie300（一部店舗を除く）",
+   "desc": "ルシファーを主役にした限定シリーズ。保冷バッグ、ティッシュケース、アイピローなどがそろう。",
+   "chars": [
+    "ディズニーの猫たち"
+   ],
+   "url": "https://nijimen.kusuguru.co.jp/articles/666283",
+   "img": "https://nijimen.kusuguru.co.jp/uploads/wp/2026/11/c2623390eb3846c38d9f283157e457ad.png",
+   "src": "にじめん",
+   "addedAt": "2026-12-26"
+  },
+  {
+   "id": "c-saintepure-cinderella-2027",
+   "cat": "collab",
+   "grp": "ジュエリー",
+   "title": "セント・ピュール ディズニー『シンデレラ』ブライダルコレクション2027",
+   "release": "2026-11-22",
+   "price": "SV925マリッジリング33,000円〜／Pt950マリッジリング165,000円〜",
+   "where": "全国の取扱店舗（店舗により取扱モデルが異なる）",
+   "desc": "物語の7つの場面をモチーフにした指輪。プラチナの限定マリッジリングは各777ペアで、2027年11月21日までの販売。",
+   "chars": [
+    "プリンセス"
+   ],
+   "url": "https://nijimen.kusuguru.co.jp/topics/664819",
+   "img": "https://nijimen.kusuguru.co.jp/uploads/wp/2026/11/04a2655c856d4c3f98aa05f42033909f.jpg",
+   "src": "にじめん",
+   "addedAt": "2026-12-26"
+  },
+  {
+   "id": "c-disney-isshobook-202701",
+   "cat": "collab",
+   "grp": "書籍・雑誌",
+   "title": "『ディズニーといっしょブック』2027年1月号（コインゲームマシン付録）",
+   "release": "2026-11-27",
+   "price": "1,694円",
+   "where": "—",
+   "desc": "Gakkenの子ども向け雑誌。ルーレットで遊べるコインゲームの付録のほか、カレンダーやシールが付く。",
+   "chars": [
+    "ミッキー＆フレンズ",
+    "アナと雪の女王",
+    "ズートピア",
+    "トイ・ストーリー",
+    "プリンセス",
+    "くまのプーさん"
+   ],
+   "url": "https://dtimes.jp/post-1494755/",
+   "img": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-23cb4d11e1fe9ed91ab6a5f24fb77f66-20261209-5a9793.jpg",
+   "src": "ドリームタイムズ",
+   "addedAt": "2026-12-26"
   }
  ],
  "lastRun": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "added": [
-   "c-pixio-mikapikazo-1224",
-   "c-twst-magicalpen-savanaclaw",
-   "c-plusanq-marypoppins-1224",
-   "c-bellemaison-billy-keychain",
-   "c-bellemaison-tvstand-mickey",
-   "c-edison-hashi-frozen",
-   "c-skater-mickey-otona-lunch",
-   "c-twst-frame-stamp-2612",
-   "c-sparklink-wafer-2702"
+   "p-wonderfind-journey-0121",
+   "c-bellemaison-moufu-pooh",
+   "c-bellemaison-futoncover-pooh",
+   "c-bellemaison-pajama-pooh",
+   "c-rageblue-kingdomhearts-1211",
+   "c-shimamurapark-monsters-1223",
+   "c-sega-prize-2027-01",
+   "c-furyu-prize-2027-01",
+   "c-capsule-stitch-hideseek-2612",
+   "c-capsule-stitch-costume-dx-2701",
+   "c-capsule-toystory5-katazun2",
+   "c-babycheer-pooh100-1211",
+   "c-elleair-ina-pooh100",
+   "c-illusie300-lucifer",
+   "c-saintepure-cinderella-2027",
+   "c-disney-isshobook-202701"
   ],
-  "changed": [],
-  "summary": "新着9件・変更0件・削除0件。Mika Pikazoさんのマウスパッド、ツイステのマジカルペン予約、メリー・ポピンズのバッグなどを追加"
+  "changed": [
+   "p-tds25-loungefly-0112",
+   "c-shimamura-kingdomhearts-1223",
+   "c-shimamurapark-mickey-1223"
+  ],
+  "summary": "新着16件・変更3件・削除3件。シー25周年の参加型キット、プーさんの寝具、1月のプライズ、スティッチのカプセルトイなどを追加"
  },
  "notes": {
   "collab": "他ブランド・企業とのコラボやライセンス商品。販売場所は各ブランドの店舗やサイトです。",
   "park": "東京ディズニーランド・シーのパーク内で売られるグッズ。多くは公式アプリのオンライン販売にも対応（入園日当日のみなど条件あり）。",
   "store": "ディズニーストア（店舗・公式オンライン）とディズニーフラッグシップ東京のグッズ。発売日当日の来店は予約制になることがあります。"
  },
- "updatedAt": "2026-12-25T05:04:36+09:00"
+ "updatedAt": "2026-12-26T05:09:22+09:00"
 }
