@@ -99,21 +99,26 @@ h1 .nw{display:inline-block}
 .sec h2 .sp{color:var(--gold)}
 .sec h2 .cnt{font-family:var(--f-data)}
 .sec h2::after{content:"";flex:1;height:1px;background:var(--line)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px;align-items:start}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.grid:has(.card.open){align-items:start}
+.more-row{display:flex;justify-content:center;margin-top:16px}
+.more-btn{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:10px 24px;font-size:14px;font-weight:700}
+.more-btn:hover{border-color:var(--gold)}
 
 /* カード */
-.card{--c:var(--muted);position:relative;background:var(--surface);border-radius:16px;overflow:hidden;min-width:0;
+.card{--c:var(--muted);position:relative;display:flex;flex-direction:column;background:var(--surface);border-radius:16px;overflow:hidden;min-width:0;
   box-shadow:0 0 0 1px var(--line),0 10px 24px -16px var(--shadow);transition:box-shadow .15s,transform .15s}
 .card:hover{transform:translateY(-2px);box-shadow:0 0 0 1px color-mix(in srgb,var(--c) 55%,var(--line)),0 14px 28px -16px var(--shadow)}
 .card[data-cat="park"]{--c:var(--park)} .card[data-cat="store"]{--c:var(--store)} .card[data-cat="collab"]{--c:var(--collab)}
-.thumb{display:block;aspect-ratio:1.91/1;overflow:hidden;background:repeating-linear-gradient(45deg,var(--ph-a) 0 10px,var(--ph-b) 10px 20px)}
-.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.thumb{display:grid;place-items:center;position:relative;flex:none;aspect-ratio:1.91/1;overflow:hidden;background:repeating-linear-gradient(45deg,var(--ph-a) 0 10px,var(--ph-b) 10px 20px)}
+.thumb svg{width:38px;height:38px;color:var(--c);opacity:.45}
+.thumb img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
 .card:hover .thumb img{transform:scale(1.03)}
-.thumb.noimg{aspect-ratio:auto;height:46px;background:linear-gradient(110deg,color-mix(in srgb,var(--c) 18%,var(--surface)),var(--surface) 70%)}
+.thumb.noimg{background:linear-gradient(110deg,color-mix(in srgb,var(--c) 18%,var(--surface)),var(--surface) 70%)}
 .ribbon{position:absolute;top:12px;left:0;background:var(--c);color:var(--on-c);font-size:11px;font-weight:700;letter-spacing:.04em;padding:3px 14px 3px 10px;clip-path:polygon(0 0,100% 0,90% 50%,100% 100%,0 100%)}
 .star{position:absolute;top:9px;right:9px;z-index:1;border:none;background:var(--surface);border-radius:50%;width:32px;height:32px;font-size:16px;line-height:1;color:var(--muted);box-shadow:0 1px 4px rgba(0,0,0,.2)}
 .star[aria-pressed="true"]{color:var(--gold)}
-.stub{display:grid;grid-template-columns:70px 1fr;position:relative}
+.stub{display:grid;grid-template-columns:70px minmax(0,1fr);position:relative;flex:1}
 .stub::before,.stub::after{content:"";position:absolute;left:62px;width:16px;height:16px;border-radius:50%;background:var(--bg);top:-8px}
 .stub::after{top:auto;bottom:-8px}
 .date{border-right:2px dashed var(--line);text-align:center;padding:14px 4px;color:var(--c)}
@@ -132,9 +137,9 @@ h1 .nw{display:inline-block}
 .card h3 a:hover{text-decoration:underline;text-decoration-color:var(--c)}
 .desc{margin:0;font-size:12.5px;color:var(--muted)}
 .price{align-self:flex-start;margin-top:4px;font-size:12px;font-weight:700;background:color-mix(in srgb,var(--c) 11%,var(--surface));color:var(--c);border-radius:6px;padding:2px 8px;overflow-wrap:anywhere}
-dl.meta{margin:4px 0 0;display:grid;grid-template-columns:auto 1fr;gap:1px 10px;font-size:12px}
+dl.meta{margin:4px 0 0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:1px 10px;font-size:12px}
 dl.meta dt{color:var(--muted)} dl.meta dd{margin:0;min-width:0;overflow-wrap:anywhere}
-.src{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:var(--muted);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line)}
+.src{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:11px;color:var(--muted);margin-top:auto;padding-top:6px;border-top:1px dashed var(--line)}
 .src a{color:var(--c);font-weight:700;text-decoration:none;flex:none}
 
 .chars{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
@@ -146,9 +151,20 @@ dl.meta dt{color:var(--muted)} dl.meta dd{margin:0;min-width:0;overflow-wrap:any
 .ch.more{border-style:dashed;color:var(--muted)}
 .chars.fold .ch.extra{display:none}
 .viewseg button svg{width:14px;height:14px;vertical-align:-2px;margin-right:4px}
-.dl{font-weight:700;color:var(--new)}
-.acts{display:flex;gap:10px;flex-wrap:wrap;font-size:11px;margin-top:4px}
-.acts .ac{display:inline-flex;align-items:center;gap:3px;color:var(--muted)}
+.dl{align-self:flex-start;margin-top:4px;font-size:12px;line-height:1.5;color:var(--new);border:1px solid color-mix(in srgb,var(--new) 45%,var(--surface));border-radius:6px;padding:1px 8px;overflow-wrap:anywhere}
+.dl b{margin-right:4px}
+.dl.past{color:var(--muted);border-color:var(--line)}
+/* 一覧では行数をそろえ、「詳細」で全文を開く */
+.card h3{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.desc,.price,dl.meta dd{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.price{padding-block:0;border-block:2px solid transparent}
+dl.meta dd{-webkit-line-clamp:1}
+.card.open :is(h3,.desc,.price,dl.meta dd){display:block;overflow:visible}
+.card:not(.open) .only-open{display:none}
+.exp{border:none;background:none;color:var(--ink);font-size:12px;font-weight:700;padding:5px 0;align-self:flex-start}
+.exp:hover{color:var(--c)}
+.acts{display:flex;flex-direction:column;gap:6px;font-size:11px;margin-top:4px}
+.acts .ac{display:flex;flex-wrap:wrap;align-items:center;gap:3px;color:var(--muted)}
 .acts a,.acts button{color:var(--c);font-weight:700;text-decoration:none;border:none;background:none;padding:0;font-size:11px;display:inline-flex;align-items:center;gap:3px}
 .acts a:hover,.acts button:hover{color:var(--c);text-decoration:underline}
 .acts svg{width:13px;height:13px}
@@ -188,7 +204,31 @@ dl.meta dt{color:var(--muted)} dl.meta dd{margin:0;min-width:0;overflow-wrap:any
 @media (max-width:640px){.cal-grid{display:none}.agenda{display:flex}}
 footer{font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:4px;border-top:1px dashed var(--line);padding-top:12px}
 footer a{color:var(--muted)}
-@media (max-width:480px){.grid{grid-template-columns:1fr}.feat{flex-basis:215px}.stats{gap:6px}.stat{min-width:0;padding:5px 10px}}
+@media (max-width:640px){
+  .hero{padding-top:20px}.eyebrow{display:none}
+  .feat{flex-basis:215px}.feat-row{padding-bottom:14px}.stats{gap:6px}.stat{min-width:0;padding:5px 10px}
+  .cats{flex-wrap:nowrap;gap:6px}
+  .cat{flex:1 1 auto;justify-content:center;padding:8px 6px;font-size:13px;gap:4px;white-space:nowrap}.cat svg{display:none}
+  .chars.fold{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding-inline:16px}
+  .chars.fold::-webkit-scrollbar{display:none}
+  .chars .lab{display:none}.ch{flex:none;padding:6px 12px}
+  .seg button{padding:9px 14px}
+  .grid{grid-template-columns:minmax(0,1fr);gap:12px}
+  /* スマホ：左に小さな画像、右に日付と内容の横長カード */
+  .card{display:grid;grid-template-columns:112px minmax(0,1fr);align-items:start}
+  .thumb{width:112px;height:100%;min-height:112px;max-height:168px;aspect-ratio:auto}
+  .card.open .thumb{height:140px}
+  .ribbon{top:8px;font-size:10px;padding:2px 12px 2px 8px}
+  .star{top:6px;right:6px;width:36px;height:36px}
+  .stub{display:block}.stub::before,.stub::after{display:none}
+  .date{display:flex;align-items:baseline;gap:5px;border:none;text-align:left;padding:10px 48px 0 12px}
+  .date .m{font-size:11px}.date .d{font-size:21px}
+  .date.approx .lbl{font-size:13px;padding:0}
+  .body{padding:4px 12px 8px}.tags{padding-right:36px}
+  .card h3{font-size:14.5px;-webkit-line-clamp:2}
+  .exp{padding:8px 0}.src a{padding-block:6px}
+}
+@media (max-width:374px){.cats{flex-wrap:wrap}.card{grid-template-columns:88px minmax(0,1fr)}.thumb{width:88px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 
@@ -265,8 +305,8 @@ footer a{color:var(--muted)}
     <div class="cal-legend"><span><i style="background:var(--park)"></i>パーク</span><span><i style="background:var(--store)"></i>公式ストア</span><span><i style="background:var(--collab)"></i>コラボ</span><span><b style="color:var(--new)">締切</b> 予約・抽選などの締切</span><span><span style="color:var(--gold)">★</span> お気に入り</span></div>
   </section>
   <div id="cardView">
-  <section class="sec" id="secSoon"><h2><span class="sp">✦</span>これから発売 <span class="cnt" id="cSoon">0</span></h2><div class="grid" id="gSoon"></div></section>
-  <section class="sec" id="secOut"><h2><span class="sp">✦</span>発売済み <span class="cnt" id="cOut">0</span></h2><div class="grid" id="gOut"></div></section>
+  <section class="sec" id="secSoon"><h2><span class="sp">✦</span>これから発売 <span class="cnt" id="cSoon">0</span></h2><div class="grid" id="gSoon"></div><div class="more-row" id="mSoon" hidden></div></section>
+  <section class="sec" id="secOut"><h2><span class="sp">✦</span>発売済み <span class="cnt" id="cOut">0</span></h2><div class="grid" id="gOut"></div><div class="more-row" id="mOut" hidden></div></section>
   <p class="empty" id="none" hidden>条件に合うグッズはありません。</p>
   </div>
 
@@ -304,8 +344,10 @@ function status(it,today){
   return "out";
 }
 function md(iso){ const d=new Date(iso+"T00:00:00Z"); return isNaN(d) ? "" : `${d.getUTCMonth()+1}/${d.getUTCDate()}(${WD[d.getUTCDay()]})`; }
+// 日付欄には（ ）の前だけを出し、全文は「詳細」に出す
+function shortLabel(l){ return String(l).replace(/（[^）]*）/g,"").trim() || String(l); }
 function dateBox(it){
-  if(it.releaseLabel) return `<div class="date approx"><div class="lbl">${esc(it.releaseLabel)}</div></div>`;
+  if(it.releaseLabel) return `<div class="date approx"><div class="lbl">${esc(shortLabel(it.releaseLabel))}</div></div>`;
   const d = new Date(it.release+"T00:00:00Z");
   if(isNaN(d)) return `<div class="date approx"><div class="lbl">未定</div></div>`;
   return `<div class="date"><div class="m">${d.getUTCFullYear()} ${MON[d.getUTCMonth()]}</div><div class="d">${d.getUTCDate()}</div><div class="w">${WD[d.getUTCDay()]}</div></div>`;
@@ -324,19 +366,26 @@ function icsFile(title,date,details,url){
 function calLinks(it){
   const ev=[]; const det = it.title+"\n"+(it.where?("販売："+it.where+"\n"):"")+(it.url||"");
   if(!it.releaseLabel && isDate(it.release)) ev.push({k:"rel",label:"発売日",title:"【発売】"+it.title,date:it.release});
-  if(isDate(it.deadline)) ev.push({k:"dl",label:(it.deadlineNote||"締切"),title:"【"+(it.deadlineNote||"締切")+"】"+it.title,date:it.deadline});
+  if(isDate(it.deadline) && it.deadline>=todayJST()) ev.push({k:"dl",label:"締切日",title:"【"+(it.deadlineNote||"締切")+"】"+it.title,date:it.deadline});
   const cal='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg>';
   return ev.map(x=>`<span class="ac">${cal}${esc(x.label)}を予定に追加：<a href="${esc(gcal(x.title,x.date,det))}" target="_blank" rel="noopener">Google</a>`+
     (IS_ARTIFACT?"":`／<button type="button" data-ics="${esc(it.id)}" data-k="${x.k}" title="iPhoneなどのカレンダー用">iPhone等(.ics)</button>`)+`</span>`).join("");
 }
 const IMG_ERR = `onerror="this.parentNode.classList.add('noimg');this.remove()"`;
+const opened = new Set();
+const expText = on => on ? "閉じる ▴" : "詳細・予定に追加 ▾";
+function deadlineLine(it,today){
+  const past = isDate(it.deadline) && it.deadline < today;
+  return `<div class="dl${past?" past":""}"><b>${past?"受付終了":"締切"} ${isDate(it.deadline)?md(it.deadline):esc(it.deadline)}</b>${it.deadlineNote&&it.deadlineNote!=="締切"?esc(it.deadlineNote):""}</div>`;
+}
 function card(it,today){
   const st = status(it,today), on = favs.has(it.id), img = safeImg(it.img), url = esc(safeUrl(it.url));
   const recent = /^\d{4}-\d{2}-\d{2}$/.test(it.addedAt||"") && it.addedAt >= addDays(today,-2);
   const stBadge = st==="soon" ? `<span class="badge soon">発売予定</span>` : st==="new" ? `<span class="badge">発売中</span>` : "";
+  const links = calLinks(it), longLabel = it.releaseLabel && shortLabel(it.releaseLabel)!==it.releaseLabel;
   const hasPrice = it.price && it.price!=="—";
-  return `<article class="card" data-cat="${esc(it.cat)}">
-    <a class="thumb${img?"":" noimg"}" href="${url}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${img?`<img src="${esc(img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" ${IMG_ERR}>`:""}</a>
+  return `<article class="card${opened.has(it.id)?" open":""}" data-cat="${esc(it.cat)}">
+    <a class="thumb${img?"":" noimg"}" href="${url}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${ICON[it.cat]||""}${img?`<img src="${esc(img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" ${IMG_ERR}>`:""}</a>
     <span class="ribbon">${CAT[it.cat]||""}</span>
     <button class="star" type="button" data-id="${esc(it.id)}" aria-pressed="${on}" aria-label="${on?"お気に入りから外す":"お気に入りに保存"}">${on?"★":"☆"}</button>
     <div class="stub">${dateBox(it)}
@@ -345,9 +394,11 @@ function card(it,today){
         <h3><a href="${url}" target="_blank" rel="noopener">${esc(it.title)}</a></h3>
         ${it.desc?`<p class="desc">${esc(it.desc)}</p>`:""}
         ${hasPrice?`<span class="price">${esc(it.price)}</span>`:""}
-        ${(it.where||it.until||it.deadline)?`<dl class="meta">${it.deadline?`<dt class="dl">${esc(it.deadlineNote||"締切")}</dt><dd class="dl">${isDate(it.deadline)?md(it.deadline):esc(it.deadline)}</dd>`:""}${it.where?`<dt>販売</dt><dd>${esc(it.where)}</dd>`:""}${it.until?`<dt>期間</dt><dd>〜${esc(it.until.slice(5).replace("-","/"))}</dd>`:""}</dl>`:""}
-        ${(()=>{const l=calLinks(it); return l?`<div class="acts">${l}</div>`:"";})()}
-        <div class="src"><span>出典：${esc(it.src)}</span><a href="${url}" target="_blank" rel="noopener">詳しく見る ↗</a></div>
+        ${it.deadline?deadlineLine(it,today):""}
+        ${(it.where||it.until||longLabel)?`<dl class="meta">${longLabel?`<dt class="only-open">時期</dt><dd class="only-open">${esc(it.releaseLabel)}</dd>`:""}${it.where?`<dt>販売</dt><dd>${esc(it.where)}</dd>`:""}${it.until?`<dt>期間</dt><dd>〜${isDate(it.until)?md(it.until):esc(it.until)}</dd>`:""}</dl>`:""}
+        ${links?`<div class="acts only-open">${links}</div>`:""}
+        <button class="exp" type="button" data-exp="${esc(it.id)}" aria-expanded="${opened.has(it.id)}">${expText(opened.has(it.id))}</button>
+        <div class="src"><span>出典：${esc(it.src)}</span><a href="${url}" target="_blank" rel="noopener">リンク先を見る ↗</a></div>
       </div>
     </div>
   </article>`;
@@ -359,7 +410,16 @@ function featCard(it,today){
     <div class="ph">${ICON[it.cat]||""}${img?`<img src="${esc(img)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">`:""}</div>
     <div class="b"><div class="cd">${when}</div><div class="t">${esc(it.title)}</div></div></a>`;
 }
+/* 一覧は少しずつ表示する。絞り込みを変えたら最初の件数に戻す */
+const PAGE = 24, shown = {Soon:PAGE, Out:PAGE}; let lastFilter = "";
+function fill(k,list,today){
+  $("#g"+k).innerHTML = list.slice(0,shown[k]).map(i=>card(i,today)).join("");
+  const rest = list.length-shown[k], b = $("#m"+k);
+  b.hidden = rest<=0; b.innerHTML = rest>0 ? `<button class="more-btn" type="button" data-morelist="${k}">さらに${Math.min(PAGE,rest)}件表示（残り${rest}件）</button>` : "";
+}
 function render(){
+  const fk = [state.cat,state.when,state.q,state.ch].join("|");
+  if(fk!==lastFilter){ lastFilter=fk; shown.Soon=shown.Out=PAGE; }
   const today = todayJST(), cutoff = monthsAgo(today,2), items = (DATA.items||[]).filter(i => !(i.release <= cutoff));
   const counts = {all:items.length, park:0, store:0, collab:0};
   items.forEach(i => { if(counts[i.cat]!=null) counts[i.cat]++; });
@@ -385,8 +445,7 @@ function render(){
   const soon = list.filter(i=>i.release>today).sort((a,b)=>a.release.localeCompare(b.release));
   const out = list.filter(i=>i.release<=today).sort((a,b)=>b.release.localeCompare(a.release));
   const showSoon = state.when!=="out", showOut = state.when!=="soon";
-  $("#gSoon").innerHTML = soon.map(i=>card(i,today)).join("");
-  $("#gOut").innerHTML = out.map(i=>card(i,today)).join("");
+  fill("Soon",soon,today); fill("Out",out,today);
   $("#cSoon").textContent = soon.length; $("#cOut").textContent = out.length;
   $("#secSoon").hidden = !showSoon || !soon.length;
   $("#secOut").hidden = !showOut || !out.length;
@@ -450,6 +509,11 @@ document.addEventListener("click", e => {
   if(st){ const it=(DATA.items||[]).find(x=>x.id===st.dataset.id); if(!it) return;
     if(favs.has(it.id)) favs.delete(it.id); else favs.set(it.id,{title:it.title,url:it.url,release:it.release,releaseLabel:it.releaseLabel||""});
     saveFavs(); render(); return; }
+  const ex = e.target.closest("[data-exp]");
+  if(ex){ const id=ex.dataset.exp, on=!opened.has(id); on?opened.add(id):opened.delete(id);
+    ex.closest(".card").classList.toggle("open",on); ex.setAttribute("aria-expanded",on); ex.textContent=expText(on); return; }
+  const ml = e.target.closest("[data-morelist]");
+  if(ml){ const k=ml.dataset.morelist, n=shown[k]; shown[k]+=PAGE; render(); const nx=$("#g"+k).children[n]; if(nx) nx.querySelector("h3 a").focus({preventScroll:true}); return; }
   const del = e.target.closest("[data-del]"); if(del){ favs.delete(del.dataset.del); saveFavs(); render(); return; }
   const c = e.target.closest(".cat");
   if(c){ document.querySelectorAll(".cat").forEach(b=>b.setAttribute("aria-pressed", b===c?"true":"false")); state.cat=c.dataset.k; render(); try{localStorage.setItem(LS+"-cat",state.cat)}catch(e){} return; }
