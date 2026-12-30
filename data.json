@@ -19,154 +19,6 @@
    "where": "東京ディズニーシー"
   },
   {
-   "addedAt": "2026-10-24",
-   "cat": "store",
-   "chars": [
-    "ミッキー＆フレンズ"
-   ],
-   "desc": "11月18日のミッキーの誕生日に向けたシリーズ。フォーマル衣装のミッキーのぬいぐるみ、キーホルダー、フィギュア、バッグなどで、チップ＆デールもおそろいの衣装で登場。",
-   "grp": "ミッキーマウス誕生日",
-   "id": "s-happy-birthday-mickey-2026",
-   "img": "https://prcdn.freetls.fastly.net/release_image/2021/803/2021-803-413147b3f65bf3a1425dbf084ea7147f-3650x1970.jpg",
-   "price": "ぬいぐるみ4,400円／スタンドミラー5,900円／ミニタオル2,200円／ショッピングバッグ1,100円",
-   "release": "2026-11-10",
-   "src": "PR TIMES（ウォルト・ディズニー・ジャパン）",
-   "title": "HAPPY BIRTHDAY MICKEY",
-   "url": "https://prtimes.jp/main/html/rd/p/000000803.000002021.html",
-   "where": "ディズニーストア店舗（11月13日〜）／フラッグシップ東京・東京ディズニーリゾート店・公式オンライン（11月10日〜先行）"
-  },
-  {
-   "addedAt": "2026-11-09",
-   "cat": "collab",
-   "chars": [
-    "モンスターズ・インク",
-    "レミーのおいしいレストラン",
-    "くまのプーさん"
-   ],
-   "desc": "キャラクターの顔を大きくデザインしたパーカーとパンツにエコバッグが付いたレディースの3点セット。『モンスターズ・インク』『レミーのおいしいレストラン』『くまのプーさん』の3作品。",
-   "grp": "アパレル",
-   "id": "c-shimamura-happybag-1111",
-   "img": "https://www.inside-games.jp/imgs/ogp_f/1803504.jpg",
-   "price": "2,200円",
-   "release": "2026-11-11",
-   "src": "インサイド",
-   "title": "しまむら「ディズニー」ハッピーバッグ3点セット（モンスターズ・インクほか）",
-   "url": "https://www.inside-games.jp/article/2026/11/05/190384.html",
-   "where": "全国のしまむら／しまむらパーク（オンライン、11月11日15時〜）"
-  },
-  {
-   "addedAt": "2026-11-09",
-   "cat": "collab",
-   "chars": [
-    "ミッキー＆フレンズ"
-   ],
-   "desc": "クリスマス限定パッケージのアーモンドチョコレート缶で、「ミッキー＆フレンズ」「ミッキー＆ミニー」の2デザイン。期間中はクリスマスのアフタヌーンティーなど限定メニューも。",
-   "grp": "カフェ",
-   "id": "c-harvestmarket-xmas-2026",
-   "img": "https://cdn.bestcalendar.jp/press-release-images/163529/1-large.webp",
-   "price": "各1,058円",
-   "release": "2026-11-11",
-   "src": "ベストカレンダー（PR TIMES）",
-   "title": "Disney HARVEST MARKET クリスマス限定アーモンドチョコレート缶",
-   "until": "2026-12-25",
-   "url": "https://bestcalendar.jp/press/163529",
-   "where": "Disney HARVEST MARKET By CAFE COMPANY 渋谷ヒカリエ（11月11日〜）・横浜赤レンガ倉庫（11月12日〜）のギフトショップ"
-  },
-  {
-   "addedAt": "2026-11-10",
-   "cat": "collab",
-   "chars": [
-    "ミッキー＆フレンズ",
-    "ベイマックス",
-    "トイ・ストーリー",
-    "ズートピア",
-    "くまのプーさん"
-   ],
-   "desc": "裏起毛ソックス5足（または裏起毛3足＋ボア2足）にポーチが付いたレディースのハッピーバッグ。ミニー、ミッキー、ベイマックス、トイ・ストーリー、ズートピア2、プーさんなど全9種。",
-   "grp": "アパレル",
-   "id": "c-shimamura-hokaron-socks-1111",
-   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/4b0817de8a0f4cb8a80986b8e02afe56.jpg",
-   "price": "1,100円",
-   "release": "2026-11-11",
-   "src": "にじめん",
-   "title": "しまむら「ホカロン」×「ディズニー」ソックスハッピーバッグ",
-   "url": "https://nijimen.kusuguru.co.jp/topics/652332",
-   "where": "全国のしまむら／しまむらパーク（オンライン、11月11日15時〜。一部オンライン限定）"
-  },
-  {
-   "addedAt": "2026-11-10",
-   "cat": "collab",
-   "chars": [
-    "ベイマックス",
-    "トイ・ストーリー",
-    "ナイトメアー・ビフォア・クリスマス",
-    "ミッキー＆フレンズ"
-   ],
-   "desc": "ベイマックス、『トイ・ストーリー5』、ジャック、ミッキーの柄を全面にプリントしたレディースのボアフリースレギンス。全5柄。",
-   "grp": "アパレル",
-   "id": "c-shimamura-room-leggings-1111",
-   "img": "https://s.eximg.jp/exnews/feed/Nijimen/f0/Nijimen_0000000000652095/Nijimen_0000000000652095_1.jpg",
-   "price": "550円",
-   "release": "2026-11-11",
-   "src": "インサイド",
-   "title": "しまむら ディズニー ボアフリース総柄ルームレギンス",
-   "url": "https://www.inside-games.jp/article/2026/11/09/190592.html",
-   "where": "全国のしまむら／しまむらパーク（オンライン、11月11日15時〜）"
-  },
-  {
-   "addedAt": "2026-11-10",
-   "cat": "collab",
-   "chars": [
-    "トイ・ストーリー",
-    "くまのプーさん",
-    "ベイマックス"
-   ],
-   "desc": "プルオーバー、Tシャツ、パンツ、ポーチ、買い物かご、ショッピングバッグの6点が入ったレディースのセット。『トイ・ストーリー5』『トイ・ストーリー』、プーさん、ベイマックスなど全5種。",
-   "grp": "アパレル",
-   "id": "c-shimamura-happybag6-1111",
-   "img": "https://www.inside-games.jp/imgs/ogp_f/1804939.jpg",
-   "price": "3,300円",
-   "release": "2026-11-11",
-   "src": "インサイド",
-   "title": "しまむら「ディズニー」ハッピーバッグ6点セット（トイ・ストーリーほか）",
-   "url": "https://www.inside-games.jp/article/2026/11/09/190615.html",
-   "where": "全国のしまむら／しまむらパーク（オンライン、11月11日15時〜）"
-  },
-  {
-   "addedAt": "2026-11-10",
-   "cat": "collab",
-   "chars": [
-    "スティッチ"
-   ],
-   "desc": "スティッチとスクランプの柄が入ったキャンディミックスが復刻。「アロハキャンディミックス」と「スティッチキャンディミックス」の2種類。",
-   "grp": "食品・スイーツ",
-   "id": "c-papabubble-stitch-1112",
-   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/f9a11e17d5b44a3f95df7e7b0c10ba3a.jpg",
-   "price": "各880円（40g）",
-   "release": "2026-11-12",
-   "src": "にじめん",
-   "title": "パパブブレ『リロ＆スティッチ』キャンディ（復刻）",
-   "url": "https://nijimen.kusuguru.co.jp/topics/652278",
-   "where": "パパブブレ対象店舗・公式オンラインストア"
-  },
-  {
-   "addedAt": "2026-11-12",
-   "cat": "collab",
-   "chars": [
-    "ミッキー＆フレンズ"
-   ],
-   "desc": "ミッキーやミニー、プルートをあしらったニットやスウェット、ファー小物など冬向けの11型。オンラインは13日10時から。",
-   "grp": "アパレル",
-   "id": "c-americanholic-mickey-1113",
-   "img": "https://www.cinemacafe.net/imgs/ogp_f/845694.jpg",
-   "price": "ニットプルオーバー6,990円／プリントスウェット6,990円／ジャガードミトン3,990円／4Pブローチ3,990円",
-   "release": "2026-11-13",
-   "src": "シネマカフェ",
-   "title": "AMERICAN HOLIC「ミッキー＆フレンズ」コレクション（全11型）",
-   "url": "https://www.cinemacafe.net/article/2026/11/10/113992.html",
-   "where": "AMERICAN HOLIC全国店舗、STRIPE CLUB、ZOZOTOWN（11月13日から順次）"
-  },
-  {
    "addedAt": "2026-11-08",
    "cat": "collab",
    "chars": [
@@ -1519,17 +1371,18 @@
     "トイ・ストーリー",
     "スティッチ",
     "ズートピア",
-    "アナと雪の女王"
+    "アナと雪の女王",
+    "レミーのおいしいレストラン"
    ],
-   "desc": "バッグ、タオル、寝具などのセットが12月19日から店頭に並び、一部は2027年の初売りから発売。ミッキーのメンズ6点セットも初売り日から店舗で順次。商品ごとに発売日や取り扱いが異なります。",
+   "desc": "バッグ、タオル、寝具などのセットは12月19日から店頭に。2027年1月1日の初売りからは、ミッキーのメンズ6点セット、『レミーのおいしいレストラン』のレディース6点セット、ベビー福袋なども並びます。",
    "grp": "福袋",
    "id": "c-shimamura-fukubukuro-2027",
    "img": "https://puchipurabu.com/wp-content/uploads/2026/11/shima-fuku-27-28.jpg",
-   "price": "バッグ5点セット3,300円／収納ボックス3点1,100円／メンズ6点セット3,300円ほか",
+   "price": "バッグ5点セット3,300円／収納ボックス3点1,100円／メンズ6点セット3,300円／レディース6点セット（レミー）3,300円ほか",
    "release": "2026-12-19",
    "src": "ぷちぷらぶ",
    "title": "しまむら ディズニー2027年福袋・ハッピーバッグ",
-   "url": "https://puchipurabu.com/shimamura-disney-261201/",
+   "url": "https://puchipurabu.com/shimamura-disney/",
    "where": "しまむら"
   },
   {
@@ -1610,23 +1463,6 @@
    "title": "しまむら×kaho ディズニーコラボ（イヤーマフラー・アクセサリー）",
    "url": "https://www.oricon.co.jp/news/2498040/full/",
    "where": "しまむら（一部店舗・しまむらパーク）"
-  },
-  {
-   "addedAt": "2026-12-09",
-   "cat": "collab",
-   "chars": [
-    "ナイトメアー・ビフォア・クリスマス"
-   ],
-   "desc": "ジャック、サリー、ゼロをモチーフにしたバッグや財布などのコレクション。日本限定バッグもあります。",
-   "grp": "ファッション",
-   "id": "c-loewe-nightmare-1112",
-   "img": "https://www.cinemacafe.net/imgs/ogp_f/845483.webp",
-   "price": "68,200円〜902,000円",
-   "release": "2026-11-12",
-   "src": "シネマカフェ",
-   "title": "ロエベ×『ナイトメアー・ビフォア・クリスマス』コレクション",
-   "url": "https://www.cinemacafe.net/article/2026/11/09/113958.html",
-   "where": "ロエベ店舗・公式オンライン"
   },
   {
    "addedAt": "2026-12-10",
@@ -3950,26 +3786,201 @@
    "img": "https://lumiere-a.akamaihd.net/v1/images/b6d0645f4b9d08583eedff96cb2c5ae04cbd9bfc.jpeg?region=0%2C0%2C677%2C677",
    "src": "ディズニー公式",
    "addedAt": "2026-12-30"
+  },
+  {
+   "id": "c-lego-disney-2701",
+   "cat": "collab",
+   "grp": "おもちゃ・ホビー",
+   "title": "レゴ ディズニー 2027年1月の新セット（わんわん物語／サリー、マイク、ブー／スティッチほか全10製品）",
+   "release": "2027-01-01",
+   "price": "わんわん物語13,980円／サリー、マイク、ブー16,980円／フラダンスのスティッチ＆試作品626号4,280円／くるくる エルサとスノーギース1,480円",
+   "where": "レゴショップ公式オンラインストア",
+   "desc": "モンスターズ・インクの3人組や、レディとトランプの大人向けセットなど10製品が元日に一斉発売。アリエル、オーロラ姫、ジャスミンのお城もそろいます。",
+   "chars": [
+    "わんわん物語",
+    "モンスターズ・インク",
+    "スティッチ",
+    "アナと雪の女王",
+    "プリンセス"
+   ],
+   "url": "https://stds.jp/lego-disney-january-2027-new-sets/",
+   "img": "https://stds.jp/wp-content/uploads/2026/12/lego-disney-january-2027-sets_title_-768x432.webp",
+   "src": "スタッズ",
+   "addedAt": "2026-12-31"
+  },
+  {
+   "id": "c-lego-zootopia-2703",
+   "cat": "collab",
+   "grp": "おもちゃ・ホビー",
+   "title": "レゴ『ズートピア』ジュディとニック（43332）",
+   "release": "2027-03-01",
+   "price": "9,980円",
+   "where": "レゴショップ公式オンラインストア（予約受付中）",
+   "desc": "560ピースで組み立てるジュディとニックのセット。標識付きの街灯をかたどったスタンドが付きます。対象は9歳以上。",
+   "chars": [
+    "ズートピア"
+   ],
+   "url": "https://stds.jp/lego-disney-43332-zootopia/",
+   "img": "https://stds.jp/wp-content/uploads/2026/12/lego-disney-43332-zootopia_title_-768x432.webp",
+   "src": "スタッズ",
+   "addedAt": "2026-12-31"
+  },
+  {
+   "id": "c-lumipotte-2701",
+   "cat": "collab",
+   "grp": "食玩",
+   "title": "Disney Characters lumipotte（食玩フィギュア・全6種）",
+   "release": "2027-01-04",
+   "price": "550円",
+   "where": "全国の量販店のお菓子売場ほか",
+   "desc": "アリエル、ベル、ラプンツェル、エルサ、アリス、ティンカー・ベルの彩色済みフィギュアが1体入った食玩。12月発売の予定から1月に延期されました。",
+   "chars": [
+    "プリンセス",
+    "アナと雪の女王",
+    "ふしぎの国のアリス",
+    "ピーター・パン"
+   ],
+   "url": "https://www.bandai.co.jp/candy/products/2027/4570117928857000.html",
+   "img": "https://www.bandai.co.jp/candy/published/bnc_files/product/l0G/000000499690iS5c0MyuMbjA9a1v4pQH94RFCbMvyXz3Dl0G.jpg",
+   "src": "バンダイ キャンディ公式",
+   "addedAt": "2026-12-31"
+  },
+  {
+   "id": "c-badge-biscuit3-1221",
+   "cat": "collab",
+   "grp": "食玩",
+   "title": "Disney Characters 刺繍缶バッジビスケット3（全15種）",
+   "release": "2026-12-21",
+   "price": "396円",
+   "where": "全国の量販店のお菓子売場ほか",
+   "desc": "刺繍入りの缶バッジ1個とビスケットのセット。蒸気船ウィリー、プーさん、アラジン、ズートピアなど15作品の絵柄があります。",
+   "chars": [
+    "ミッキー＆フレンズ",
+    "くまのプーさん",
+    "プリンセス",
+    "アナと雪の女王",
+    "ふしぎの国のアリス",
+    "ナイトメアー・ビフォア・クリスマス",
+    "モアナと伝説の海",
+    "ズートピア",
+    "トイ・ストーリー"
+   ],
+   "url": "https://www.bandai.co.jp/candy/products/2026/4570117929441000.html",
+   "img": "https://www.bandai.co.jp/candy/published/bnc_files/product/9fq/000000499086j4tJxs1TCv0MOFFao7o5I5YhRWu75Z2xw9fq.jpg",
+   "src": "バンダイ キャンディ公式",
+   "addedAt": "2026-12-31"
+  },
+  {
+   "id": "c-twst-softcookie2-2703",
+   "cat": "collab",
+   "grp": "食玩",
+   "title": "『ツイステッドワンダーランド』カードソフトクッキー2（全29種）",
+   "release": "2027-03-01",
+   "releaseLabel": "2027年3月予定",
+   "price": "198円",
+   "where": "全国の量販店のお菓子売場ほか",
+   "desc": "チーズケーキ味のソフトクッキーにプラスチックカードが1枚付く食玩。寮生22人のカードと、箔押し版7種があります。",
+   "chars": [
+    "ツイステッドワンダーランド"
+   ],
+   "url": "https://www.bandai.co.jp/candy/products/2027/4570117935459000.html",
+   "img": "https://www.bandai.co.jp/candy/published/bnc_files/product/FsI/000000500194T2ObXQA6fQmTx7A1RWpakcbY0zdmL3F4jFsI.jpg",
+   "src": "バンダイ キャンディ公式",
+   "addedAt": "2026-12-31"
+  },
+  {
+   "id": "c-pga-keyboardcharm-0106",
+   "cat": "collab",
+   "grp": "雑貨・スマホアクセサリー",
+   "title": "PGA ディズニー「キーボードチャーム」（6柄）",
+   "release": "2027-01-06",
+   "price": "参考価格1,280円",
+   "where": "家電量販店、雑貨店、スマホアクセサリー専門店、ネット通販",
+   "desc": "押し心地を楽しめる3連キーのチャーム。ストラップやキーキャップとしても使えます。ミッキー、ベイマックス、トイ・ストーリーのほか、スター・ウォーズやスパイダーマンなどの柄も。",
+   "chars": [
+    "ミッキー＆フレンズ",
+    "ベイマックス",
+    "トイ・ストーリー"
+   ],
+   "url": "https://dtimes.jp/post-1529062/",
+   "img": "https://dtimes.jp/wp-content/uploads/2026/12/dtimes-engine-1c0a72c6bfcd04035773b2051fba1682-20261230-39526c.jpg",
+   "src": "ドリームタイムズ",
+   "addedAt": "2026-12-31"
+  },
+  {
+   "id": "c-bellemaison-tango-mickey",
+   "cat": "collab",
+   "grp": "ベルメゾン",
+   "title": "ベルメゾン ディズニー「端午の節句アクリルプレート＜名入れ＞」（ミッキー）",
+   "release": "2026-12-17",
+   "releaseLabel": "発売中（12月17日掲載）",
+   "price": "4,990円",
+   "where": "ベルメゾン ディズニーファンタジーショップ（ネット・電話注文）",
+   "desc": "名前を入れられる端午の節句の飾りプレート。注文後、約14〜18営業日で発送されます。",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ],
+   "url": "https://dtimes.jp/post-1498699/",
+   "img": "https://dtimes.jp/wp-content/uploads/2026/12/imgi_91_1288579_h1_001-20261211-aebec0.jpg",
+   "src": "ドリームタイムズ",
+   "addedAt": "2026-12-31"
+  },
+  {
+   "id": "s-cinderella-teatime-2701",
+   "cat": "store",
+   "grp": "ディズニーストア",
+   "title": "シンデレラ ティータイム（ティーカップ・ティーポット・プレートほか）",
+   "release": "2026-12-30",
+   "releaseLabel": "近日発売（発売日は未発表）",
+   "price": "ティーカップ4,400円／耐熱ガラスのティーポット4,000円／プレート2,200円・2,800円／LUPICIAの紅茶1,800円／タイマー4,500円",
+   "where": "ディズニーストア.jp（Coming soon掲載）",
+   "desc": "『シンデレラ』のお茶の時間をテーマにした食器や紅茶、お菓子のシリーズ。公式通販の近日発売一覧に10点が載っていて、LEDライトは再入荷品です。",
+   "chars": [
+    "プリンセス"
+   ],
+   "url": "https://store.disney.co.jp/character/disney/movies-cinderella/",
+   "src": "ディズニーストア公式",
+   "addedAt": "2026-12-31"
+  },
+  {
+   "id": "s-newitems-0105",
+   "cat": "store",
+   "grp": "ディズニーストア",
+   "title": "1月5日発売の新作（PALNUIの新キャラクター・クラリスのアイテム・2WAYバックパック・テーブルウェア）",
+   "release": "2027-01-05",
+   "price": "—",
+   "where": "ディズニーストア.jp",
+   "desc": "公式通販が1月5日10時の発売を予告している4つのラインナップ。個別の商品名と価格は確認できていません。",
+   "chars": [
+    "ミッキー＆フレンズ"
+   ],
+   "url": "https://store.disney.co.jp/new/",
+   "src": "ディズニーストア公式",
+   "addedAt": "2026-12-31"
   }
  ],
  "lastRun": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "added": [
-   "c-gakken-zootopia-10stories-1224",
-   "c-towelken-fukubukuro-2027",
-   "c-clubharie-disney-valentine-2027",
-   "c-palpalooza-best-cd-0120"
+   "c-lego-disney-2701",
+   "c-lego-zootopia-2703",
+   "c-lumipotte-2701",
+   "c-badge-biscuit3-1221",
+   "c-twst-softcookie2-2703",
+   "c-pga-keyboardcharm-0106",
+   "c-bellemaison-tango-mickey",
+   "s-cinderella-teatime-2701",
+   "s-newitems-0105"
   ],
   "changed": [
-   "p-minnies-funderland-2027",
-   "p-tds-storybeyond-0112"
+   "c-shimamura-fukubukuro-2027"
   ],
-  "summary": "新着4件・変更2件・削除4件。クラブハリエ『トイ・ストーリー』ショコラ、タオル研究所の福袋、パルパルーザのCDなどを追加"
+  "summary": "新着9件・変更1件・削除9件。レゴ ディズニーの1月新セット、食玩フィギュア「lumipotte」、ディズニーストアの1月5日発売予定などを追加"
  },
  "notes": {
   "collab": "他ブランド・企業とのコラボやライセンス商品。販売場所は各ブランドの店舗やサイトです。",
   "park": "東京ディズニーランド・シーのパーク内で売られるグッズ。多くは公式アプリのオンライン販売にも対応（入園日当日のみなど条件あり）。",
   "store": "ディズニーストア（店舗・公式オンライン）とディズニーフラッグシップ東京のグッズ。発売日当日の来店は予約制になることがあります。"
  },
- "updatedAt": "2026-12-30T04:58:52+09:00"
+ "updatedAt": "2026-12-31T05:05:03+09:00"
 }
