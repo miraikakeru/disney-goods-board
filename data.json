@@ -19,171 +19,6 @@
    "where": "東京ディズニーシー"
   },
   {
-   "addedAt": "2026-11-07",
-   "cat": "collab",
-   "chars": [
-    "リメンバー・ミー"
-   ],
-   "desc": "ヘクター、ミゲル、デラクルス、ダンテの4種がそろうスイングマスコット。",
-   "grp": "カプセルトイ",
-   "id": "c-gashapon-rememberme-swing",
-   "img": "https://bandai-a.akamaihd.net/bc/img/model/xl/1000259553_1.jpg",
-   "price": "1回400円（全4種）",
-   "release": "2026-11-16",
-   "releaseLabel": "11月第3週",
-   "src": "ガシャポン公式",
-   "title": "ガシャポン『リメンバー・ミー』スイングマスコット",
-   "url": "https://gashapon.jp/products/detail.html?jan_code=4582770068269000",
-   "where": "ガシャポン設置店"
-  },
-  {
-   "addedAt": "2026-11-07",
-   "cat": "collab",
-   "chars": [
-    "プリンセス",
-    "アナと雪の女王"
-   ],
-   "desc": "シンデレラ、ベル、アナ、エルサのドレスをトルソーで再現したミニチュアに、専用の小さなパッケージが付く。",
-   "grp": "カプセルトイ",
-   "id": "c-gashapon-torso-miniature",
-   "img": "https://bandai-a.akamaihd.net/bc/img/model/xl/1000260518_1.jpg",
-   "price": "1回500円（全4種）",
-   "release": "2026-11-16",
-   "releaseLabel": "11月第3週",
-   "src": "ガシャポン公式",
-   "title": "ガシャポン capsuleトルソー「ディズニーキャラクター」ミニチュア＆パッケージコレクション",
-   "url": "https://gashapon.jp/products/detail.html?jan_code=4582770054651000",
-   "where": "ガシャポン設置店"
-  },
-  {
-   "addedAt": "2026-11-07",
-   "cat": "collab",
-   "chars": [
-    "モンスターズ・インク",
-    "トイ・ストーリー",
-    "私ときどきレッサーパンダ"
-   ],
-   "desc": "サリー、マイク、エイリアン、ロッツォ、メイ、ピクサー・ボールを手作りのしぼりクッキー風にしたチャーム。",
-   "grp": "カプセルトイ",
-   "id": "c-gashapon-pixar-shibori-cookie",
-   "img": "https://bandai-a.akamaihd.net/bc/img/model/xl/1000259570_1.jpg",
-   "price": "1回300円（全6種）",
-   "release": "2026-11-16",
-   "releaseLabel": "11月第3週",
-   "src": "ガシャポン公式",
-   "title": "ガシャポン「ピクサーキャラクター」手作りおやつチャーム #しぼりクッキー",
-   "url": "https://gashapon.jp/products/detail.html?jan_code=4582770026931000",
-   "where": "ガシャポン設置店"
-  },
-  {
-   "addedAt": "2026-11-07",
-   "cat": "collab",
-   "chars": [
-    "ズートピア",
-    "ミッキー＆フレンズ"
-   ],
-   "desc": "2つ並べると1つの場面になるペアのスイングマスコット。ニック＆ジュディ、チップ＆デールが登場。",
-   "grp": "カプセルトイ",
-   "id": "c-gashapon-nakayoshi-pair-swing3",
-   "img": "https://bandai-a.akamaihd.net/bc/img/model/xl/1000259579_1.jpg",
-   "price": "1回400円（全4種）",
-   "release": "2026-11-16",
-   "releaseLabel": "11月第3週",
-   "src": "ガシャポン公式",
-   "title": "ガシャポン「ディズニーキャラクター」なかよしペアスイング3",
-   "url": "https://gashapon.jp/products/detail.html?jan_code=4570118184450000",
-   "where": "ガシャポン設置店"
-  },
-  {
-   "addedAt": "2026-11-07",
-   "cat": "collab",
-   "chars": [
-    "くまのプーさん",
-    "ベイマックス",
-    "ディズニーの猫たち",
-    "ズートピア"
-   ],
-   "desc": "プーさん、ベイマックス、マリー、ジュディ、ニックを雪だるま姿にしたふわふわ仕上げの目印アクセサリー。",
-   "grp": "カプセルトイ",
-   "id": "c-gashapon-snowman-mejirushi",
-   "img": "https://bandai-a.akamaihd.net/bc/img/model/xl/1000259551_1.jpg",
-   "price": "1回300円（全5種）",
-   "release": "2026-11-16",
-   "releaseLabel": "11月第3週",
-   "src": "ガシャポン公式",
-   "title": "ガシャポン「ディズニーキャラクター」雪だるまふわふわめじるしアクセサリー",
-   "url": "https://gashapon.jp/products/detail.html?jan_code=4582770068313000",
-   "where": "ガシャポン設置店"
-  },
-  {
-   "addedAt": "2026-11-12",
-   "cat": "collab",
-   "chars": [
-    "トイ・ストーリー"
-   ],
-   "desc": "『トイ・ストーリー』のキャラクターを題材にしたカプセルトイ。",
-   "grp": "カプセルトイ",
-   "id": "c-capsule-toystory-charmy-1116",
-   "price": "1回400円（全4種）",
-   "release": "2026-11-16",
-   "releaseLabel": "11月16日週",
-   "src": "ガチャなう",
-   "title": "カプセルトイ『トイ・ストーリー』Charmy Roomettes",
-   "url": "https://gacha-now.net/brand/disney",
-   "where": "カプセルトイ販売店"
-  },
-  {
-   "addedAt": "2026-11-12",
-   "cat": "collab",
-   "desc": "ディズニーキャラクターの「なかないモン」シリーズ第3弾。",
-   "grp": "カプセルトイ",
-   "id": "c-capsule-nakanaimon3-1116",
-   "price": "1回400円（全4種）",
-   "release": "2026-11-16",
-   "releaseLabel": "11月16日週",
-   "src": "ガチャなう",
-   "title": "カプセルトイ「ディズニーキャラクター」なかないモン そのさん",
-   "url": "https://gacha-now.net/brand/disney",
-   "where": "カプセルトイ販売店"
-  },
-  {
-   "addedAt": "2026-11-13",
-   "cat": "collab",
-   "chars": [
-    "トイ・ストーリー",
-    "モンスターズ・インク",
-    "ベイマックス"
-   ],
-   "desc": "トイ・ストーリーの重ねてごろんぬいぐるみやトイ・パッケージ型バッグ、モンスターズ・インクのCOROCO BIGぬいぐるみ、ベイマックスのソープディスペンサーなどが11月第3〜4週に投入予定。",
-   "grp": "プライズ（ゲームセンター景品）",
-   "id": "c-furyu-prize-2026-11",
-   "price": "—",
-   "release": "2026-11-16",
-   "releaseLabel": "11月第3〜4週",
-   "src": "キャラホビ",
-   "title": "フリュー ディズニープライズ 11月登場分（トイ・ストーリー重ねてごろんぬいぐるみほか）",
-   "url": "https://premium.gamepedia.jp/hobby/prize/s-01J7DKHA6WRPRTVJK2VQABZHZ6",
-   "where": "ゲームセンター・オンラインクレーン（フリューのプライズ）"
-  },
-  {
-   "addedAt": "2026-11-14",
-   "cat": "collab",
-   "chars": [
-    "ふしぎの国のアリス",
-    "ダンボ"
-   ],
-   "desc": "アリスやチェシャ猫、白うさぎなどを描いたバッグやポーチ、チャーム。同日にダンボ柄などのトートバッグも登場。",
-   "grp": "アパレル・雑貨チェーン",
-   "id": "c-shimamura-alice-1117",
-   "img": "https://nijimen.kusuguru.co.jp/wp-content/uploads/2026/11/d8a30565abce4c1aa5552a0374283489.png",
-   "price": "トートバッグ2,739円／ショッピングバッグ2,189円／チャーム1,419円",
-   "release": "2026-11-17",
-   "src": "にじめん",
-   "title": "しまむら『ふしぎの国のアリス』トート・ポーチ・チャーム",
-   "url": "https://nijimen.kusuguru.co.jp/topics/656479",
-   "where": "しまむらパーク（オンライン、15時から）"
-  },
-  {
    "addedAt": "2026-11-12",
    "cat": "collab",
    "chars": [
@@ -735,7 +570,7 @@
    "grp": "東京ディズニーシー25周年",
    "id": "p-tds25-finale-0112",
    "img": "https://travel.watch.impress.co.jp/img/trw/list/2161/789/001.jpg",
-   "price": "つり革風キーチェーン1,900円／Tシャツ4,500円／トートバッグ5,800円／ブランケット6,500円",
+   "price": "つり革風キーチェーン1,900円／Tシャツ4,500円／トートバッグ5,800円／ブランケット6,500円／トミカ（リゾートライン）1,800円／トミカ（トランジットスチーマーライン）2,000円",
    "release": "2027-01-12",
    "src": "トラベル Watch",
    "title": "25周年グランドフィナーレ グッズ（ジュビリーブルー）",
@@ -3932,9 +3767,9 @@
    "title": "近日発売の新作（Oshi Frame ぬいぐるみキーチェーン・Life Partner Bag・刺しゅうトートほか）",
    "release": "2026-12-31",
    "releaseLabel": "近日発売（発売日は未発表）",
-   "price": "Oshi Frame ぬいぐるみキーチェーン2,800円／Life Partner Bag リュック9,200円／2WAY刺しゅうトート2,000円／ダイカットパスケース2,000円／PALNUI ジュディ2,700円／ミッキーのカードケース3,300円",
+   "price": "Oshi Frame ぬいぐるみキーチェーン2,800円／Life Partner Bag リュック9,200円／2WAY刺しゅうトート2,000円／ダイカットパスケース2,000円／PALNUI ジュディ2,700円／ミッキーのカードケース3,300円／スティッチのステンレスタンブラー3,500円／Party Plush 1,400円",
    "where": "ディズニーストア.jp（Coming soon掲載）",
-   "desc": "公式通販の近日発売一覧に載っている新作。スティッチやロッツォのハート型キーチェーン、ミッキーとニックのリュック、ミニー＆フィガロのトートなどがあります。",
+   "desc": "公式通販の近日発売一覧に載っている新作。スティッチやロッツォのハート型キーチェーン、ミッキーとニックのリュック、ミニー＆フィガロのトートなどがあります。スティッチのチャーム付きタンブラーも加わりました。",
    "chars": [
     "ミッキー＆フレンズ",
     "スティッチ",
@@ -3962,26 +3797,189 @@
    "url": "https://store.disney.co.jp/",
    "src": "ディズニーストア公式",
    "addedAt": "2027-01-01"
+  },
+  {
+   "id": "s-dumbo85-2612",
+   "cat": "store",
+   "grp": "ディズニーストア",
+   "title": "『ダンボ』85周年コレクション「Dumbo 85th」",
+   "release": "2026-12-26",
+   "releaseLabel": "12月26日掲載（発売日の記載なし）",
+   "price": "ショルダーバッグ（Loungefly）13,000円／トレーナー7,000円／半袖Tシャツ4,600円／トートバッグ4,400円／マグカップ3,000円／靴下・ピンバッジ各2,200円",
+   "where": "ディズニーストア.jp、一部のディズニーストア店舗",
+   "desc": "ダンボとネズミのティモシーを描いた85周年記念のシリーズ。キーチェーンやペンケース、光る時計、お菓子もあります。ショルダーバッグとピンバッジは公式通販で在庫なしの表示でした（1月2日確認）。",
+   "chars": [
+    "ダンボ"
+   ],
+   "url": "https://tdrexplorer.com/dumbo-85th-anniversary-merchandise-collection-arrives-at-disney-store-japan/",
+   "img": "https://tdrexplorer.com/wp-content/uploads/2026/12/Dumbo-85th-Anniversary-Merchandise-Collection-Arrives-at-Disney-Store-Japan-Featured-Image.jpg",
+   "src": "TDR Explorer（英語）／ディズニーストア公式",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "s-preorder-stitch-scratch-2701",
+   "cat": "store",
+   "grp": "ぬいぐるみ",
+   "title": "『リロ＆スクラッチ』スティッチ＆スクラッチ ぬいぐるみ・ぬいぐるみキーチェーン（先行予約）",
+   "release": "2027-01-01",
+   "releaseLabel": "先行予約受付中（1月2日確認・発売日は未確認）",
+   "price": "ぬいぐるみ6,300円／ぬいぐるみキーチェーン4,800円",
+   "where": "ディズニーストア.jp（キーチェーンは一部店舗の表示あり）",
+   "desc": "公式通販のトップページで先行予約の商品として紹介されています。予約の締切とお届け時期は確認できていません。",
+   "chars": [
+    "スティッチ"
+   ],
+   "url": "https://store.disney.co.jp/",
+   "src": "ディズニーストア公式",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "c-gashapon-zootopia-twinkle-2701",
+   "cat": "collab",
+   "grp": "カプセルトイ",
+   "title": "ガシャポン『ズートピア』Twinkleゴム",
+   "release": "2027-01-04",
+   "releaseLabel": "1月第2週",
+   "price": "1回300円（全7種）",
+   "where": "ガシャポン設置店",
+   "desc": "ジュディ、ニック、ゲイリー、ニブルズ、パウバートのヘアゴム。ドレス姿のジュディとタキシード姿のニックもあります。",
+   "chars": [
+    "ズートピア"
+   ],
+   "url": "https://gashapon.jp/products/detail.php?jan_code=4582770129052000",
+   "img": "https://bandai-a.akamaihd.net/bc/img/model/xl/1000263733_1.jpg",
+   "src": "ガシャポン公式",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "c-sparklink-casual-popup-0112",
+   "cat": "collab",
+   "grp": "POP UP",
+   "title": "『ディズニー スパークリンク・スターズ』Casual POP UP STORE",
+   "release": "2027-01-12",
+   "until": "2027-02-14",
+   "deadline": "2027-01-03",
+   "deadlineNote": "入店の抽選締切（前半）",
+   "price": "アクリルスタンド1,320円／2連アクリルチャーム1,320円／缶バッジ600円／オーロラステッカー550円",
+   "where": "coly more! 池袋PARCO店・梅田NU茶屋町店、渋谷ロフト（1/12〜）、札幌・仙台・栄のロフト（1/13〜）",
+   "desc": "前半（1/12〜1/29）は13アイテム、後半（1/30〜2/14）はパスケースやロールふせんなど5アイテムが登場。coly more!の一部日程は事前抽選で、前半の受付は1月3日まで。",
+   "chars": [
+    "ディズニー スパークリンク・スターズ"
+   ],
+   "url": "https://collabo-cafe.com/events/collabo/sparklink-stars-casual-popup-store-2027",
+   "img": "https://collabo-cafe.com/wp-content/uploads/spalik-casual-popup-store-kv.jpg",
+   "src": "コラボカフェ",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "c-prize-plush-2027-01",
+   "cat": "collab",
+   "grp": "プライズ（ゲームセンター景品）",
+   "title": "ディズニープライズ 1月中旬〜下旬のぬいぐるみ（スティッチ、トイ・ストーリー、ミニーほか）",
+   "release": "2027-01-13",
+   "releaseLabel": "1月13日から順次",
+   "price": "—",
+   "where": "ゲームセンター",
+   "desc": "1月13日にスティッチのリボンカラビナ付きBIGぬいぐるみ、14日に『トイ・ストーリー』のCOROCO、16日にマフラー姿のハム＆レックス、20日にスティッチのOHANAハート、21日にミニーのマイロリータ、22日にルシファーが登場予定。",
+   "chars": [
+    "スティッチ",
+    "トイ・ストーリー",
+    "ミッキー＆フレンズ",
+    "ベイマックス",
+    "ディズニーの猫たち"
+   ],
+   "url": "https://premium.gamepedia.jp/hobby/prize/s-85a50d04",
+   "src": "キャラホビ",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "c-gashapon-mejirushi-sweets-2701",
+   "cat": "collab",
+   "grp": "カプセルトイ",
+   "title": "ガシャポン “ディズニーキャラクター” めじるしアクセサリー〜Sweets〜",
+   "release": "2027-01-18",
+   "releaseLabel": "1月第4週",
+   "price": "1回300円",
+   "where": "ガシャポン設置店",
+   "desc": "バンダイ公式の1月の発売予定に載っている、めじるしアクセサリーの新作。種類数とキャラクターは確認できていません。",
+   "url": "https://gashapon.jp/schedule/?ym=202701",
+   "src": "ガシャポン公式",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "c-gashapon-chocolate-doll-2701",
+   "cat": "collab",
+   "grp": "カプセルトイ",
+   "title": "ガシャポン “ディズニーキャラクター” Chocolate Doll",
+   "release": "2027-01-25",
+   "releaseLabel": "1月第5週",
+   "price": "1回400円",
+   "where": "ガシャポン設置店",
+   "desc": "バンダイ公式の1月の発売予定に載っているカプセルトイ。種類数とキャラクターは確認できていません。",
+   "url": "https://gashapon.jp/schedule/?ym=202701",
+   "src": "ガシャポン公式",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "c-gashapon-pooh-fuwafuwa-2701",
+   "cat": "collab",
+   "grp": "カプセルトイ",
+   "title": "ガシャポン Winnie the Pooh ふわふわめじるしアクセサリー",
+   "release": "2027-01-25",
+   "releaseLabel": "1月第5週",
+   "price": "1回400円",
+   "where": "ガシャポン設置店",
+   "desc": "くまのプーさんのふわふわしためじるしアクセサリー。種類数は確認できていません。",
+   "chars": [
+    "くまのプーさん"
+   ],
+   "url": "https://gashapon.jp/schedule/?ym=202701",
+   "src": "ガシャポン公式",
+   "addedAt": "2027-01-02"
+  },
+  {
+   "id": "c-kingdomhearts-exhibition-0205",
+   "cat": "collab",
+   "grp": "展覧会",
+   "title": "『キングダム ハーツ』25周年記念展 会場グッズ（全26商品）",
+   "release": "2027-02-05",
+   "until": "2027-04-04",
+   "deadline": "2027-02-04",
+   "deadlineNote": "前売券の販売終了",
+   "price": "アクリルスタンド2,000円／缶バッジ600円／Tシャツ4,000円〜／フーディー9,900円／スタジャン20,000円／マグカップ4,000円",
+   "where": "森アーツセンターギャラリー（六本木ヒルズ森タワー52階）",
+   "desc": "キービジュアルのグッズのほか、シーソルトアイス風タオルやポーション風マグカップなどが並びます。前売券は2月4日まで（平日3,200円、土日祝3,500円）。",
+   "chars": [
+    "キングダム ハーツ"
+   ],
+   "url": "https://www.sonymusicsolutions.co.jp/kh25th-exhibition/goods/",
+   "src": "KINGDOM HEARTS 25周年記念展 公式",
+   "addedAt": "2027-01-02"
   }
  ],
  "lastRun": {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "added": [
-   "c-capsule-toystory-sid-2701",
-   "c-twst-labonbonniere-2703",
-   "c-kingdomhearts-stationery-2702",
-   "s-comingsoon-2701",
-   "s-preorder-billy-2701"
+   "s-dumbo85-2612",
+   "s-preorder-stitch-scratch-2701",
+   "c-gashapon-zootopia-twinkle-2701",
+   "c-sparklink-casual-popup-0112",
+   "c-prize-plush-2027-01",
+   "c-gashapon-mejirushi-sweets-2701",
+   "c-gashapon-chocolate-doll-2701",
+   "c-gashapon-pooh-fuwafuwa-2701",
+   "c-kingdomhearts-exhibition-0205"
   ],
   "changed": [
-   "c-sparklink-wafer-2702"
+   "s-comingsoon-2701",
+   "p-tds25-finale-0112"
   ],
-  "summary": "新着5件・変更1件・削除5件。『トイ・ストーリー』シドのカプセルトイ、ディズニーストアの近日発売品、ツイステの3月発売品などを追加"
+  "summary": "新着9件・変更2件・削除9件。『ダンボ』85周年、『キングダム ハーツ』25周年記念展、ガシャポン1月分などを追加"
  },
  "notes": {
   "collab": "他ブランド・企業とのコラボやライセンス商品。販売場所は各ブランドの店舗やサイトです。",
   "park": "東京ディズニーランド・シーのパーク内で売られるグッズ。多くは公式アプリのオンライン販売にも対応（入園日当日のみなど条件あり）。",
   "store": "ディズニーストア（店舗・公式オンライン）とディズニーフラッグシップ東京のグッズ。発売日当日の来店は予約制になることがあります。"
  },
- "updatedAt": "2027-01-01T05:07:05+09:00"
+ "updatedAt": "2027-01-02T05:04:29+09:00"
 }
